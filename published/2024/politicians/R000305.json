@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "R000305",
+ "name": "Deborah K. Ross",
+ "chamber": "house",
+ "state": "NC",
+ "district": "2",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0NC02125",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0NC02125/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00729277",
+   "name": "DEBORAH ROSS FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00729277/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1930246.07,
+   "disbursements": 1662060.04,
+   "cash_on_hand_end": 737510.39,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1148574.63,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 778045.13,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 31.3,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3595.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 751717.0,
+  "fec_reported_total": 778076.43,
+  "n_committees": 212,
+  "top": [
+   {
+    "committee_id": "C00039552",
+    "name": "KELLANOVA POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "KELLANOVA",
+    "amount": 10889.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-22",
+    "last_date": "2024-11-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00039552/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-02",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-01",
+    "last_date": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-19",
+    "last_date": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-27",
+    "last_date": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-08",
+    "last_date": "2024-03-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-13",
+    "last_date": "2024-01-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-23",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-26",
+    "last_date": "2024-06-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 922.54,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

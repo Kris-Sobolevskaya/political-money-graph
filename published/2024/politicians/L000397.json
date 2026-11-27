@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "bioguide": "L000397",
+ "name": "Zoe Lofgren",
+ "chamber": "house",
+ "state": "CA",
+ "district": "18",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4CA16049",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4CA16049/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00289603",
+   "name": "LOFGREN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00289603/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2327179.93,
+   "disbursements": 2498797.41,
+   "cash_on_hand_end": 239752.35,
+   "debts_owed": 38513.14
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1462434.43,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 686799.01,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 31.3,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 165998.9,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 11916.29,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 665246.0,
+  "fec_reported_total": 686830.31,
+  "n_committees": 194,
+  "top": [
+   {
+    "committee_id": "C00785899",
+    "name": "EQUALITY PROJECT PAC",
+    "committee_type": "W",
+    "connected_organization": "EQUALITY CONGRESS PROJECT PAC",
+    "amount": 15000.0,
+    "n_transactions": 5,
+    "first_date": "2023-02-21",
+    "last_date": "2024-11-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00785899/?cycle=2024"
+   },
+   {
+    "committee_id": "C00772848",
+    "name": "NO VOTE LEFT BEHIND PAC",
+    "committee_type": "V",
+    "connected_organization": "NONE",
+    "amount": 12500.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-31",
+    "last_date": "2024-12-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00772848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-21",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-08",
+    "last_date": "2024-08-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-09",
+    "last_date": "2024-01-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-27",
+    "last_date": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-15",
+    "last_date": "2024-05-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077321",
+    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-27",
+    "last_date": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00107235",
+    "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-22",
+    "last_date": "2024-02-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00107235/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-01",
+    "last_date": "2023-06-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 197911.64,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00870204",
+    "name": "CENTRAL COAST VALUES PAC",
+    "amount": 174835.64,
+    "n_expenditures": 5,
+    "first_available_at": "2024-03-01",
+    "last_available_at": "2024-03-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00870204/?cycle=2024"
+   },
+   {
+    "committee_id": "C00866640",
+    "name": "RESOLUTE COURAGE PAC",
+    "amount": 23076.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-03-01",
+    "last_available_at": "2024-03-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00866640/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

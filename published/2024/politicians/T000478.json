@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "T000478",
+ "name": "Claudia Tenney",
+ "chamber": "house",
+ "state": "NY",
+ "district": "24",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4NY22051",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4NY22051/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00632828",
+   "name": "CLAUDIA TENNEY FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00632828/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2995402.57,
+   "disbursements": 2701849.55,
+   "cash_on_hand_end": 355002.36,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1609727.64,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1202564.09,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 182487.67,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 623.17,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1168408.0,
+  "fec_reported_total": 1202564.09,
+  "n_committees": 327,
+  "top": [
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-04-19",
+    "last_date": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005249",
+    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-10",
+    "last_date": "2024-02-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-08",
+    "last_date": "2023-11-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-21",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-21",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034157",
+    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AFLAC",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-28",
+    "last_date": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00034157/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-08",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077321",
+    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-05",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00083758",
+    "name": "NATIONAL FUEL GAS COMPANY FEDERAL POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL FUEL GAS COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-08-11",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00083758/?cycle=2024"
+   },
+   {
+    "committee_id": "C00100404",
+    "name": "UNITED POSTMASTERS AND MANAGERS OF AMERICA POLITICAL FUND",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF POSTMASTERS OF THE UNITED STATES",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-30",
+    "last_date": "2024-09-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00100404/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

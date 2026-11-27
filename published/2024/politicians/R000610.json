@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "R000610",
+ "name": "Guy Reschenthaler",
+ "chamber": "house",
+ "state": "PA",
+ "district": "14",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8PA18199",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8PA18199/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00657833",
+   "name": "GUY FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00657833/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4357253.46,
+   "disbursements": 4312667.98,
+   "cash_on_hand_end": 549080.16,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2608838.88,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1439200.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 278905.77,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 30308.81,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1391810.0,
+  "fec_reported_total": 1439200.0,
+  "n_committees": 338,
+  "top": [
+   {
+    "committee_id": "C00360354",
+    "name": "AMAZON.COM SERVICES LLC SEPARATE SEGREGATED FUND (AMAZON PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 12500.0,
+    "n_transactions": 5,
+    "first_date": "2023-01-31",
+    "last_date": "2024-12-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00360354/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-29",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-22",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-07",
+    "last_date": "2024-07-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "committee_type": "Q",
+    "connected_organization": "MORTGAGE BANKERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-13",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-21",
+    "last_date": "2024-06-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-09",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012914",
+    "name": "AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN LAND TITLE ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-15",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00012914/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-12",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-21",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 2329.43,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 2329.43,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

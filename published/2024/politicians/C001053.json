@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001053",
+ "name": "Tom Cole",
+ "chamber": "house",
+ "state": "OK",
+ "district": "4",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2OK04055",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2OK04055/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00379735",
+   "name": "COLE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00379735/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5588752.02,
+   "disbursements": 5023393.52,
+   "cash_on_hand_end": 1780273.43,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2981087.98,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2496759.51,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 94640.2,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 16264.33,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2470801.0,
+  "fec_reported_total": 2496759.51,
+  "n_committees": 605,
+  "top": [
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-18",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-31",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-15",
+    "last_date": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "committee_type": "Q",
+    "connected_organization": "MORTGAGE BANKERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-29",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007450",
+    "name": "AMERICAN GAS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN GAS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-25",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00007450/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-12",
+    "last_date": "2024-05-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-29",
+    "last_date": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-02-15",
+    "last_date": "2024-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-26",
+    "last_date": "2024-05-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00015933",
+    "name": "PINNACLE WEST CAPITAL CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "PINNACLE WEST CAPITAL CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-29",
+    "last_date": "2024-05-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00015933/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 250490.38,
+  "support_n_committees": 6,
+  "top_support": [
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 212498.4,
+    "n_expenditures": 2,
+    "first_available_at": "2024-06-12",
+    "last_available_at": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 24677.39,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-23",
+    "last_available_at": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00733352",
+    "name": "AMERICANS 4 SECURITY PAC",
+    "amount": 5872.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-06",
+    "last_available_at": "2024-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00733352/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 4602.59,
+    "n_expenditures": 4,
+    "first_available_at": "2024-06-07",
+    "last_available_at": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00525824",
+    "name": "PEACE THROUGH STRENGTH PAC",
+    "amount": 1790.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-06",
+    "last_available_at": "2024-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00525824/?cycle=2024"
+   },
+   {
+    "committee_id": "C00879072",
+    "name": "OKLAHOMA VICTORY COMMITTEE",
+    "amount": 1050.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-31",
+    "last_available_at": "2024-05-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00879072/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

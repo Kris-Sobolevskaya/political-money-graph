@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001143",
+ "name": "Betty McCollum",
+ "chamber": "house",
+ "state": "MN",
+ "district": "4",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0MN04049",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0MN04049/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00354688",
+   "name": "MCCOLLUM FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00354688/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1789789.09,
+   "disbursements": 1542549.43,
+   "cash_on_hand_end": 554918.77,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1076598.19,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 689250.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 1916.67,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 22024.23,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 689905.0,
+  "fec_reported_total": 691166.67,
+  "n_committees": 140,
+  "top": [
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-24",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-28",
+    "last_date": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-22",
+    "last_date": "2024-01-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-23",
+    "last_date": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-02",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "UNITED STEELWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-03",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-27",
+    "last_date": "2024-12-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-29",
+    "last_date": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-29",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-23",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 1310.78,
+  "support_total": 13551.81,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00684530",
+    "name": "PLANNED PARENTHOOD OF MINNESOTA POLITICAL ACTION FUND",
+    "amount": 13551.81,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00684530/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

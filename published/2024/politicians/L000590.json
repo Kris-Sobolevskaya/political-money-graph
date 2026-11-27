@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "bioguide": "L000590",
+ "name": "Susie Lee",
+ "chamber": "house",
+ "state": "NV",
+ "district": "3",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6NV04020",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6NV04020/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00655613",
+   "name": "SUSIE LEE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00655613/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 6071959.21,
+   "disbursements": 5642671.43,
+   "cash_on_hand_end": 466654.54,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 4217867.76,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1481185.39,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10048.38,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 312406.6,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 50451.08,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1210050.0,
+  "fec_reported_total": 1491233.77,
+  "n_committees": 333,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00679191",
+    "name": "ZINC COLLECTIVE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 14400.0,
+    "n_transactions": 5,
+    "first_date": "2024-06-13",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00679191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685297",
+    "name": "ELECT DEMOCRATIC WOMEN",
+    "committee_type": "Q",
+    "connected_organization": "PRO-CHOICE WOMEN",
+    "amount": 12000.0,
+    "n_transactions": 11,
+    "first_date": "2023-03-16",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
+   },
+   {
+    "committee_id": "C00193433",
+    "name": "EMILYS LIST",
+    "committee_type": "Q",
+    "connected_organization": "WOMEN VOTE",
+    "amount": 10071.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-21",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00193433/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-02-06",
+    "last_date": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-06",
+    "last_date": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003632",
+    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-15",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00003632/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-23",
+    "last_date": "2024-03-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-09",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 328357.45,
+  "support_total": 252557.66,
+  "support_n_committees": 4,
+  "top_support": [
+   {
+    "committee_id": "C00624817",
+    "name": "EARN INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "amount": 125000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00624817/?cycle=2024"
+   },
+   {
+    "committee_id": "C00568444",
+    "name": "CENTER FORWARD COMMITTEE",
+    "amount": 75000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00568444/?cycle=2024"
+   },
+   {
+    "committee_id": "C00620971",
+    "name": "FOR OUR FUTURE",
+    "amount": 46368.66,
+    "n_expenditures": 14,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00620971/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865352",
+    "name": "NEW LEADERS 2024",
+    "amount": 6189.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00865352/?cycle=2024"
+   }
+  ],
+  "oppose_total": 31924.91,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00886747",
+    "name": "RESTORING LIBERTY PAC",
+    "amount": 31924.91,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00886747/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

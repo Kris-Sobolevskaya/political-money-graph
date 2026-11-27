@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001091",
+ "name": "Joaquin Castro",
+ "chamber": "house",
+ "state": "TX",
+ "district": "20",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2TX35011",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2TX35011/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00497933",
+   "name": "CASTRO FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00497933/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 689806.69,
+   "disbursements": 713892.74,
+   "cash_on_hand_end": 138657.52,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 461008.96,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 228417.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 380.73,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 216667.0,
+  "fec_reported_total": 228417.0,
+  "n_committees": 73,
+  "top": [
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-05",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-13",
+    "last_date": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00342907",
+    "name": "MIDWEST REGION LABORERS' POLITICAL LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION, MIDWEST REGION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-06",
+    "last_date": "2024-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00342907/?cycle=2024"
+   },
+   {
+    "committee_id": "C00415752",
+    "name": "BORDER HEALTH FEDERAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2023-06-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00415752/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 8167.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-18",
+    "last_date": "2024-10-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 8000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-14",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-28",
+    "last_date": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-20",
+    "last_date": "2024-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00130773",
+    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
+    "amount": 7000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-28",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00130773/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-30",
+    "last_date": "2023-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

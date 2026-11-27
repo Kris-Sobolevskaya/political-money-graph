@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "P000048",
+ "name": "August Pfluger",
+ "chamber": "house",
+ "state": "TX",
+ "district": "11",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0TX11230",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0TX11230/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00719294",
+   "name": "AUGUST PFLUGER FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00719294/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3512299.49,
+   "disbursements": 2764556.88,
+   "cash_on_hand_end": 2324105.54,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 974985.84,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 883316.77,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1606680.05,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 47316.83,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 914673.0,
+  "fec_reported_total": 883316.77,
+  "n_committees": 268,
+  "top": [
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-02-14",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF BROADCASTERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-18",
+    "last_date": "2024-08-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-08",
+    "last_date": "2023-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-20",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035006",
+    "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+    "committee_type": "Q",
+    "connected_organization": "CHEVRON CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-27",
+    "last_date": "2024-04-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00035006/?cycle=2024"
+   },
+   {
+    "committee_id": "C00083857",
+    "name": "OCCIDENTAL PETROLEUM CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "OCCIDENTAL PETROLEUM CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-27",
+    "last_date": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00083857/?cycle=2024"
+   },
+   {
+    "committee_id": "C00089458",
+    "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-24",
+    "last_date": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00089458/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109546",
+    "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "VALERO ENERGY CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-01",
+    "last_date": "2024-03-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00109546/?cycle=2024"
+   },
+   {
+    "committee_id": "C00121368",
+    "name": "EXXON MOBIL CORPORATION POLITICAL ACTION COMMITTEE (EXXONMOBIL PAC)",
+    "committee_type": "Q",
+    "connected_organization": "EXXON MOBIL CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-08",
+    "last_date": "2024-09-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00121368/?cycle=2024"
+   },
+   {
+    "committee_id": "C00135855",
+    "name": "DIAMONDBACK ENERGY, INC. POLITICAL ACTION COMMITTEE (DIAMONDBACK ENERGY PAC)",
+    "committee_type": "Q",
+    "connected_organization": "DIAMONDBACK ENERGY, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-18",
+    "last_date": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00135855/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 1365.85,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1365.85,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

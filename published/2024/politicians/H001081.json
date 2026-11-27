@@ -1,0 +1,255 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001081",
+ "name": "Jahana Hayes",
+ "chamber": "house",
+ "state": "CT",
+ "district": "5",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8CT05245",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8CT05245/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00677898",
+   "name": "FRIENDS OF JAHANA HAYES",
+   "fec_url": "https://www.fec.gov/data/committee/C00677898/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4218172.13,
+   "disbursements": 4055864.16,
+   "cash_on_hand_end": 522551.02,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2968059.94,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 944391.23,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 9192.97,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 198187.43,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 98340.56,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 943090.0,
+  "fec_reported_total": 953584.2,
+  "n_committees": 286,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692137",
+    "name": "VOTE MAMA",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 13169.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-28",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00692137/?cycle=2024"
+   },
+   {
+    "committee_id": "C00193433",
+    "name": "EMILYS LIST",
+    "committee_type": "Q",
+    "connected_organization": "WOMEN VOTE",
+    "amount": 10735.0,
+    "n_transactions": 9,
+    "first_date": "2023-03-21",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00193433/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-14",
+    "last_date": "2024-08-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-02-28",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-04",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-02",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-23",
+    "last_date": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-09",
+    "last_date": "2024-02-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-26",
+    "last_date": "2024-02-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 128687.4,
+  "support_total": 451267.23,
+  "support_n_committees": 4,
+  "top_support": [
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "amount": 314727.0,
+    "n_expenditures": 2,
+    "first_available_at": "2023-05-02",
+    "last_available_at": "2023-05-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 100000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2025-03-04",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00606962",
+    "name": "WORKING FAMILIES PARTY PAC",
+    "amount": 35000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00606962/?cycle=2024"
+   },
+   {
+    "committee_id": "C00341396",
+    "name": "MOVEON.ORG POLITICAL ACTION",
+    "amount": 1540.23,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-31",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00341396/?cycle=2024"
+   }
+  ],
+  "oppose_total": 77465.6,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 72465.6,
+    "n_expenditures": 6,
+    "first_available_at": "2024-09-13",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00878264",
+    "name": "CONSERVATIVE FUTURE FUND",
+    "amount": 5000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00878264/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

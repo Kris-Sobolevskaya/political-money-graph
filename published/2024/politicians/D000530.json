@@ -1,0 +1,300 @@
+{
+ "schema_version": 1,
+ "bioguide": "D000530",
+ "name": "Christopher R. Deluzio",
+ "chamber": "house",
+ "state": "PA",
+ "district": "17",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2PA17103",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2PA17103/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00787648",
+   "name": "CHRIS DELUZIO FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00787648/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5064885.7,
+   "disbursements": 4733341.86,
+   "cash_on_hand_end": 353671.67,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3366021.96,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1070492.26,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10047.32,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 607403.32,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10920.84,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1139009.0,
+  "fec_reported_total": 1080539.58,
+  "n_committees": 274,
+  "top": [
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 81073.0,
+    "n_transactions": 205,
+    "first_date": "2023-11-02",
+    "last_date": "2024-11-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   },
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685552",
+    "name": "MEDICARE FOR ALL",
+    "committee_type": "Q",
+    "connected_organization": "JAYAPAL",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-28",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00685552/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-21",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-10",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-01",
+    "last_date": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-23",
+    "last_date": "2024-08-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-02",
+    "last_date": "2024-03-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "UNITED STEELWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-27",
+    "last_date": "2023-11-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003632",
+    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-30",
+    "last_date": "2023-03-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00003632/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 58982.53,
+  "support_total": 235291.04,
+  "support_n_committees": 12,
+  "top_support": [
+   {
+    "committee_id": "C00831404",
+    "name": "WITH HONOR FUND II, INC.",
+    "amount": 167458.15,
+    "n_expenditures": 6,
+    "first_available_at": "2024-09-06",
+    "last_available_at": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00831404/?cycle=2024"
+   },
+   {
+    "committee_id": "C00648808",
+    "name": "VETERANS FOR RESPONSIBLE LEADERSHIP",
+    "amount": 19665.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-18",
+    "last_available_at": "2024-11-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00648808/?cycle=2024"
+   },
+   {
+    "committee_id": "C00738674",
+    "name": "REPRODUCTIVE FREEDOM FOR ALL FREEDOM FUND",
+    "amount": 16617.58,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00738674/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "amount": 12237.09,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00839407",
+    "name": "GET OUT THE VOTE PAC",
+    "amount": 11733.77,
+    "n_expenditures": 5,
+    "first_available_at": "2026-04-29",
+    "last_available_at": "2026-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00839407/?cycle=2024"
+   },
+   {
+    "committee_id": "C00299396",
+    "name": "ITALIAN AMERICAN DEMOCRATIC LEADERSHIP COUNCIL",
+    "amount": 2050.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00299396/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489799",
+    "name": "PLANNED PARENTHOOD VOTES",
+    "amount": 1719.03,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00489799/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 1430.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-10-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00761064",
+    "name": "API PA VOTES",
+    "amount": 1167.86,
+    "n_expenditures": 24,
+    "first_available_at": "2024-11-02",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00761064/?cycle=2024"
+   },
+   {
+    "committee_id": "C00612820",
+    "name": "COMMUNITY CHANGE VOTERS",
+    "amount": 1154.76,
+    "n_expenditures": 2,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00612820/?cycle=2024"
+   }
+  ],
+  "oppose_total": 52337.26,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 52337.26,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

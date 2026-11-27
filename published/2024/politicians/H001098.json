@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001098",
+ "name": "Abraham J. Hamadeh",
+ "chamber": "house",
+ "state": "AZ",
+ "district": "8",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4AZ08108",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4AZ08108/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00853986",
+   "name": "ABE FOR ARIZONA",
+   "fec_url": "https://www.fec.gov/data/committee/C00853986/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1994018.86,
+   "disbursements": 1957610.26,
+   "cash_on_hand_end": 36408.6,
+   "debts_owed": 339455.93
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1337550.08,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 151750.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 399030.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 105310.93,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 377.85,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 111501.0,
+  "fec_reported_total": 151750.0,
+  "n_committees": 54,
+  "top": [
+   {
+    "committee_id": "C00563726",
+    "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+    "committee_type": "Q",
+    "connected_organization": "SMITH VICTORY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-05",
+    "last_date": "2024-09-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00563726/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-20",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570945",
+    "name": "E-PAC",
+    "committee_type": "Q",
+    "connected_organization": "STEFANIK",
+    "amount": 7000.0,
+    "n_transactions": 3,
+    "first_date": "2024-08-05",
+    "last_date": "2024-08-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00570945/?cycle=2024"
+   },
+   {
+    "committee_id": "C00015933",
+    "name": "PINNACLE WEST CAPITAL CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "PINNACLE WEST CAPITAL CORPORATION",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-05",
+    "last_date": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00015933/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-03",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00048579",
+    "name": "SALT RIVER VALLEY WATER USERS' ASSOCIATION POLITICAL INVOLVEMENT COMMITTEE ( SRPPIC)",
+    "committee_type": "Q",
+    "connected_organization": "SALT RIVER VALLEY WATER USERS' ASSOCIATION POLITICAL INVOLVEMENT COMMITTEE ( SRPPIC)",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-11",
+    "last_date": "2024-09-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00048579/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-17",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-13",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "committee_type": "Q",
+    "connected_organization": "EMMER VICTORY COMMITTEE",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-13",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710889",
+    "name": "BLUE AND GOLD FUND",
+    "committee_type": "Q",
+    "connected_organization": "TEAM MORRISEY",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-22",
+    "last_date": "2023-12-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00710889/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 573520.65,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00832980",
+    "name": "ARIZONA'S BOLD ERA PAC (ABE PAC)",
+    "amount": 572246.65,
+    "n_expenditures": 34,
+    "first_available_at": "2024-03-06",
+    "last_available_at": "2024-07-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00832980/?cycle=2024"
+   },
+   {
+    "committee_id": "C00880070",
+    "name": "ARAB AMERICANS FOR A BETTER AMERICA",
+    "amount": 1250.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-07-05",
+    "last_available_at": "2024-07-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00880070/?cycle=2024"
+   },
+   {
+    "committee_id": "C00742635",
+    "name": "GUN RIGHTS AMERICA",
+    "amount": 24.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00742635/?cycle=2024"
+   }
+  ],
+  "oppose_total": 592669.0,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00804633",
+    "name": "RIGHT ARIZONA",
+    "amount": 328069.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-07-26",
+    "last_available_at": "2024-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00804633/?cycle=2024"
+   },
+   {
+    "committee_id": "C00544387",
+    "name": "AMERICAN PRINCIPLES PROJECT PAC",
+    "amount": 264600.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-06-04",
+    "last_available_at": "2024-07-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00544387/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

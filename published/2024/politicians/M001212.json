@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001212",
+ "name": "Barry Moore",
+ "chamber": "house",
+ "state": "AL",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8AL02171",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8AL02171/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00720375",
+   "name": "BARRY MOORE FOR U.S. SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00720375/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1130187.3,
+   "disbursements": 1467853.12,
+   "cash_on_hand_end": 125131.66,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 649617.39,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 389496.99,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 20000.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 71072.92,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 389516.0,
+  "fec_reported_total": 389496.99,
+  "n_committees": 110,
+  "top": [
+   {
+    "committee_id": "C00552851",
+    "name": "FREEDOM CAUCUS FUND",
+    "committee_type": "V",
+    "connected_organization": "NONE",
+    "amount": 18410.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-22",
+    "last_date": "2023-12-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00552851/?cycle=2024"
+   },
+   {
+    "committee_id": "C00211037",
+    "name": "ALABAMA PEANUT PRODUCERS ASSOCIATION, PEANUTPAC OF ALABAMA",
+    "committee_type": "Q",
+    "connected_organization": "ALABAMA PEANUT PRODUCERS ASSOCIATION, PEANUTPAC OF ALABAMA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-01-23",
+    "last_date": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00211037/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023028",
+    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL COTTON COUNCIL OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-02",
+    "last_date": "2024-07-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00023028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077305",
+    "name": "ALABAMA POWER CO EMPLOYEES FEDERAL POLITICAL ACTION CMTE (APC EMPLOYEES FEDERAL PAC)",
+    "committee_type": "Q",
+    "connected_organization": "ALABAMA POWER COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-20",
+    "last_date": "2023-07-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00077305/?cycle=2024"
+   },
+   {
+    "committee_id": "C00160630",
+    "name": "DRUMMOND COMPANY, INC. POLITICAL ACTION COMMITTEE (DPAC)",
+    "committee_type": "Q",
+    "connected_organization": "DRUMMOND COMPANY, INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-27",
+    "last_date": "2024-06-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00160630/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432252",
+    "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "REGIONS FINANCIAL CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-04",
+    "last_date": "2023-09-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00432252/?cycle=2024"
+   },
+   {
+    "committee_id": "C00457242",
+    "name": "BLUE CROSS BLUE SHIELD OF ALABAMA PAC",
+    "committee_type": "Q",
+    "connected_organization": "BLUE CROSS BLUE SHIELD OF ALABAMA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-26",
+    "last_date": "2023-07-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00457242/?cycle=2024"
+   },
+   {
+    "committee_id": "C00502807",
+    "name": "UNITED STATES PEANUT POLITICAL ACTION COMMITTEE (US PEANUT PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-25",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00502807/?cycle=2024"
+   },
+   {
+    "committee_id": "C00682617",
+    "name": "NATIONAL PECAN FEDERATION INC. POLITICAL ACTION COMMITTEE (PECAN PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-11",
+    "last_date": "2024-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00682617/?cycle=2024"
+   },
+   {
+    "committee_id": "C00300426",
+    "name": "SOUTHEAST COTTON COMMITTEE (SECC) SOUTHERN COTTONGROWERS INC/SE COTTON GINNERS ASSN",
+    "committee_type": "Q",
+    "connected_organization": "SOUTHERN COTTON GROWERS, INC.",
+    "amount": 9500.0,
+    "n_transactions": 5,
+    "first_date": "2023-09-21",
+    "last_date": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00300426/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 275951.86,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00794396",
+    "name": "SCHOOL FREEDOM FUND",
+    "amount": 180168.98,
+    "n_expenditures": 7,
+    "first_available_at": "2024-02-21",
+    "last_available_at": "2024-02-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00794396/?cycle=2024"
+   },
+   {
+    "committee_id": "C00855171",
+    "name": "DARE DEFEND OUR RIGHTS PAC",
+    "amount": 81000.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-02-05",
+    "last_available_at": "2024-02-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00855171/?cycle=2024"
+   },
+   {
+    "committee_id": "C00552851",
+    "name": "FREEDOM CAUCUS FUND",
+    "amount": 14782.88,
+    "n_expenditures": 20,
+    "first_available_at": "2024-02-08",
+    "last_available_at": "2024-02-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00552851/?cycle=2024"
+   }
+  ],
+  "oppose_total": 1556815.63,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00855213",
+    "name": "SOUTH ALABAMA CONSERVATIVES PAC",
+    "amount": 909564.0,
+    "n_expenditures": 32,
+    "first_available_at": "2024-01-16",
+    "last_available_at": "2024-03-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00855213/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835967",
+    "name": "CONSERVATIVES FOR AMERICAN EXCELLENCE INC.",
+    "amount": 647251.63,
+    "n_expenditures": 10,
+    "first_available_at": "2024-02-07",
+    "last_available_at": "2024-03-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00835967/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

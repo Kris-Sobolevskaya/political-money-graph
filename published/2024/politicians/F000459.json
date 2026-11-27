@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "F000459",
+ "name": "Charles J. \"Chuck\" Fleischmann",
+ "chamber": "house",
+ "state": "TN",
+ "district": "3",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0TN03254",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0TN03254/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00461822",
+   "name": "CHUCK FLEISCHMANN FOR CONGRESS COMMITTEE, INC.",
+   "fec_url": "https://www.fec.gov/data/committee/C00461822/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1897639.52,
+   "disbursements": 654108.91,
+   "cash_on_hand_end": 3257052.08,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1026695.07,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 311250.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 363300.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 196394.45,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 674750.0,
+  "fec_reported_total": 674550.0,
+  "n_committees": 206,
+  "top": [
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-03-14",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-25",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00043463",
+    "name": "MANUFACTURED HOUSING INSTITUTE PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-18",
+    "last_date": "2024-03-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00043463/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NORTHROP GRUMMAN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-28",
+    "last_date": "2024-05-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00177436",
+    "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
+    "committee_type": "Q",
+    "connected_organization": "UNUM GROUP",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-21",
+    "last_date": "2023-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00177436/?cycle=2024"
+   },
+   {
+    "committee_id": "C00196725",
+    "name": "HEWLETT PACKARD ENTERPRISE COMPANY PAC",
+    "committee_type": "Q",
+    "connected_organization": "HEWLETT PACKARD ENTERPRISE COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-19",
+    "last_date": "2024-03-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00196725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00215285",
+    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL ATOMICS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-26",
+    "last_date": "2024-04-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00215285/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365502",
+    "name": "BWX TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "BWX TECHNOLOGIES INC",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-13",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00365502/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-13",
+    "last_date": "2023-03-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00442913",
+    "name": "BURNS AND MCDONNELL INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "BURNS & MCDONNELL, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-07",
+    "last_date": "2024-07-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00442913/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

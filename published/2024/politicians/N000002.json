@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "N000002",
+ "name": "Jerrold Nadler",
+ "chamber": "house",
+ "state": "NY",
+ "district": "12",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2NY17071",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2NY17071/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00290825",
+   "name": "NADLER FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00290825/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1189675.18,
+   "disbursements": 1009847.3,
+   "cash_on_hand_end": 194551.65,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 715915.56,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 473380.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 31.31,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 348.31,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 458585.0,
+  "fec_reported_total": 473411.31,
+  "n_committees": 121,
+  "top": [
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-11",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-21",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF BROADCASTERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2024-08-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-28",
+    "last_date": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-21",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00073627",
+    "name": "AMERICAN FEDERATION OF MUSICIANS OF THE UNITED STATES AND CANADA - TEMPO POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF MUSICIANS OF THE UNITED STATES AND CANADA - TEMPO POLITICAL ACTION COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-28",
+    "last_date": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00073627/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144766",
+    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-30",
+    "last_date": "2024-05-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00144766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00174011",
+    "name": "RETAIL, WHOLESALE & DEPARTMENT STORE UNION COMMITTEE ON POLITICAL EDUCATION (RWDSU COPE)",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-06",
+    "last_date": "2023-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00174011/?cycle=2024"
+   },
+   {
+    "committee_id": "C00211318",
+    "name": "DELOITTE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-08",
+    "last_date": "2024-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00211318/?cycle=2024"
+   },
+   {
+    "committee_id": "C00214866",
+    "name": "STV GROUP INC POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "STV INFRASTRUCTURE PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-24",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00214866/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

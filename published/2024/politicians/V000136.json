@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "bioguide": "V000136",
+ "name": "Gabe Vasquez",
+ "chamber": "house",
+ "state": "NM",
+ "district": "2",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2NM02191",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2NM02191/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00789404",
+   "name": "GABE VASQUEZ FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00789404/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 7040626.0,
+   "disbursements": 7024317.6,
+   "cash_on_hand_end": 39085.13,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5307622.94,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1318450.12,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 391223.41,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 13329.53,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1347584.0,
+  "fec_reported_total": 1328450.12,
+  "n_committees": 364,
+  "top": [
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 41482.0,
+    "n_transactions": 164,
+    "first_date": "2023-11-02",
+    "last_date": "2024-11-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   },
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00679191",
+    "name": "ZINC COLLECTIVE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 13200.0,
+    "n_transactions": 4,
+    "first_date": "2024-06-13",
+    "last_date": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00679191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-07",
+    "last_date": "2024-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-20",
+    "last_date": "2024-07-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-24",
+    "last_date": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-26",
+    "last_date": "2024-07-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-13",
+    "last_date": "2023-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023028",
+    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL COTTON COUNCIL OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-25",
+    "last_date": "2024-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00023028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023580",
+    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+    "committee_type": "Q",
+    "connected_organization": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-13",
+    "last_date": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 365603.34,
+  "support_total": 141040.83,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00797340",
+    "name": "BLUE CD2 NEW MEXICO USA",
+    "amount": 85106.42,
+    "n_expenditures": 22,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2025-02-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00797340/?cycle=2024"
+   },
+   {
+    "committee_id": "C00887042",
+    "name": "WORKERS EN ACCION PAC",
+    "amount": 23914.59,
+    "n_expenditures": 24,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00887042/?cycle=2024"
+   },
+   {
+    "committee_id": "C00606962",
+    "name": "WORKING FAMILIES PARTY PAC",
+    "amount": 20000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00606962/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 10019.82,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00756056",
+    "name": "PROTECT THE VOTE",
+    "amount": 2000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00756056/?cycle=2024"
+   }
+  ],
+  "oppose_total": 3133159.69,
+  "oppose_n_committees": 7,
+  "top_oppose": [
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 2509145.81,
+    "n_expenditures": 22,
+    "first_available_at": "2024-09-10",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844613",
+    "name": "WIN IT BACK PAC",
+    "amount": 260265.06,
+    "n_expenditures": 7,
+    "first_available_at": "2024-09-13",
+    "last_available_at": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00844613/?cycle=2024"
+   },
+   {
+    "committee_id": "C00487470",
+    "name": "CLUB FOR GROWTH ACTION",
+    "amount": 185953.96,
+    "n_expenditures": 8,
+    "first_available_at": "2024-09-04",
+    "last_available_at": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00487470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00886929",
+    "name": "SAFER NM COMMUNITIES",
+    "amount": 68413.82,
+    "n_expenditures": 13,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00886929/?cycle=2024"
+   },
+   {
+    "committee_id": "C00883322",
+    "name": "THE L & C COALITION",
+    "amount": 50000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00883322/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 46381.04,
+    "n_expenditures": 13,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "amount": 13000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

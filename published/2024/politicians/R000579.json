@@ -1,0 +1,291 @@
+{
+ "schema_version": 1,
+ "bioguide": "R000579",
+ "name": "Patrick Ryan",
+ "chamber": "house",
+ "state": "NY",
+ "district": "18",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8NY19223",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8NY19223/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00815290",
+   "name": "PAT RYAN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00815290/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 8143126.11,
+   "disbursements": 8011645.3,
+   "cash_on_hand_end": 167191.36,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 6063033.91,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1343070.34,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 9616.62,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 50000.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 640622.69,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 36782.55,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1152725.0,
+  "fec_reported_total": 1352686.96,
+  "n_committees": 304,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00573261",
+    "name": "END CITIZENS UNITED",
+    "committee_type": "Q",
+    "connected_organization": "LET AMERICA VOTE PAC",
+    "amount": 16600.0,
+    "n_transactions": 7,
+    "first_date": "2023-03-09",
+    "last_date": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00573261/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-20",
+    "last_date": "2024-12-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035451",
+    "name": "AIR LINE PILOTS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AIR LINE PILOTS ASSOCIATION",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-23",
+    "last_date": "2023-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00035451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00679191",
+    "name": "ZINC COLLECTIVE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 13200.0,
+    "n_transactions": 4,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00679191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-22",
+    "last_date": "2024-02-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-11",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003632",
+    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-22",
+    "last_date": "2023-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00003632/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-27",
+    "last_date": "2023-12-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010322",
+    "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
+    "committee_type": "W",
+    "connected_organization": "AMERICAN POSTAL WORKERS UNION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-11",
+    "last_date": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00010322/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 19405.09,
+  "support_total": 2386928.62,
+  "support_n_committees": 8,
+  "top_support": [
+   {
+    "committee_id": "C00835959",
+    "name": "FAIRSHAKE",
+    "amount": 1987660.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00835959/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831404",
+    "name": "WITH HONOR FUND II, INC.",
+    "amount": 176671.16,
+    "n_expenditures": 7,
+    "first_available_at": "2024-09-06",
+    "last_available_at": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00831404/?cycle=2024"
+   },
+   {
+    "committee_id": "C00887141",
+    "name": "NY COMMON GROUND",
+    "amount": 170500.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00887141/?cycle=2024"
+   },
+   {
+    "committee_id": "C00859355",
+    "name": "BATTLEGROUND NEW YORK",
+    "amount": 50125.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00859355/?cycle=2024"
+   },
+   {
+    "committee_id": "C00688655",
+    "name": "EVERYTOWN FOR GUN SAFETY VICTORY FUND (EVERYTOWN VICTORY FUND)",
+    "amount": 760.84,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00688655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00760132",
+    "name": "NYIC POLITICAL ACTION FUND",
+    "amount": 695.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00760132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00754242",
+    "name": "THEY SEE BLUE",
+    "amount": 331.62,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00754242/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835041",
+    "name": "FORWARD BLUE",
+    "amount": 185.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00835041/?cycle=2024"
+   }
+  ],
+  "oppose_total": 70971.05,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00698936",
+    "name": "WFW ACTION FUND INC",
+    "amount": 38280.72,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00698936/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 32690.33,
+    "n_expenditures": 4,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

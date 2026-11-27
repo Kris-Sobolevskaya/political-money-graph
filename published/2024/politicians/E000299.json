@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "E000299",
+ "name": "Veronica Escobar",
+ "chamber": "house",
+ "state": "TX",
+ "district": "16",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8TX16109",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8TX16109/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00653923",
+   "name": "VERONICA ESCOBAR FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00653923/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1343214.49,
+   "disbursements": 1474082.52,
+   "cash_on_hand_end": 115844.62,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 688375.63,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 653087.34,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 31.3,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 179.88,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1540.34,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 649006.0,
+  "fec_reported_total": 653118.64,
+  "n_committees": 195,
+  "top": [
+   {
+    "committee_id": "C00100321",
+    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "L3HARRIS TECHNOLOGIES, INC.",
+    "amount": 12500.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-29",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00100321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685297",
+    "name": "ELECT DEMOCRATIC WOMEN",
+    "committee_type": "Q",
+    "connected_organization": "PRO-CHOICE WOMEN",
+    "amount": 10113.0,
+    "n_transactions": 10,
+    "first_date": "2023-03-16",
+    "last_date": "2024-12-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-05",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-28",
+    "last_date": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-27",
+    "last_date": "2024-03-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-01",
+    "last_date": "2023-12-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077321",
+    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-12-11",
+    "last_date": "2024-07-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-23",
+    "last_date": "2024-05-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-24",
+    "last_date": "2023-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

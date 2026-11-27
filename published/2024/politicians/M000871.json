@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "M000871",
+ "name": "Tracey Mann",
+ "chamber": "house",
+ "state": "KS",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0KS01123",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0KS01123/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00460659",
+   "name": "MANN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00460659/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1523582.68,
+   "disbursements": 867436.85,
+   "cash_on_hand_end": 1753696.84,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 431712.29,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 776188.02,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 254567.77,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 61114.6,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 758835.0,
+  "fec_reported_total": 776188.02,
+  "n_committees": 208,
+  "top": [
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-07",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-15",
+    "last_date": "2024-07-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-23",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023028",
+    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL COTTON COUNCIL OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-25",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00023028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024281",
+    "name": "MEAT INSTITUTE POLITICAL ACTION COMMITTEE ('MEAT PAC')",
+    "committee_type": "Q",
+    "connected_organization": "MEAT INSTITUTE",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-15",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00024281/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-21",
+    "last_date": "2023-03-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-20",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00076182",
+    "name": "NATIONAL TURKEY FEDERATION POLITICAL ACTION COMMITEE/TURPAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL TURKEY FEDERATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-29",
+    "last_date": "2024-02-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00076182/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-23",
+    "last_date": "2023-09-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00123612",
+    "name": "TEXTRON INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "BEECHCRAFT INC. POLITICAL ACTION COMMITTEE (BEECHCRAFT PAC)",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-02-02",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00123612/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

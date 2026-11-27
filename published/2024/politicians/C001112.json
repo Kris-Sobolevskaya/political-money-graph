@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001112",
+ "name": "Salud O. Carbajal",
+ "chamber": "house",
+ "state": "CA",
+ "district": "24",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6CA24303",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6CA24303/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00576041",
+   "name": "SALUD CARBAJAL FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00576041/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2037379.78,
+   "disbursements": 1497496.5,
+   "cash_on_hand_end": 2643869.51,
+   "debts_owed": 1945.71
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1257314.73,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 765262.37,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 14802.68,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 757340.0,
+  "fec_reported_total": 765262.37,
+  "n_committees": 204,
+  "top": [
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+    "amount": 12000.0,
+    "n_transactions": 5,
+    "first_date": "2023-09-26",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-26",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-08",
+    "last_date": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-06",
+    "last_date": "2024-05-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-12",
+    "last_date": "2024-05-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035451",
+    "name": "AIR LINE PILOTS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AIR LINE PILOTS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-05",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00035451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00065219",
+    "name": "WINE INSTITUTE PAC",
+    "committee_type": "Q",
+    "connected_organization": "THE WINE INSTITUTE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-01",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00065219/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NORTHROP GRUMMAN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-28",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00089458",
+    "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-27",
+    "last_date": "2024-06-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00089458/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-23",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 40534.54,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00773788",
+    "name": "SUPPORT OUR FIREFIGHTERS AND PARAMEDICS PAC",
+    "amount": 31153.07,
+    "n_expenditures": 135,
+    "first_available_at": "2023-05-04",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00773788/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831404",
+    "name": "WITH HONOR FUND II, INC.",
+    "amount": 9381.47,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-23",
+    "last_available_at": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00831404/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

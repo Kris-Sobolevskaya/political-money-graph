@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001086",
+ "name": "Diana Harshbarger",
+ "chamber": "house",
+ "state": "TN",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0TN01118",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0TN01118/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00741090",
+   "name": "DIANA FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00741090/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1930833.49,
+   "disbursements": 1415175.06,
+   "cash_on_hand_end": 1450769.13,
+   "debts_owed": 1456793.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 889466.21,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 985847.74,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 15275.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 40244.54,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 977082.0,
+  "fec_reported_total": 985847.74,
+  "n_committees": 279,
+  "top": [
+   {
+    "committee_id": "C00024968",
+    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN OPTOMETRIC ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-14",
+    "last_date": "2024-04-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00024968/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-16",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030809",
+    "name": "NATIONAL COMMUNITY PHARMACISTS ASSOCIATION - PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL COMMUNITY PHARMACISTS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-30",
+    "last_date": "2024-01-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00030809/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-11",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00113159",
+    "name": "EASTMANPAC-POLITICAL ACTION COMMITTEE OF EASTMAN CHEMICAL COMPANY",
+    "committee_type": "Q",
+    "connected_organization": "EASTMAN CHEMICAL COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-25",
+    "last_date": "2024-02-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00113159/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "COMCAST CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-17",
+    "last_date": "2024-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE HOME DEPOT INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-03",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00343459",
+    "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-27",
+    "last_date": "2024-06-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00343459/?cycle=2024"
+   },
+   {
+    "committee_id": "C00359539",
+    "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-28",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00359539/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365502",
+    "name": "BWX TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "BWX TECHNOLOGIES INC",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-13",
+    "last_date": "2024-02-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00365502/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

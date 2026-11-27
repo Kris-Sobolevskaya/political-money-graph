@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001090",
+ "name": "Josh Harder",
+ "chamber": "house",
+ "state": "CA",
+ "district": "9",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8CA10126",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8CA10126/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00639146",
+   "name": "JOSH HARDER FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00639146/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5415539.47,
+   "disbursements": 4876309.57,
+   "cash_on_hand_end": 1688831.72,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 4507023.42,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 590024.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 6819.18,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 74000.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 237672.87,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 578576.0,
+  "fec_reported_total": 596843.18,
+  "n_committees": 183,
+  "top": [
+   {
+    "committee_id": "C00422774",
+    "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "SCHIFF LEADS PAC",
+    "amount": 11600.0,
+    "n_transactions": 3,
+    "first_date": "2024-08-01",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 10446.0,
+    "n_transactions": 27,
+    "first_date": "2023-11-09",
+    "last_date": "2024-11-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-21",
+    "last_date": "2024-08-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-01",
+    "last_date": "2024-07-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-14",
+    "last_date": "2024-02-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-09",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-27",
+    "last_date": "2024-03-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-23",
+    "last_date": "2024-05-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 82504.39,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 81397.31,
+    "n_expenditures": 7,
+    "first_available_at": "2024-02-02",
+    "last_available_at": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00754242",
+    "name": "THEY SEE BLUE",
+    "amount": 1107.08,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00754242/?cycle=2024"
+   }
+  ],
+  "oppose_total": 1377746.02,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 1377746.02,
+    "n_expenditures": 7,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

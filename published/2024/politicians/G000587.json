@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "G000587",
+ "name": "Sylvia R. Garcia",
+ "chamber": "house",
+ "state": "TX",
+ "district": "29",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8TX29052",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8TX29052/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00660555",
+   "name": "SYLVIA GARCIA FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00660555/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 938007.37,
+   "disbursements": 950725.15,
+   "cash_on_hand_end": 371753.81,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 215469.14,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 721070.71,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1467.52,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 709550.0,
+  "fec_reported_total": 721070.71,
+  "n_committees": 180,
+  "top": [
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-28",
+    "last_date": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-30",
+    "last_date": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-05",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005249",
+    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-13",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-25",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-21",
+    "last_date": "2024-02-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-14",
+    "last_date": "2024-03-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012476",
+    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+    "committee_type": "Q",
+    "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-13",
+    "last_date": "2024-08-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00012476/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-15",
+    "last_date": "2024-02-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-01-24",
+    "last_date": "2024-08-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 22.0,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "amount": 22.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-30",
+    "last_available_at": "2024-08-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

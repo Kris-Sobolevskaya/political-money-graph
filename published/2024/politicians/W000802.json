@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "W000802",
+ "name": "Sheldon Whitehouse",
+ "chamber": "senate",
+ "state": "RI",
+ "district": null,
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S6RI00221",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S6RI00221/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00410803",
+   "name": "WHITEHOUSE FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00410803/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4859870.01,
+   "disbursements": 4912387.72,
+   "cash_on_hand_end": 1265387.72,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2700712.67,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 738285.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1418262.08,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2610.26,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 727718.0,
+  "fec_reported_total": 738285.0,
+  "n_committees": 141,
+  "top": [
+   {
+    "committee_id": "C00410092",
+    "name": "PEOPLE'S VOICE PAC",
+    "committee_type": "Q",
+    "connected_organization": "TAMMY BALDWIN VICTORY COMMITTEE",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-28",
+    "last_date": "2023-09-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00410092/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 11700.0,
+    "n_transactions": 4,
+    "first_date": "2023-10-05",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-14",
+    "last_date": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-06",
+    "last_date": "2023-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-27",
+    "last_date": "2023-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023580",
+    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+    "committee_type": "Q",
+    "connected_organization": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-31",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2024-02-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035451",
+    "name": "AIR LINE PILOTS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AIR LINE PILOTS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-29",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00035451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077321",
+    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-18",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00091561",
+    "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION (NARFE)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-16",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00091561/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 76952.76,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00889246",
+    "name": "ROOSEVELT SOCIETY ACTION",
+    "amount": 76952.76,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00889246/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

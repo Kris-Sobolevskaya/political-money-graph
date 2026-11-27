@@ -1,0 +1,237 @@
+{
+ "schema_version": 1,
+ "bioguide": "L000601",
+ "name": "Greg Landsman",
+ "chamber": "house",
+ "state": "OH",
+ "district": "1",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2OH01194",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2OH01194/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00800276",
+   "name": "LANDSMAN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00800276/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3719975.07,
+   "disbursements": 3607908.97,
+   "cash_on_hand_end": 180114.91,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2684339.3,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 941425.65,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 9442.43,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 73396.67,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 11371.02,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 926089.0,
+  "fec_reported_total": 950868.08,
+  "n_committees": 246,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-18",
+    "last_date": "2024-04-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-14",
+    "last_date": "2024-02-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-15",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-05",
+    "last_date": "2024-07-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-02",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "UNITED STEELWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-02",
+    "last_date": "2024-07-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-14",
+    "last_date": "2023-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-16",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009936",
+    "name": "AMERICAN FEDERATION OF GOVT. EMPL. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF GOV'T EMPLOYEES",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-14",
+    "last_date": "2023-10-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00009936/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 36360.23,
+  "support_total": 64606.68,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00612820",
+    "name": "COMMUNITY CHANGE VOTERS",
+    "amount": 50040.25,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00612820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 11035.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-11-19",
+    "last_available_at": "2024-11-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489799",
+    "name": "PLANNED PARENTHOOD VOTES",
+    "amount": 3531.43,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00489799/?cycle=2024"
+   }
+  ],
+  "oppose_total": 29072.05,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 29072.05,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-06",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

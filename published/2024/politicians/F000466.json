@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "bioguide": "F000466",
+ "name": "Brian K. Fitzpatrick",
+ "chamber": "house",
+ "state": "PA",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6PA08277",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6PA08277/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00607416",
+   "name": "BRIAN FITZPATRICK FOR ALL OF US",
+   "fec_url": "https://www.fec.gov/data/committee/C00607416/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 6439520.45,
+   "disbursements": 3476904.72,
+   "cash_on_hand_end": 4422529.98,
+   "debts_owed": 24750.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2294159.91,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2640117.62,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10150.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1470868.87,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 24224.05,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2624003.0,
+  "fec_reported_total": 2650267.62,
+  "n_committees": 617,
+  "top": [
+   {
+    "committee_id": "C00693127",
+    "name": "BUILDING BRIDGES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 11000.0,
+    "n_transactions": 10,
+    "first_date": "2023-03-06",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00693127/?cycle=2024"
+   },
+   {
+    "committee_id": "C00774497",
+    "name": "BIPARTISAN CLIMATE FUND",
+    "committee_type": "V",
+    "connected_organization": "NONE",
+    "amount": 11000.0,
+    "n_transactions": 5,
+    "first_date": "2023-09-15",
+    "last_date": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00774497/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000422",
+    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MEDICAL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-17",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-31",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-02",
+    "last_date": "2024-09-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-01",
+    "last_date": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-08",
+    "last_date": "2024-05-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-26",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003855",
+    "name": "NATIONAL CONFECTIONERS ASSOCIATION OF THE UNITED STATES, INC. POLITICAL ACTION COMMITTEE (CANDY PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CONFECTIONERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-29",
+    "last_date": "2024-03-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00003855/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-04-05",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 45041.53,
+  "support_total": 291362.0,
+  "support_n_committees": 4,
+  "top_support": [
+   {
+    "committee_id": "C00875450",
+    "name": "CENTER FORWARD INITIATIVE INC (CFI)",
+    "amount": 119499.77,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00875450/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 68343.23,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 63519.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-03-28",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523589",
+    "name": "AMERICAN UNITY PAC INC",
+    "amount": 40000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00523589/?cycle=2024"
+   }
+  ],
+  "oppose_total": 1789.52,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00678839",
+    "name": "INDIVISIBLE ACTION",
+    "amount": 1789.52,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00678839/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

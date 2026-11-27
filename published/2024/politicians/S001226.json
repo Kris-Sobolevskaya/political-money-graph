@@ -1,0 +1,235 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001226",
+ "name": "Andrea Salinas",
+ "chamber": "house",
+ "state": "OR",
+ "district": "6",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2OR06066",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2OR06066/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00783480",
+   "name": "JASON MINNICOZZI FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00783480/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5395319.72,
+   "disbursements": 5340129.58,
+   "cash_on_hand_end": 61474.64,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3687290.61,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1456803.31,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10040.3,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 209617.35,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 31568.15,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1449722.0,
+  "fec_reported_total": 1466843.61,
+  "n_committees": 408,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 19264.0,
+    "n_transactions": 53,
+    "first_date": "2023-02-14",
+    "last_date": "2024-11-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   },
+   {
+    "committee_id": "C00679191",
+    "name": "ZINC COLLECTIVE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 13200.0,
+    "n_transactions": 4,
+    "first_date": "2024-05-30",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00679191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685297",
+    "name": "ELECT DEMOCRATIC WOMEN",
+    "committee_type": "Q",
+    "connected_organization": "PRO-CHOICE WOMEN",
+    "amount": 12000.0,
+    "n_transactions": 8,
+    "first_date": "2023-03-16",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
+   },
+   {
+    "committee_id": "C00488387",
+    "name": "TRI-STATE MAXED-OUT WOMEN",
+    "committee_type": "W",
+    "connected_organization": null,
+    "amount": 11000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-30",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00488387/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-08",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-04-20",
+    "last_date": "2024-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-02",
+    "last_date": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-09-21",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-27",
+    "last_date": "2024-02-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 16526.87,
+  "support_total": 14348.35,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 11472.5,
+    "n_expenditures": 3,
+    "first_available_at": "2024-11-19",
+    "last_available_at": "2024-11-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00839407",
+    "name": "GET OUT THE VOTE PAC",
+    "amount": 2875.85,
+    "n_expenditures": 2,
+    "first_available_at": "2026-04-29",
+    "last_available_at": "2026-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00839407/?cycle=2024"
+   }
+  ],
+  "oppose_total": 100783.6,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00882621",
+    "name": "OREGONIANS FOR TRUTH AND ACCOUNTABILITY PAC",
+    "amount": 100783.6,
+    "n_expenditures": 3,
+    "first_available_at": "2024-08-03",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00882621/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": [
+  {
+   "candidate_id": "H2OR06066",
+   "office": "H",
+   "receipts": 5395319.72,
+   "fec_url": "https://www.fec.gov/data/candidate/H2OR06066/?cycle=2024"
+  }
+ ]
+}

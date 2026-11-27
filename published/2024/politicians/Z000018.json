@@ -1,0 +1,264 @@
+{
+ "schema_version": 1,
+ "bioguide": "Z000018",
+ "name": "Ryan K. Zinke",
+ "chamber": "house",
+ "state": "MT",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4MT01041",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4MT01041/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00778159",
+   "name": "COMMANDER ZINKE LEADERSHIP FUND",
+   "fec_url": "https://www.fec.gov/data/committee/C00778159/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 10117220.53,
+   "disbursements": 9546737.64,
+   "cash_on_hand_end": 680531.01,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 7952758.75,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1290717.56,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 249.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 838449.07,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 35046.15,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 711975.0,
+  "fec_reported_total": 1290966.56,
+  "n_committees": 294,
+  "top": [
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-25",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-02",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00015933",
+    "name": "PINNACLE WEST CAPITAL CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "PINNACLE WEST CAPITAL CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-13",
+    "last_date": "2024-02-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00015933/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-21",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035006",
+    "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+    "committee_type": "Q",
+    "connected_organization": "CHEVRON CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-01",
+    "last_date": "2024-07-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00035006/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-30",
+    "last_date": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "committee_type": "Y",
+    "connected_organization": "COLE COMBINED COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-12",
+    "last_date": "2024-06-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00239780",
+    "name": "PHILIPS NORTH AMERICA LLC POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "PHILIPS NORTH AMERICA LLC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-13",
+    "last_date": "2024-03-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00239780/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "COMCAST CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-28",
+    "last_date": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE HOME DEPOT INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-11",
+    "last_date": "2024-02-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 163648.99,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 122750.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00541433",
+    "name": "HUNTER ACTION FUND (HAF)",
+    "amount": 36187.4,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00541433/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 4711.59,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-06",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 4185839.57,
+  "oppose_n_committees": 4,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 3741582.28,
+    "n_expenditures": 19,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 419932.36,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891135",
+    "name": "SAVE WESTERN CULTURE",
+    "amount": 23936.04,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00891135/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692319",
+    "name": "VPP",
+    "amount": 388.89,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00692319/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

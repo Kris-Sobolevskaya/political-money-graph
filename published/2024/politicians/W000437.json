@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "bioguide": "W000437",
+ "name": "Roger F. Wicker",
+ "chamber": "senate",
+ "state": "MS",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S8MS00196",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S8MS00196/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00443218",
+   "name": "WICKER FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00443218/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 7420578.92,
+   "disbursements": 6979484.06,
+   "cash_on_hand_end": 2994748.81,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3901123.07,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2282995.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1235076.24,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1384.61,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2420884.0,
+  "fec_reported_total": 2282995.0,
+  "n_committees": 540,
+  "top": [
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 27100.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-23",
+    "last_date": "2023-03-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20400.0,
+    "n_transactions": 4,
+    "first_date": "2024-02-29",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00293910",
+    "name": "AMERICAN ASSOCIATION OF ORTHODONTISTS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION OF ORTHODONTISTS",
+    "amount": 12500.0,
+    "n_transactions": 6,
+    "first_date": "2023-06-01",
+    "last_date": "2024-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00293910/?cycle=2024"
+   },
+   {
+    "committee_id": "C00516864",
+    "name": "AUSTAL USA LLC FEDERAL POLITICAL ACTION COMMITTIEE",
+    "committee_type": "Q",
+    "connected_organization": "AUSTAL USA, LLC",
+    "amount": 10800.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-19",
+    "last_date": "2024-08-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00516864/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-03",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002790",
+    "name": "OLIN CORPORATION GOOD GOVERNMENT FUND (OLIN WINCHESTER GOOD GOVERNMENT FUND)",
+    "committee_type": "Q",
+    "connected_organization": "OLIN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-13",
+    "last_date": "2024-09-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00002790/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002881",
+    "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-10",
+    "last_date": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003764",
+    "name": "NATIONAL RESTAURANT ASSOCIATION PAC (RESTAURANT PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RESTAURANT ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-14",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00003764/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-18",
+    "last_date": "2023-06-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "committee_type": "Q",
+    "connected_organization": "MORTGAGE BANKERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-20",
+    "last_date": "2024-02-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 402640.0,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00772152",
+    "name": "ELECT PRINCIPLED VETERANS FUND (EPV FUND)",
+    "amount": 346640.0,
+    "n_expenditures": 3,
+    "first_available_at": "2023-11-14",
+    "last_available_at": "2024-03-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00772152/?cycle=2024"
+   },
+   {
+    "committee_id": "C00850487",
+    "name": "CONSERVATIVE LEADERS OF AMERICA",
+    "amount": 56000.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-03-10",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00850487/?cycle=2024"
+   }
+  ],
+  "oppose_total": 21910.0,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00870642",
+    "name": "AMERICA FIRST PRIORITIES PAC",
+    "amount": 21910.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-03-09",
+    "last_available_at": "2024-03-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00870642/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

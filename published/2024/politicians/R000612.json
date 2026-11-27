@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "R000612",
+ "name": "John W. Rose",
+ "chamber": "house",
+ "state": "TN",
+ "district": "6",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8TN06094",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8TN06094/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00652743",
+   "name": "JOHN ROSE FOR TENNESSEE",
+   "fec_url": "https://www.fec.gov/data/committee/C00652743/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1861461.35,
+   "disbursements": 1710030.03,
+   "cash_on_hand_end": 983754.33,
+   "debts_owed": 974129.54
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1287826.89,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 310723.83,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 200000.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 58910.63,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 280812.0,
+  "fec_reported_total": 310723.83,
+  "n_committees": 92,
+  "top": [
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-08",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "committee_type": "Q",
+    "connected_organization": "MORTGAGE BANKERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-28",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-15",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-15",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00043463",
+    "name": "MANUFACTURED HOUSING INSTITUTE PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-18",
+    "last_date": "2023-12-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00043463/?cycle=2024"
+   },
+   {
+    "committee_id": "C00193631",
+    "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE FARM CREDIT COUNCIL",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-06",
+    "last_date": "2024-09-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00193631/?cycle=2024"
+   },
+   {
+    "committee_id": "C00363945",
+    "name": "SYNGENTA CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-29",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00363945/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-07-29",
+    "last_date": "2024-08-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 7000.0,
+    "n_transactions": 4,
+    "first_date": "2023-10-24",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 6000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-06",
+    "last_date": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

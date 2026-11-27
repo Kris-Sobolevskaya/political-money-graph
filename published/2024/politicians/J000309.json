@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "J000309",
+ "name": "Jonathan L. Jackson",
+ "chamber": "house",
+ "state": "IL",
+ "district": "1",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2IL01349",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2IL01349/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00802603",
+   "name": "JONATHAN JACKSON FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00802603/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 654094.58,
+   "disbursements": 601509.69,
+   "cash_on_hand_end": 53688.09,
+   "debts_owed": 27000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 303724.26,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 347300.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3070.32,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 299567.0,
+  "fec_reported_total": 347300.0,
+  "n_committees": 125,
+  "top": [
+   {
+    "committee_id": "C00830547",
+    "name": "ILLINOIS BLACK BUSINESS POLITICAL ACTION FUND, INC.",
+    "committee_type": "N",
+    "connected_organization": "ILLINOIS STATE BLACK CHAMBER OF COMMERCE, INC.",
+    "amount": 15000.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-02",
+    "last_date": "2023-01-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00830547/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-21",
+    "last_date": "2023-09-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00199711",
+    "name": "HEALTH CARE SERVICE CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "HEALTH CARE SERVICE CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-07-11",
+    "last_date": "2024-07-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00199711/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE HOME DEPOT INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-23",
+    "last_date": "2023-11-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00344234",
+    "name": "PAC TO THE FUTURE",
+    "committee_type": "Q",
+    "connected_organization": "PELOSI",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-07",
+    "last_date": "2023-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00344234/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 8000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-06",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-16",
+    "last_date": "2023-03-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032979",
+    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-17",
+    "last_date": "2024-07-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00032979/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 5500.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-21",
+    "last_date": "2024-05-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 5100.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-28",
+    "last_date": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

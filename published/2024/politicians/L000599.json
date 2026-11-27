@@ -1,0 +1,318 @@
+{
+ "schema_version": 1,
+ "bioguide": "L000599",
+ "name": "Michael Lawler",
+ "chamber": "house",
+ "state": "NY",
+ "district": "17",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2NY17162",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2NY17162/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00815415",
+   "name": "LAWLER FOR CONGRESS, INC.",
+   "fec_url": "https://www.fec.gov/data/committee/C00815415/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 8387801.92,
+   "disbursements": 8256895.05,
+   "cash_on_hand_end": 169368.52,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3863417.03,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2326002.96,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 24651.9,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 2046707.71,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 127022.32,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2275165.0,
+  "fec_reported_total": 2350654.86,
+  "n_committees": 597,
+  "top": [
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-01",
+    "last_date": "2024-12-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00784694",
+    "name": "TKJ PAC",
+    "committee_type": "Q",
+    "connected_organization": "KEAN",
+    "amount": 10900.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-23",
+    "last_date": "2024-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00784694/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005249",
+    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-02",
+    "last_date": "2024-05-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-23",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-23",
+    "last_date": "2024-04-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-20",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-28",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-09",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-01-17",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-22",
+    "last_date": "2023-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 11194.98,
+  "support_total": 1547212.35,
+  "support_n_committees": 6,
+  "top_support": [
+   {
+    "committee_id": "C00488742",
+    "name": "NATIONAL ASSOCIATION OF REALTORS CONGRESSIONAL FUND",
+    "amount": 1384692.1,
+    "n_expenditures": 9,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00488742/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 111945.0,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523589",
+    "name": "AMERICAN UNITY PAC INC",
+    "amount": 33000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00523589/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 13200.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865352",
+    "name": "NEW LEADERS 2024",
+    "amount": 4118.75,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00865352/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 256.5,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   }
+  ],
+  "oppose_total": 7780306.47,
+  "oppose_n_committees": 7,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 4791320.66,
+    "n_expenditures": 16,
+    "first_available_at": "2024-09-12",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 1827709.23,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540443",
+    "name": "GIFFORDS PAC",
+    "amount": 829995.69,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-15",
+    "last_available_at": "2024-09-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00540443/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 219542.57,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00859355",
+    "name": "BATTLEGROUND NEW YORK",
+    "amount": 88266.14,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00859355/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891135",
+    "name": "SAVE WESTERN CULTURE",
+    "amount": 22259.68,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00891135/?cycle=2024"
+   },
+   {
+    "committee_id": "C00760132",
+    "name": "NYIC POLITICAL ACTION FUND",
+    "amount": 1212.5,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00760132/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

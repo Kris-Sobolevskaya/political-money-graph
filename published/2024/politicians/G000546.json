@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "G000546",
+ "name": "Sam Graves",
+ "chamber": "house",
+ "state": "MO",
+ "district": "6",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0MO06073",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0MO06073/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00359034",
+   "name": "GRAVES FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00359034/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2787183.53,
+   "disbursements": 1752968.85,
+   "cash_on_hand_end": 2413988.07,
+   "debts_owed": 56784.43
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 865694.71,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1761739.68,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 18467.52,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 141281.62,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1690860.0,
+  "fec_reported_total": 1761739.68,
+  "n_committees": 354,
+  "top": [
+   {
+    "committee_id": "C00107300",
+    "name": "AMERICAN AIRLINES INC. POLITICAL ACTION COMMITTEE (AAPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN AIRLINES INC.",
+    "amount": 12500.0,
+    "n_transactions": 7,
+    "first_date": "2023-01-03",
+    "last_date": "2024-12-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00107300/?cycle=2024"
+   },
+   {
+    "committee_id": "C00118208",
+    "name": "AMERICAN ROAD & TRANSPORTATION BUILDERS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ROAD AND TRANSPORTATION BUILDERS ASSOC. (ARTBA)",
+    "amount": 12500.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-20",
+    "last_date": "2024-12-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00118208/?cycle=2024"
+   },
+   {
+    "committee_id": "C00479899",
+    "name": "WOOLPERT, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "WOOLPERT, INC.",
+    "amount": 12500.0,
+    "n_transactions": 8,
+    "first_date": "2023-01-13",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00479899/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-02",
+    "last_date": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002881",
+    "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-10",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00002881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004101",
+    "name": "NATIONAL UTILITY CONTRACTORS ASSOCIATION LEGISLATIVE INFORMATION AND ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL UTILITY CONTRACTORS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-11",
+    "last_date": "2024-04-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00004101/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-04-12",
+    "last_date": "2024-08-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009282",
+    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+    "committee_type": "Q",
+    "connected_organization": "NORFOLK SOUTHERN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-14",
+    "last_date": "2024-04-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00009282/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-23",
+    "last_date": "2024-03-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-24",
+    "last_date": "2024-02-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

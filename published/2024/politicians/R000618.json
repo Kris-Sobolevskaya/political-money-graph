@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "bioguide": "R000618",
+ "name": "Pete Ricketts",
+ "chamber": "senate",
+ "state": "NE",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S6NE00129",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S6NE00129/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00832436",
+   "name": "PETE RICKETTS FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00832436/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5876228.08,
+   "disbursements": 5388941.16,
+   "cash_on_hand_end": 486969.11,
+   "debts_owed": 6000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1698880.62,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1384794.44,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 120067.59,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 2617233.2,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 55252.23,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 810024.0,
+  "fec_reported_total": 1384794.44,
+  "n_committees": 205,
+  "top": [
+   {
+    "committee_id": "C00762682",
+    "name": "STEER PAC",
+    "committee_type": "Q",
+    "connected_organization": "COWBOY VICTORY COMMITTEE II",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-08",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00762682/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-07",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005249",
+    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-28",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 9,
+    "first_date": "2023-03-07",
+    "last_date": "2024-08-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077321",
+    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-08",
+    "last_date": "2024-06-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00097865",
+    "name": "NATSO INC. NATSO PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-01",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00097865/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144766",
+    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-15",
+    "last_date": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00144766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00149104",
+    "name": "CHS INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-10",
+    "last_date": "2024-03-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00149104/?cycle=2024"
+   },
+   {
+    "committee_id": "C00346353",
+    "name": "CRH AMERICAS, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "CRH AMERICAS, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-29",
+    "last_date": "2024-05-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00346353/?cycle=2024"
+   },
+   {
+    "committee_id": "C00376343",
+    "name": "NATIONAL CORN GROWERS ASSOCIATION PAC (CORNPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CORN GROWERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-27",
+    "last_date": "2024-06-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00376343/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 14419.93,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 9036.32,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 5383.61,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

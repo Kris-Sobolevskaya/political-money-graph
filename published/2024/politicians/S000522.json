@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "bioguide": "S000522",
+ "name": "Christopher H. Smith",
+ "chamber": "house",
+ "state": "NJ",
+ "district": "4",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8NJ04014",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8NJ04014/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00096412",
+   "name": "FRIENDS OF CHRIS SMITH",
+   "fec_url": "https://www.fec.gov/data/committee/C00096412/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 838736.82,
+   "disbursements": 701104.91,
+   "cash_on_hand_end": 364065.17,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 489738.53,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 300025.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 3200.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 44881.45,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 891.84,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 298451.0,
+  "fec_reported_total": 303225.0,
+  "n_committees": 87,
+  "top": [
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 15051.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-27",
+    "last_date": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-09",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-15",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00155440",
+    "name": "PLUMBERS & PIPEFITTERS LOCAL NO 9 POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "UNITED ASSOCIATION POLITICAL EDUCATION COMMITTEE (UNITED ASSOCIATION OF JOURNEYMEN AND APP",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-23",
+    "last_date": "2023-09-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00155440/?cycle=2024"
+   },
+   {
+    "committee_id": "C00267849",
+    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "*ALLIED PILOTS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-12-14",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00267849/?cycle=2024"
+   },
+   {
+    "committee_id": "C00332296",
+    "name": "SUSAN B. ANTHONY LIST. INC. CANDIDATE FUND (DBA SUSAN B. ANTHONY PRO-LIFE AMERICA CANDIDATE FUND)",
+    "committee_type": "Q",
+    "connected_organization": "SUSAN B. ANTHONY LIST, INC. (DBA SUSAN B. ANTHONY PRO-LIFE AMERICA)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-02",
+    "last_date": "2024-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00332296/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-01",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 9000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-20",
+    "last_date": "2024-08-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00013961",
+    "name": "SHEET METAL & AIR CONDITIONING CONTRACTORS' NATIONAL ASSOC., INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SHEET METAL & AIR CONDITIONING CONTRACTORS' NATIONAL ASSOC., INC.",
+    "amount": 8500.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-01",
+    "last_date": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00013961/?cycle=2024"
+   },
+   {
+    "committee_id": "C00383950",
+    "name": "NATIONAL ELEVATOR CONSTRUCTORS PAC/ INTN'L  UNION OF ELEVATOR CONSTRUCTORS (NEC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION OF ELEVATOR CONSTRUCTORS",
+    "amount": 6500.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-14",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00383950/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 130304.19,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00671685",
+    "name": "AUTISM HEAR US NOW PAC",
+    "amount": 113655.47,
+    "n_expenditures": 342,
+    "first_available_at": "2023-02-02",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00671685/?cycle=2024"
+   },
+   {
+    "committee_id": "C00773788",
+    "name": "SUPPORT OUR FIREFIGHTERS AND PARAMEDICS PAC",
+    "amount": 14978.36,
+    "n_expenditures": 90,
+    "first_available_at": "2024-05-02",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00773788/?cycle=2024"
+   },
+   {
+    "committee_id": "C00260331",
+    "name": "NEW JERSEY RIGHT TO  LIFE COMMITTEE FEDERAL PAC",
+    "amount": 1670.36,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00260331/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

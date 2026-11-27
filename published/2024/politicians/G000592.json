@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "bioguide": "G000592",
+ "name": "Jared F. Golden",
+ "chamber": "house",
+ "state": "ME",
+ "district": "2",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8ME02185",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8ME02185/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00653816",
+   "name": "COMMITTEE TO ELECT JARED GOLDEN",
+   "fec_url": "https://www.fec.gov/data/committee/C00653816/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 7943838.27,
+   "disbursements": 7851798.65,
+   "cash_on_hand_end": 126729.88,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 6258176.78,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1003326.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 9529.86,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 528126.4,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 144679.23,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1031990.0,
+  "fec_reported_total": 1012855.86,
+  "n_committees": 280,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00786830",
+    "name": "WELCOMEPAC",
+    "committee_type": "W",
+    "connected_organization": null,
+    "amount": 16500.0,
+    "n_transactions": 5,
+    "first_date": "2024-06-07",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00786830/?cycle=2024"
+   },
+   {
+    "committee_id": "C00574970",
+    "name": "FAIR SHOT PAC",
+    "committee_type": "Q",
+    "connected_organization": "CLARK",
+    "amount": 15000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-29",
+    "last_date": "2024-11-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00574970/?cycle=2024"
+   },
+   {
+    "committee_id": "C00617803",
+    "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+    "committee_type": "Q",
+    "connected_organization": "JEFFRIES",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-21",
+    "last_date": "2024-11-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00617803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-07",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-28",
+    "last_date": "2024-08-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-01",
+    "last_date": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-02",
+    "last_date": "2024-09-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-17",
+    "last_date": "2024-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-11",
+    "last_date": "2024-05-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 16974.2,
+  "support_total": 1388474.25,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00831404",
+    "name": "WITH HONOR FUND II, INC.",
+    "amount": 934848.8,
+    "n_expenditures": 8,
+    "first_available_at": "2024-09-04",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00831404/?cycle=2024"
+   },
+   {
+    "committee_id": "C00648808",
+    "name": "VETERANS FOR RESPONSIBLE LEADERSHIP",
+    "amount": 240000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-11-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00648808/?cycle=2024"
+   },
+   {
+    "committee_id": "C00568444",
+    "name": "CENTER FORWARD COMMITTEE",
+    "amount": 95000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00568444/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 65820.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00786830",
+    "name": "WELCOMEPAC",
+    "amount": 32875.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-26",
+    "last_available_at": "2024-07-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00786830/?cycle=2024"
+   },
+   {
+    "committee_id": "C00771865",
+    "name": "AMERICAN VETERANS SUPPORT GROUP PAC",
+    "amount": 17918.45,
+    "n_expenditures": 119,
+    "first_available_at": "2023-06-29",
+    "last_available_at": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00771865/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865352",
+    "name": "NEW LEADERS 2024",
+    "amount": 2012.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00865352/?cycle=2024"
+   }
+  ],
+  "oppose_total": 6473885.29,
+  "oppose_n_committees": 5,
+  "top_oppose": [
+   {
+    "committee_id": "C00571588",
+    "name": "RESTORATION OF AMERICA PAC",
+    "amount": 3126919.28,
+    "n_expenditures": 7,
+    "first_available_at": "2024-08-16",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00571588/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 2368421.01,
+    "n_expenditures": 27,
+    "first_available_at": "2024-09-18",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00890335",
+    "name": "STRATEGIC MAJORITY PAC",
+    "amount": 473545.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00890335/?cycle=2024"
+   },
+   {
+    "committee_id": "C00852244",
+    "name": "POLE POSITION PAC",
+    "amount": 455000.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-09-22",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00852244/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 50000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-05",
+    "last_available_at": "2024-09-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

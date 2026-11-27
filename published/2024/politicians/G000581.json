@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "bioguide": "G000581",
+ "name": "Vicente Gonzalez",
+ "chamber": "house",
+ "state": "TX",
+ "district": "34",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6TX15162",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6TX15162/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00592659",
+   "name": "VICENTE GONZALEZ FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00592659/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3109468.0,
+   "disbursements": 3131362.07,
+   "cash_on_hand_end": 282059.76,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1562807.29,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1509721.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 21350.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5589.71,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1500597.0,
+  "fec_reported_total": 1519721.0,
+  "n_committees": 395,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00441311",
+    "name": "CNG HOLDINGS, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "CNG HOLDINGS, INC.",
+    "amount": 12500.0,
+    "n_transactions": 3,
+    "first_date": "2024-01-25",
+    "last_date": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00441311/?cycle=2024"
+   },
+   {
+    "committee_id": "C00232843",
+    "name": "INFIN, A FINANCIAL SERVICES ALLIANCE, INC. PAC ('INFIN PAC')",
+    "committee_type": "Q",
+    "connected_organization": "INFIN, A FINANCIAL SERVICES ALLIANCE, INC.",
+    "amount": 11000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-26",
+    "last_date": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00232843/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-05",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-06-14",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005249",
+    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-21",
+    "last_date": "2024-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-23",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-21",
+    "last_date": "2023-12-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-08",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012476",
+    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+    "committee_type": "Q",
+    "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-13",
+    "last_date": "2024-08-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00012476/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 14857.77,
+  "support_total": 1306529.44,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00488742",
+    "name": "NATIONAL ASSOCIATION OF REALTORS CONGRESSIONAL FUND",
+    "amount": 966989.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00488742/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 210380.27,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00113241",
+    "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "amount": 93686.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00113241/?cycle=2024"
+   },
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 12410.4,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-02",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 11460.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00856807",
+    "name": "TEXAS DEMOCRATIC ALLIANCE POLITICAL ACTION COMMITTEE",
+    "amount": 9228.77,
+    "n_expenditures": 17,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00856807/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865352",
+    "name": "NEW LEADERS 2024",
+    "amount": 2375.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00865352/?cycle=2024"
+   }
+  ],
+  "oppose_total": 1358604.16,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 1345604.16,
+    "n_expenditures": 18,
+    "first_available_at": "2024-09-18",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "amount": 13000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

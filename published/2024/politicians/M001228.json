@@ -1,0 +1,253 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001228",
+ "name": "Celeste Maloy",
+ "chamber": "house",
+ "state": "UT",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4UT02296",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4UT02296/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00842765",
+   "name": "CELESTE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00842765/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1922683.97,
+   "disbursements": 1815662.54,
+   "cash_on_hand_end": 107021.43,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 857462.82,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 921940.74,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 7250.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 32402.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 103628.41,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 930547.0,
+  "fec_reported_total": 929190.74,
+  "n_committees": 217,
+  "top": [
+   {
+    "committee_id": "C00327189",
+    "name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
+    "committee_type": "W",
+    "connected_organization": "MCMORRIS RODGERS WIN THE FUTURE FUND",
+    "amount": 35000.0,
+    "n_transactions": 7,
+    "first_date": "2023-06-29",
+    "last_date": "2024-07-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00327189/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570945",
+    "name": "E-PAC",
+    "committee_type": "Q",
+    "connected_organization": "STEFANIK",
+    "amount": 25000.0,
+    "n_transactions": 5,
+    "first_date": "2023-11-15",
+    "last_date": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00570945/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 23500.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-12",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-18",
+    "last_date": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-10-10",
+    "last_date": "2024-08-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-21",
+    "last_date": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523589",
+    "name": "AMERICAN UNITY PAC INC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-22",
+    "last_date": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00523589/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "committee_type": "Q",
+    "connected_organization": "TEAM HUDSON",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-22",
+    "last_date": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "committee_type": "Q",
+    "connected_organization": "EMMER VICTORY COMMITTEE",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-11-02",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 17500.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-08",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 50000.0,
+  "support_total": 80579.48,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00845974",
+    "name": "DUTY SERVICE HONOR",
+    "amount": 69952.98,
+    "n_expenditures": 18,
+    "first_available_at": "2023-08-17",
+    "last_available_at": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00845974/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540203",
+    "name": "DEFENDING MAIN STREET SUPERPAC INC.",
+    "amount": 5626.5,
+    "n_expenditures": 2,
+    "first_available_at": "2024-04-16",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00540203/?cycle=2024"
+   },
+   {
+    "committee_id": "C00877233",
+    "name": "AMERICAN CONSERVATION COALITION PAC (ACC PAC)",
+    "amount": 5000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-21",
+    "last_available_at": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00877233/?cycle=2024"
+   }
+  ],
+  "oppose_total": 27000.0,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00847574",
+    "name": "TO FORM A MORE PERFECT UNION",
+    "amount": 19000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2023-08-19",
+    "last_available_at": "2023-08-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00847574/?cycle=2024"
+   },
+   {
+    "committee_id": "C00833566",
+    "name": "CONSTITUTIONAL CONSERVATIVES FUND",
+    "amount": 8000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-21",
+    "last_available_at": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00833566/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": [
+  {
+   "candidate_id": "H4UT02296",
+   "office": "H",
+   "receipts": 1922683.97,
+   "fec_url": "https://www.fec.gov/data/candidate/H4UT02296/?cycle=2024"
+  }
+ ]
+}

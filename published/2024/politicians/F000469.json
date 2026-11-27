@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "F000469",
+ "name": "Russ Fulcher",
+ "chamber": "house",
+ "state": "ID",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8ID01124",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8ID01124/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00648295",
+   "name": "RUSS FULCHER FOR IDAHO",
+   "fec_url": "https://www.fec.gov/data/committee/C00648295/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 637624.63,
+   "disbursements": 626902.72,
+   "cash_on_hand_end": 180008.72,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 275899.51,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 350950.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10775.12,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 341908.0,
+  "fec_reported_total": 350950.0,
+  "n_committees": 111,
+  "top": [
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-16",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010082",
+    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-06",
+    "last_date": "2024-04-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00010082/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-01",
+    "last_date": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "COMCAST CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-04-17",
+    "last_date": "2024-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00250753",
+    "name": "AUTO CARE ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AUTO CARE ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-06",
+    "last_date": "2024-08-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00250753/?cycle=2024"
+   },
+   {
+    "committee_id": "C00390674",
+    "name": "FREEDOM FUND",
+    "committee_type": "Q",
+    "connected_organization": "CRAPO",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-16",
+    "last_date": "2023-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00390674/?cycle=2024"
+   },
+   {
+    "committee_id": "C00426775",
+    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "CHARTER COMMUNICATIONS INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-24",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00426775/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-08",
+    "last_date": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 8000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-21",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00041608",
+    "name": "POTLATCHDELTIC CORPORATION POLITICAL ACTION COMMITTEE (POTLATCHDELTIC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "POTLATCHDELTIC CORPORATION",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-12",
+    "last_date": "2024-03-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00041608/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

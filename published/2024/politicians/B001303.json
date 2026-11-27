@@ -1,0 +1,216 @@
+{
+ "schema_version": 1,
+ "bioguide": "B001303",
+ "name": "Lisa Blunt Rochester",
+ "chamber": "senate",
+ "state": "DE",
+ "district": null,
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S4DE00060",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S4DE00060/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00843391",
+   "name": "LISA BLUNT ROCHESTER FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00843391/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 9934497.35,
+   "disbursements": 9790040.17,
+   "cash_on_hand_end": 144457.18,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 6039846.28,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2365766.13,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 268.1,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1526921.84,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1695.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2087473.0,
+  "fec_reported_total": 2365766.13,
+  "n_committees": 466,
+  "top": [
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 12500.0,
+    "n_transactions": 4,
+    "first_date": "2023-12-06",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-19",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-26",
+    "last_date": "2024-09-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003764",
+    "name": "NATIONAL RESTAURANT ASSOCIATION PAC (RESTAURANT PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RESTAURANT ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-06",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00003764/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009282",
+    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+    "committee_type": "Q",
+    "connected_organization": "NORFOLK SOUTHERN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-03",
+    "last_date": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00009282/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-17",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040279",
+    "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "ABBOTT LABORATORIES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-17",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00040279/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-19",
+    "last_date": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00066472",
+    "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION POLITICAL ACTION COMMITTEE (INSURING AMERICA PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-11-20",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00066472/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 14000.0,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "amount": 14000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": [
+  {
+   "candidate_id": "H6DE00206",
+   "office": "H",
+   "receipts": 1147244.55,
+   "fec_url": "https://www.fec.gov/data/candidate/H6DE00206/?cycle=2024"
+  }
+ ]
+}

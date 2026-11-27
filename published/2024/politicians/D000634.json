@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "bioguide": "D000634",
+ "name": "Troy Downing",
+ "chamber": "house",
+ "state": "MT",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4MT02098",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4MT02098/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00855288",
+   "name": "TROY DOWNING FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00855288/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2943575.08,
+   "disbursements": 2832044.58,
+   "cash_on_hand_end": 111530.5,
+   "debts_owed": 999883.34
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1419719.25,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 350535.1,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 1085002.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 33092.26,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 55226.47,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 306326.0,
+  "fec_reported_total": 350535.1,
+  "n_committees": 109,
+  "top": [
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-05",
+    "last_date": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-18",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-22",
+    "last_date": "2024-07-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00165159",
+    "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-09",
+    "last_date": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00165159/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-29",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-08",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "committee_type": "Q",
+    "connected_organization": "EMMER VICTORY COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-04",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00661272",
+    "name": "WITH HONOR PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-27",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00661272/?cycle=2024"
+   },
+   {
+    "committee_id": "C00746529",
+    "name": "NORTH DAKOTA PETROLEUM COUNCIL, INC. FEDERAL PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-01",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00746529/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-16",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 726839.59,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 509959.16,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-29",
+    "last_available_at": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00772152",
+    "name": "ELECT PRINCIPLED VETERANS FUND (EPV FUND)",
+    "amount": 215052.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-05-08",
+    "last_available_at": "2024-05-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00772152/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1828.43,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

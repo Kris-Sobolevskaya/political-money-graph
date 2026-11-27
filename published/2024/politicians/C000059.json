@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "bioguide": "C000059",
+ "name": "Ken Calvert",
+ "chamber": "house",
+ "state": "CA",
+ "district": "41",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2CA37023",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2CA37023/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00257337",
+   "name": "KEN CALVERT FOR CONGRESS COMMITTEE",
+   "fec_url": "https://www.fec.gov/data/committee/C00257337/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 8056905.14,
+   "disbursements": 7864571.94,
+   "cash_on_hand_end": 262135.61,
+   "debts_owed": 15464.64
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 4783169.87,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2154529.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1107436.64,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 11769.63,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2062806.0,
+  "fec_reported_total": 2154529.0,
+  "n_committees": 510,
+  "top": [
+   {
+    "committee_id": "C00439521",
+    "name": "AMERICAN SECURITY PAC",
+    "committee_type": "Q",
+    "connected_organization": "MIKE ROGERS VICTORY",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-23",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00439521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00142711",
+    "name": "THE BOEING COMPANY PAC",
+    "committee_type": "Q",
+    "connected_organization": "THE BOEING COMPANY",
+    "amount": 11000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-21",
+    "last_date": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00142711/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-05",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-16",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024869",
+    "name": "GENERAL ELECTRIC COMPANY AEROSPACE EMPLOYEE POLITICAL ACTION COMMITTEE (GE AEROSPACE PAC)",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL ELECTRIC COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-08",
+    "last_date": "2023-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00024869/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027532",
+    "name": "AMERICAN MARITIME OFFICERS VOLUNTARY POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MARITIME OFFICERS",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-07",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00027532/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-13",
+    "last_date": "2024-05-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034272",
+    "name": "NATIONAL CHICKEN COUNCIL POLITICAL ACTION COMMITTEE (FKA) NATIONAL BROILER COUNCIL PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CHICKEN COUNCIL",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-16",
+    "last_date": "2024-08-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00034272/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035006",
+    "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+    "committee_type": "Q",
+    "connected_organization": "CHEVRON CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-15",
+    "last_date": "2024-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00035006/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-03",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 219585.47,
+  "support_n_committees": 8,
+  "top_support": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 103513.75,
+    "n_expenditures": 5,
+    "first_available_at": "2024-02-02",
+    "last_available_at": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00608943",
+    "name": "CLEARPATH ACTION FUND, INC.",
+    "amount": 50375.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-18",
+    "last_available_at": "2024-10-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00608943/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 23144.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00716704",
+    "name": "PROTECT AND SERVE PAC",
+    "amount": 16001.99,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00716704/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523241",
+    "name": "SPECIAL OPERATIONS FOR AMERICA",
+    "amount": 11666.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00523241/?cycle=2024"
+   },
+   {
+    "committee_id": "C00525824",
+    "name": "PEACE THROUGH STRENGTH PAC",
+    "amount": 9517.78,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00525824/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 5124.7,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 242.25,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   }
+  ],
+  "oppose_total": 7004400.31,
+  "oppose_n_committees": 10,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 4820972.88,
+    "n_expenditures": 15,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00688655",
+    "name": "EVERYTOWN FOR GUN SAFETY VICTORY FUND (EVERYTOWN VICTORY FUND)",
+    "amount": 560393.88,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00688655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 409619.76,
+    "n_expenditures": 11,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00688580",
+    "name": "TERM LIMITS ACTION",
+    "amount": 371761.5,
+    "n_expenditures": 4,
+    "first_available_at": "2024-02-13",
+    "last_available_at": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00688580/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 313264.5,
+    "n_expenditures": 5,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   },
+   {
+    "committee_id": "C00550970",
+    "name": "EQUALITY PAC",
+    "amount": 169834.47,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00550970/?cycle=2024"
+   },
+   {
+    "committee_id": "C00757419",
+    "name": "SD PAC",
+    "amount": 132000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00757419/?cycle=2024"
+   },
+   {
+    "committee_id": "C00740225",
+    "name": "NRDC ACTION VOTES",
+    "amount": 100000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00740225/?cycle=2024"
+   },
+   {
+    "committee_id": "C00884874",
+    "name": "SP25",
+    "amount": 100000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00884874/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692319",
+    "name": "VPP",
+    "amount": 26553.32,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00692319/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

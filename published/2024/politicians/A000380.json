@@ -1,0 +1,225 @@
+{
+ "schema_version": 1,
+ "bioguide": "A000380",
+ "name": "Gabe Amo",
+ "chamber": "house",
+ "state": "RI",
+ "district": "1",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4RI01265",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4RI01265/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00838060",
+   "name": "GABE AMO FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00838060/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2575711.85,
+   "disbursements": 1641064.36,
+   "cash_on_hand_end": 934647.49,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1895824.57,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 675562.51,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 21.02,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4303.75,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 658432.0,
+  "fec_reported_total": 675562.51,
+  "n_committees": 205,
+  "top": [
+   {
+    "committee_id": "C00448746",
+    "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 57 POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "amount": 16000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-31",
+    "last_date": "2024-06-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00448746/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-29",
+    "last_date": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-12",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00403592",
+    "name": "NARRAGANSETT BAY PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-26",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00403592/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-06",
+    "last_date": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029447",
+    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
+    "amount": 12000.0,
+    "n_transactions": 4,
+    "first_date": "2023-10-04",
+    "last_date": "2024-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00029447/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 11500.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-22",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-01-02",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-20",
+    "last_date": "2024-08-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-23",
+    "last_date": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 74263.61,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00774463",
+    "name": "DEMOCRATS SERVE",
+    "amount": 71463.61,
+    "n_expenditures": 5,
+    "first_available_at": "2023-07-24",
+    "last_available_at": "2023-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00774463/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 2800.0,
+    "n_expenditures": 2,
+    "first_available_at": "2023-10-31",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": [
+  {
+   "candidate_id": "H4RI01265",
+   "office": "H",
+   "receipts": 2575711.85,
+   "fec_url": "https://www.fec.gov/data/candidate/H4RI01265/?cycle=2024"
+  }
+ ]
+}

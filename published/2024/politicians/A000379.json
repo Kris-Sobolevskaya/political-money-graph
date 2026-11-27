@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "A000379",
+ "name": "Mark Alford",
+ "chamber": "house",
+ "state": "MO",
+ "district": "4",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2MO04207",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2MO04207/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00792598",
+   "name": "MARK ALFORD FOR CONGRESS, INC.",
+   "fec_url": "https://www.fec.gov/data/committee/C00792598/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1304136.4,
+   "disbursements": 1140337.86,
+   "cash_on_hand_end": 217408.3,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 602673.46,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 594938.83,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 101403.4,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5120.71,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 583871.0,
+  "fec_reported_total": 594938.83,
+  "n_committees": 195,
+  "top": [
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 12500.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-21",
+    "last_date": "2023-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109991",
+    "name": "SMALL BUSINESS INVESTOR ALLIANCE PAC",
+    "committee_type": "Q",
+    "connected_organization": "SMALL BUSINESS INVESTOR ALLIANCE",
+    "amount": 11000.0,
+    "n_transactions": 10,
+    "first_date": "2023-06-16",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00109991/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-10-23",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-23",
+    "last_date": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NORTHROP GRUMMAN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-28",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00093963",
+    "name": "ARCHER DANIELS MIDLAND COMPANY - ADM PAC",
+    "committee_type": "Q",
+    "connected_organization": "ARCHER DANIELS MIDLAND COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-29",
+    "last_date": "2024-05-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00093963/?cycle=2024"
+   },
+   {
+    "committee_id": "C00142711",
+    "name": "THE BOEING COMPANY PAC",
+    "committee_type": "Q",
+    "connected_organization": "THE BOEING COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 9,
+    "first_date": "2023-03-27",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00142711/?cycle=2024"
+   },
+   {
+    "committee_id": "C00206136",
+    "name": "AMEREN CORPORATION FEDERAL POLITICAL ACTION COMMITTEE (AMEREN FEDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMEREN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-13",
+    "last_date": "2024-12-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00206136/?cycle=2024"
+   },
+   {
+    "committee_id": "C00339655",
+    "name": "US ONCOLOGY INC. NETWORK POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "US ONCOLOGY, INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-01-23",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00339655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00450692",
+    "name": "POET PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-14",
+    "last_date": "2024-09-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00450692/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

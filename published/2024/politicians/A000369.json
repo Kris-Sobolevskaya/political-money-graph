@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "bioguide": "A000369",
+ "name": "Mark E. Amodei",
+ "chamber": "house",
+ "state": "NV",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2NV02395",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2NV02395/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00496760",
+   "name": "AMODEI FOR NEVADA",
+   "fec_url": "https://www.fec.gov/data/committee/C00496760/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1297832.06,
+   "disbursements": 1216445.1,
+   "cash_on_hand_end": 361040.61,
+   "debts_owed": 9000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 680837.42,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 551600.01,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 2500.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 61568.16,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1326.47,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 515238.0,
+  "fec_reported_total": 554100.01,
+  "n_committees": 163,
+  "top": [
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-03",
+    "last_date": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-09",
+    "last_date": "2023-05-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-04",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-31",
+    "last_date": "2024-12-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-02-14",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00097568",
+    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "RTX CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-02-21",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00097568/?cycle=2024"
+   },
+   {
+    "committee_id": "C00280008",
+    "name": "AKERMAN LLP PAC",
+    "committee_type": "Q",
+    "connected_organization": "AKERMAN LLP",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-12",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00280008/?cycle=2024"
+   },
+   {
+    "committee_id": "C00299321",
+    "name": "MGM RESORTS INTERNATIONAL  PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-27",
+    "last_date": "2024-01-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00299321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00367995",
+    "name": "SIERRA NEVADA COMPANY, LLC POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SIERRA NEVADA COMPANY, LLC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-18",
+    "last_date": "2024-02-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00367995/?cycle=2024"
+   },
+   {
+    "committee_id": "C00147173",
+    "name": "WINE AND SPIRITS WHOLESALERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "WINE & SPIRITS WHOLESALERS OF AMERICA",
+    "amount": 9500.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-28",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00147173/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 1949.51,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1949.51,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 16089.24,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00620971",
+    "name": "FOR OUR FUTURE",
+    "amount": 16089.24,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00620971/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

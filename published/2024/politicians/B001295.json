@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "bioguide": "B001295",
+ "name": "Mike Bost",
+ "chamber": "house",
+ "state": "IL",
+ "district": "12",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4IL12060",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4IL12060/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00546499",
+   "name": "MIKE BOST FOR CONGRESS COMMITTEE",
+   "fec_url": "https://www.fec.gov/data/committee/C00546499/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3157655.8,
+   "disbursements": 3195230.92,
+   "cash_on_hand_end": 352296.01,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1438593.17,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1581352.62,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 250.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 91921.38,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 45538.63,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1550539.0,
+  "fec_reported_total": 1581602.62,
+  "n_committees": 401,
+  "top": [
+   {
+    "committee_id": "C00193441",
+    "name": "ILLINOIS AGRICULTURAL ASSOCIATION ACTIVATOR POLITICAL INVOLVEMENT FUND (FED) 'ACTIVATOR'/'ILLINOIS FARM BUREAU ACTIVATOR'",
+    "committee_type": "Q",
+    "connected_organization": "ILLINOIS AGRICULTURAL ASSOCIATION",
+    "amount": 10450.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-23",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00193441/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-14",
+    "last_date": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "committee_type": "Q",
+    "connected_organization": "MORTGAGE BANKERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-07-10",
+    "last_date": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-02-23",
+    "last_date": "2023-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-26",
+    "last_date": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012476",
+    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+    "committee_type": "Q",
+    "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-20",
+    "last_date": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00012476/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024968",
+    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN OPTOMETRIC ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2023-05-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00024968/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-12",
+    "last_date": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-09",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-13",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 105087.82,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00193441",
+    "name": "ILLINOIS AGRICULTURAL ASSOCIATION ACTIVATOR POLITICAL INVOLVEMENT FUND (FED) 'ACTIVATOR'/'ILLINOIS FARM BUREAU ACTIVATOR'",
+    "amount": 64136.14,
+    "n_expenditures": 17,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00193441/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 40951.68,
+    "n_expenditures": 3,
+    "first_available_at": "2024-02-09",
+    "last_available_at": "2024-02-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ],
+  "oppose_total": 19640.38,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00872275",
+    "name": "SOUTHERN ILLINOIS WORKING FAMILIES PAC",
+    "amount": 19640.38,
+    "n_expenditures": 3,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00872275/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001131",
+ "name": "Greg Casar",
+ "chamber": "house",
+ "state": "TX",
+ "district": "35",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2TX35144",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2TX35144/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00791897",
+   "name": "GREG CASAR FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00791897/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1116006.32,
+   "disbursements": 908128.59,
+   "cash_on_hand_end": 370838.96,
+   "debts_owed": 10000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 679817.98,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 432017.92,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 2756.28,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1414.14,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 410667.0,
+  "fec_reported_total": 432017.92,
+  "n_committees": 113,
+  "top": [
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-26",
+    "last_date": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-05",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-28",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004861",
+    "name": "UNITE HERE TIP CAMPAIGN COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "UNITE HERE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-26",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004861/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-16",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012476",
+    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+    "committee_type": "Q",
+    "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-12",
+    "last_date": "2024-09-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00012476/?cycle=2024"
+   },
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-02-09",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00344234",
+    "name": "PAC TO THE FUTURE",
+    "committee_type": "Q",
+    "connected_organization": "PELOSI",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-07",
+    "last_date": "2023-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00344234/?cycle=2024"
+   },
+   {
+    "committee_id": "C00461418",
+    "name": "NATIONAL UNION OF HEALTHCARE WORKERS FEDERAL COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL UNION OF HEALTHCARE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-14",
+    "last_date": "2024-07-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00461418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00760827",
+    "name": "DEMAND JUSTICE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-05",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00760827/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

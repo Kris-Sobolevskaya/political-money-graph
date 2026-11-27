@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "bioguide": "J000302",
+ "name": "John Joyce",
+ "chamber": "house",
+ "state": "PA",
+ "district": "13",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8PA13125",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8PA13125/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00674259",
+   "name": "DR JOHN JOYCE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00674259/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2258417.8,
+   "disbursements": 1470449.02,
+   "cash_on_hand_end": 2600138.09,
+   "debts_owed": 302141.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 273900.17,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1353624.45,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 588586.57,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 42306.61,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1364289.0,
+  "fec_reported_total": 1353624.45,
+  "n_committees": 357,
+  "top": [
+   {
+    "committee_id": "C00432096",
+    "name": "KEYSTONE ALLIANCE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 12500.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-19",
+    "last_date": "2024-03-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00432096/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000422",
+    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MEDICAL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-26",
+    "last_date": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-31",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-31",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008839",
+    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN PODIATRIC MEDICAL ASSOCIATION, INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-15",
+    "last_date": "2024-07-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00008839/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF BROADCASTERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-19",
+    "last_date": "2024-08-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010082",
+    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00010082/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024968",
+    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN OPTOMETRIC ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 9,
+    "first_date": "2023-05-16",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00024968/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035675",
+    "name": "BRISTOL-MYERS SQUIBB COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "BRISTOL-MYERS SQUIBB COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-16",
+    "last_date": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00035675/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-16",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 7778.95,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00798009",
+    "name": "HEALTHCARE FREEDOM SUPER PAC",
+    "amount": 5000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00798009/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 2778.95,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

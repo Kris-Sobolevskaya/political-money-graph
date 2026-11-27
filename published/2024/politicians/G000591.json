@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "G000591",
+ "name": "Michael Guest",
+ "chamber": "house",
+ "state": "MS",
+ "district": "3",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8MS03125",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8MS03125/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00665752",
+   "name": "FRIENDS OF MICHAEL GUEST",
+   "fec_url": "https://www.fec.gov/data/committee/C00665752/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 925968.2,
+   "disbursements": 439640.66,
+   "cash_on_hand_end": 511345.44,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 416140.77,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 508797.8,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1029.63,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 498762.0,
+  "fec_reported_total": 508797.8,
+  "n_committees": 149,
+  "top": [
+   {
+    "committee_id": "C00730903",
+    "name": "MISSISSIPPI FARM BUREAU FEDERATION FURTHERING AGRICULTURE FOR RURAL MISSISSIPPIANS FUND PA",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10375.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-17",
+    "last_date": "2023-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00730903/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-09",
+    "last_date": "2024-08-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024968",
+    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN OPTOMETRIC ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-26",
+    "last_date": "2024-04-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00024968/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-20",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-03",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-29",
+    "last_date": "2024-08-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-22",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00097568",
+    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "RTX CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 10,
+    "first_date": "2023-02-27",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00097568/?cycle=2024"
+   },
+   {
+    "committee_id": "C00358440",
+    "name": "BALCH AND BINGHAM LLP FEDERAL POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-02",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00358440/?cycle=2024"
+   },
+   {
+    "committee_id": "C00363879",
+    "name": "ENTERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (ENPAC)",
+    "committee_type": "Q",
+    "connected_organization": "ENTERGY CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-02-23",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00363879/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

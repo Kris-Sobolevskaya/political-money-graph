@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "W000795",
+ "name": "Joe Wilson",
+ "chamber": "house",
+ "state": "SC",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2SC02059",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2SC02059/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00368522",
+   "name": "JOE WILSON FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00368522/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 880967.81,
+   "disbursements": 1100949.7,
+   "cash_on_hand_end": 44513.18,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 466814.45,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 396750.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 17400.51,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2.85,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 386723.0,
+  "fec_reported_total": 396750.0,
+  "n_committees": 116,
+  "top": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-24",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034157",
+    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AFLAC",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-24",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00034157/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-24",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NORTHROP GRUMMAN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-28",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-03-22",
+    "last_date": "2024-03-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00142711",
+    "name": "THE BOEING COMPANY PAC",
+    "committee_type": "Q",
+    "connected_organization": "THE BOEING COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-01-31",
+    "last_date": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00142711/?cycle=2024"
+   },
+   {
+    "committee_id": "C00278895",
+    "name": "NELSON MULLINS RILEY & SCARBOROUGH, LLP FEDERAL POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-12",
+    "last_date": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00278895/?cycle=2024"
+   },
+   {
+    "committee_id": "C00281212",
+    "name": "BAE SYSTEMS INC. POLITICAL ACTION COMMITTEE (BAE SYSTEMS USA PAC)",
+    "committee_type": "Q",
+    "connected_organization": "BAE SYSTEMS",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-02-06",
+    "last_date": "2023-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00281212/?cycle=2024"
+   },
+   {
+    "committee_id": "C00411116",
+    "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+    "committee_type": "Q",
+    "connected_organization": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-26",
+    "last_date": "2023-11-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00411116/?cycle=2024"
+   },
+   {
+    "committee_id": "C00731414",
+    "name": "AMENTUM HOLDINGS, INC. PAC (AMENTUM PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMENTUM HOLDINGS, INC.",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-03-23",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00731414/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

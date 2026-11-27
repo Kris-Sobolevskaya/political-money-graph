@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "T000482",
+ "name": "Lori Trahan",
+ "chamber": "house",
+ "state": "MA",
+ "district": "3",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8MA03106",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8MA03106/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00655647",
+   "name": "LORI TRAHAN FOR CONGRESS COMMITTEE",
+   "fec_url": "https://www.fec.gov/data/committee/C00655647/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1766479.2,
+   "disbursements": 1178827.41,
+   "cash_on_hand_end": 1455151.24,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1082467.26,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 619100.01,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 28700.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 36211.93,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 621163.0,
+  "fec_reported_total": 619100.01,
+  "n_committees": 181,
+  "top": [
+   {
+    "committee_id": "C00003632",
+    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-14",
+    "last_date": "2024-07-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00003632/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-11",
+    "last_date": "2024-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-03",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-07",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004861",
+    "name": "UNITE HERE TIP CAMPAIGN COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "UNITE HERE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-21",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004861/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-27",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008268",
+    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "TRANSPORT WORKERS UNION OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-04",
+    "last_date": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00008268/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-08",
+    "last_date": "2024-09-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-20",
+    "last_date": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012476",
+    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+    "committee_type": "Q",
+    "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-01",
+    "last_date": "2024-03-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00012476/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

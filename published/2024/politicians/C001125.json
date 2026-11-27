@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001125",
+ "name": "Troy A. Carter",
+ "chamber": "house",
+ "state": "LA",
+ "district": "2",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2LA02149",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2LA02149/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00763649",
+   "name": "TROY CARTER FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00763649/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2042195.9,
+   "disbursements": 1898973.77,
+   "cash_on_hand_end": 509409.15,
+   "debts_owed": 24914.16
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1102416.0,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 936358.37,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 3119.62,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 301.91,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 877147.0,
+  "fec_reported_total": 936358.37,
+  "n_committees": 241,
+  "top": [
+   {
+    "committee_id": "C00363879",
+    "name": "ENTERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (ENPAC)",
+    "committee_type": "Q",
+    "connected_organization": "ENTERGY CORPORATION",
+    "amount": 15000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-02",
+    "last_date": "2023-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00363879/?cycle=2024"
+   },
+   {
+    "committee_id": "C00111534",
+    "name": "JONES WALKER L.L.P. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 12000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-27",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00111534/?cycle=2024"
+   },
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+    "amount": 12000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-08",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00226472",
+    "name": "ARPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 11500.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-17",
+    "last_date": "2024-01-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00226472/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-05",
+    "last_date": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-11",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-16",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-20",
+    "last_date": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023580",
+    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+    "committee_type": "Q",
+    "connected_organization": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-30",
+    "last_date": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-20",
+    "last_date": "2024-05-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

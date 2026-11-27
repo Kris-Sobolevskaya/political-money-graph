@@ -1,0 +1,35 @@
+{
+ "schema_version": 1,
+ "cycle": 2024,
+ "filings_received_through": "2026-10-16",
+ "n_members": 539,
+ "n_with_campaign": 456,
+ "unresolved_members": [
+  {
+   "bioguide": "A000383",
+   "name": "Alan Armstrong",
+   "reason": "no_fec_id_in_crosswalk"
+  },
+  {
+   "bioguide": "B001328",
+   "name": "Everton Blair Jr.",
+   "reason": "no_principal_committee"
+  },
+  {
+   "bioguide": "G000608",
+   "name": "Darline Graham",
+   "reason": "no_fec_id_in_crosswalk"
+  }
+ ],
+ "top_n": 10,
+ "sources": [
+  {
+   "name": "FEC bulk data",
+   "url": "https://www.fec.gov/data/browse-data/?tab=bulk-data"
+  },
+  {
+   "name": "congress-legislators",
+   "url": "https://github.com/unitedstates/congress-legislators"
+  }
+ ]
+}

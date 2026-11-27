@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "bioguide": "B000825",
+ "name": "Lauren Boebert",
+ "chamber": "house",
+ "state": "CO",
+ "district": "4",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0CO03165",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0CO03165/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00728238",
+   "name": "LAUREN BOEBERT FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00728238/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4822754.48,
+   "disbursements": 5434885.03,
+   "cash_on_hand_end": 159145.05,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 4179776.53,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 255887.8,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 8000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 329277.27,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 49812.88,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 285140.0,
+  "fec_reported_total": 263887.8,
+  "n_committees": 106,
+  "top": [
+   {
+    "committee_id": "C00764803",
+    "name": "TEAM BOEBERT JOINT FUNDRAISING COMMITTEE",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 38657.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00764803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00552851",
+    "name": "FREEDOM CAUCUS FUND",
+    "committee_type": "V",
+    "connected_organization": "NONE",
+    "amount": 24590.0,
+    "n_transactions": 11,
+    "first_date": "2023-03-22",
+    "last_date": "2024-05-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00552851/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2023-03-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-24",
+    "last_date": "2023-03-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "committee_type": "Q",
+    "connected_organization": "TEAM HUDSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-24",
+    "last_date": "2024-02-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "committee_type": "Q",
+    "connected_organization": "EMMER VICTORY COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-22",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00749481",
+    "name": "RAPTOR PAC",
+    "committee_type": "Q",
+    "connected_organization": "PFLUGER VICTORY FUND",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-27",
+    "last_date": "2024-02-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00749481/?cycle=2024"
+   },
+   {
+    "committee_id": "C00099259",
+    "name": "REPUBLICAN PARTY OF FLORIDA",
+    "committee_type": "Y",
+    "connected_organization": "RUBIO VICTORY COMMITTEE",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-24",
+    "last_date": "2023-02-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00099259/?cycle=2024"
+   },
+   {
+    "committee_id": "C00503094",
+    "name": "FREEDOM FIRST PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-19",
+    "last_date": "2024-03-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00503094/?cycle=2024"
+   },
+   {
+    "committee_id": "C00525543",
+    "name": "PROJECT WEST POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "CORY GARDNER FOR SENATE",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-24",
+    "last_date": "2024-07-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00525543/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 213088.31,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00552851",
+    "name": "FREEDOM CAUCUS FUND",
+    "amount": 194588.31,
+    "n_expenditures": 57,
+    "first_available_at": "2023-04-12",
+    "last_available_at": "2023-11-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00552851/?cycle=2024"
+   },
+   {
+    "committee_id": "C00879676",
+    "name": "AMERICAN FREEDOM COALITION PAC",
+    "amount": 18500.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-10",
+    "last_available_at": "2024-06-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00879676/?cycle=2024"
+   }
+  ],
+  "oppose_total": 317929.62,
+  "oppose_n_committees": 3,
+  "top_oppose": [
+   {
+    "committee_id": "C00883785",
+    "name": "DEFEAT THE EXTREME FUND",
+    "amount": 228024.82,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00883785/?cycle=2024"
+   },
+   {
+    "committee_id": "C00826412",
+    "name": "COLORADO UNITED PAC",
+    "amount": 80000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00826412/?cycle=2024"
+   },
+   {
+    "committee_id": "C00878728",
+    "name": "DEMOCRACY WINS",
+    "amount": 9904.8,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00878728/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

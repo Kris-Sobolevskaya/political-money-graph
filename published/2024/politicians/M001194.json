@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001194",
+ "name": "John R. Moolenaar",
+ "chamber": "house",
+ "state": "MI",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4MI04126",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4MI04126/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00561530",
+   "name": "MOOLENAAR FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00561530/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2135244.82,
+   "disbursements": 1359471.38,
+   "cash_on_hand_end": 1281944.25,
+   "debts_owed": 14251.29
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1147704.43,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 868674.76,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 600.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 77215.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 41050.63,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 888148.0,
+  "fec_reported_total": 869274.76,
+  "n_committees": 250,
+  "top": [
+   {
+    "committee_id": "C00782631",
+    "name": "WESTERN MICHIGAN VICTORY FUND",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 25900.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00782631/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-02-23",
+    "last_date": "2024-07-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-01",
+    "last_date": "2024-09-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-09",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-06",
+    "last_date": "2024-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-13",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00033589",
+    "name": "CORNING INCORPORATED EMPLOYEES POLITICAL ACTION COMMITTEE (COREPAC)",
+    "committee_type": "Q",
+    "connected_organization": "CORNING INCORPORATED",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-14",
+    "last_date": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00033589/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075473",
+    "name": "CMS ENERGY CORPORATION EMPLOYEES FOR BETTER GOVERNMENT- FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "CMS ENERGY CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-22",
+    "last_date": "2024-02-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00075473/?cycle=2024"
+   },
+   {
+    "committee_id": "C00076182",
+    "name": "NATIONAL TURKEY FEDERATION POLITICAL ACTION COMMITEE/TURPAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL TURKEY FEDERATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-29",
+    "last_date": "2024-03-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00076182/?cycle=2024"
+   },
+   {
+    "committee_id": "C00079681",
+    "name": "NATIONAL PROPANE GAS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL PROPANE GAS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-01-25",
+    "last_date": "2024-02-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00079681/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 2047.94,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 2047.94,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

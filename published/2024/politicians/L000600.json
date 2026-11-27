@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "L000600",
+ "name": "Nicholas A. Langworthy",
+ "chamber": "house",
+ "state": "NY",
+ "district": "23",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2NY23228",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2NY23228/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00817932",
+   "name": "LANGWORTHY FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00817932/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1931075.63,
+   "disbursements": 927737.09,
+   "cash_on_hand_end": 1093808.09,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 889803.56,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 856663.5,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 8147.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 167255.98,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 9205.59,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 787006.0,
+  "fec_reported_total": 864810.5,
+  "n_committees": 233,
+  "top": [
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-01",
+    "last_date": "2024-12-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+    "amount": 11000.0,
+    "n_transactions": 6,
+    "first_date": "2023-05-18",
+    "last_date": "2024-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00106146",
+    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN HOSPITAL ASSOCIATION",
+    "amount": 10500.0,
+    "n_transactions": 9,
+    "first_date": "2023-05-16",
+    "last_date": "2024-12-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00106146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-29",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-23",
+    "last_date": "2023-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-18",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-21",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00033589",
+    "name": "CORNING INCORPORATED EMPLOYEES POLITICAL ACTION COMMITTEE (COREPAC)",
+    "committee_type": "Q",
+    "connected_organization": "CORNING INCORPORATED",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-14",
+    "last_date": "2024-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00033589/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035451",
+    "name": "AIR LINE PILOTS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AIR LINE PILOTS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-22",
+    "last_date": "2024-03-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00035451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00083758",
+    "name": "NATIONAL FUEL GAS COMPANY FEDERAL POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL FUEL GAS COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-02",
+    "last_date": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00083758/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

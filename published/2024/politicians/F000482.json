@@ -1,0 +1,255 @@
+{
+ "schema_version": 1,
+ "bioguide": "F000482",
+ "name": "Julie Fedorchak",
+ "chamber": "house",
+ "state": "ND",
+ "district": "0",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4ND00061",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4ND00061/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00869370",
+   "name": "FEDORCHAK FOR ND",
+   "fec_url": "https://www.fec.gov/data/committee/C00869370/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1979067.01,
+   "disbursements": 1649739.07,
+   "cash_on_hand_end": 329327.94,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1331059.57,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 556166.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 89841.44,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 522211.0,
+  "fec_reported_total": 556166.0,
+  "n_committees": 154,
+  "top": [
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-03",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-24",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-09",
+    "last_date": "2024-05-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00165159",
+    "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-13",
+    "last_date": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00165159/?cycle=2024"
+   },
+   {
+    "committee_id": "C00235655",
+    "name": "BLUEGRASS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "MCCONNELL FOR MAJORITY LEADER COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-13",
+    "last_date": "2024-03-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00235655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-29",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00327189",
+    "name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
+    "committee_type": "W",
+    "connected_organization": "MCMORRIS RODGERS WIN THE FUTURE FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-04",
+    "last_date": "2024-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00327189/?cycle=2024"
+   },
+   {
+    "committee_id": "C00390674",
+    "name": "FREEDOM FUND",
+    "committee_type": "Q",
+    "connected_organization": "CRAPO",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-11",
+    "last_date": "2024-03-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00390674/?cycle=2024"
+   },
+   {
+    "committee_id": "C00409003",
+    "name": "HEARTLAND VALUES PAC",
+    "committee_type": "Q",
+    "connected_organization": "COMMONSENSE, CONSERVATIVE VALUES PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-11",
+    "last_date": "2024-03-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00409003/?cycle=2024"
+   },
+   {
+    "committee_id": "C00413948",
+    "name": "ARKANSAS FOR LEADERSHIP POLITICAL ACTION COMMITTEE (ARKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "BOOZMAN",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-13",
+    "last_date": "2024-03-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00413948/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 4649.96,
+  "support_total": 299740.12,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00835967",
+    "name": "CONSERVATIVES FOR AMERICAN EXCELLENCE INC.",
+    "amount": 253005.8,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-31",
+    "last_available_at": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00835967/?cycle=2024"
+   },
+   {
+    "committee_id": "C00698936",
+    "name": "WFW ACTION FUND INC",
+    "amount": 44915.32,
+    "n_expenditures": 6,
+    "first_available_at": "2024-06-05",
+    "last_available_at": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00698936/?cycle=2024"
+   },
+   {
+    "committee_id": "C00282459",
+    "name": "LIGNITE ENERGY COUNCIL PAC (LIGNITE PAC)",
+    "amount": 1819.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00282459/?cycle=2024"
+   }
+  ],
+  "oppose_total": 582007.28,
+  "oppose_n_committees": 3,
+  "top_oppose": [
+   {
+    "committee_id": "C00487470",
+    "name": "CLUB FOR GROWTH ACTION",
+    "amount": 463211.3,
+    "n_expenditures": 8,
+    "first_available_at": "2024-05-22",
+    "last_available_at": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00487470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00657866",
+    "name": "PROTECT FREEDOM POLITICAL ACTION COMMITTEE",
+    "amount": 81830.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-23",
+    "last_available_at": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00657866/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844613",
+    "name": "WIN IT BACK PAC",
+    "amount": 36965.98,
+    "n_expenditures": 5,
+    "first_available_at": "2024-05-23",
+    "last_available_at": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00844613/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

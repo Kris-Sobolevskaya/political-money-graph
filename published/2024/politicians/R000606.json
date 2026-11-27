@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "R000606",
+ "name": "Jamie Raskin",
+ "chamber": "house",
+ "state": "MD",
+ "district": "8",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6MD08457",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6MD08457/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00575126",
+   "name": "JAMIE RASKIN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00575126/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4843711.39,
+   "disbursements": 2999506.79,
+   "cash_on_hand_end": 4965203.04,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3946956.34,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 472572.52,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 232.62,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 223000.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 200949.91,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 467752.0,
+  "fec_reported_total": 472805.14,
+  "n_committees": 153,
+  "top": [
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-11",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003632",
+    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-30",
+    "last_date": "2024-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00003632/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004861",
+    "name": "UNITE HERE TIP CAMPAIGN COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "UNITE HERE",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-23",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004861/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010322",
+    "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
+    "committee_type": "W",
+    "connected_organization": "AMERICAN POSTAL WORKERS UNION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-01-26",
+    "last_date": "2024-08-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00010322/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-27",
+    "last_date": "2024-03-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-11",
+    "last_date": "2024-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-13",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00091561",
+    "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION (NARFE)",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-24",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00091561/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144766",
+    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-13",
+    "last_date": "2024-08-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00144766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00211318",
+    "name": "DELOITTE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-21",
+    "last_date": "2024-02-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00211318/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 3641.39,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "amount": 3641.39,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

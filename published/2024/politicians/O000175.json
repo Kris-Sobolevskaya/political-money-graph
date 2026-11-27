@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "bioguide": "O000175",
+ "name": "Andrew Ogles",
+ "chamber": "house",
+ "state": "TN",
+ "district": "5",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2TN05446",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2TN05446/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00811844",
+   "name": "ANDY OGLES FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00811844/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 986220.73,
+   "disbursements": 1049024.42,
+   "cash_on_hand_end": 61920.64,
+   "debts_owed": 20000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 680413.07,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 273729.1,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 17260.35,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 14818.21,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 265288.0,
+  "fec_reported_total": 273729.1,
+  "n_committees": 103,
+  "top": [
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-12",
+    "last_date": "2023-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540187",
+    "name": "INNOVATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "MCHENRY FOR CONGRESS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-06",
+    "last_date": "2023-11-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00540187/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-22",
+    "last_date": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-04",
+    "last_date": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00386524",
+    "name": "TRUIST FINANCIAL CORPORATION FEDERAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "TRUIST FINANCIAL CORPORATION",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-01",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00386524/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005249",
+    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+    "amount": 7000.0,
+    "n_transactions": 4,
+    "first_date": "2023-10-25",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 6500.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-24",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-13",
+    "last_date": "2024-02-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-15",
+    "last_date": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-20",
+    "last_date": "2024-07-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 329584.06,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 245386.36,
+    "n_expenditures": 18,
+    "first_available_at": "2024-06-21",
+    "last_available_at": "2024-07-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00662221",
+    "name": "HOUSE FREEDOM ACTION",
+    "amount": 57978.46,
+    "n_expenditures": 5,
+    "first_available_at": "2024-07-16",
+    "last_available_at": "2024-08-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00662221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00816843",
+    "name": "VOLUNTEERS FOR FREEDOM PAC",
+    "amount": 15100.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-07-31",
+    "last_available_at": "2024-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00816843/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "amount": 5795.74,
+    "n_expenditures": 3,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   },
+   {
+    "committee_id": "C00742635",
+    "name": "GUN RIGHTS AMERICA",
+    "amount": 5323.5,
+    "n_expenditures": 5,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00742635/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "B000740",
+ "name": "Stephanie I. Bice",
+ "chamber": "house",
+ "state": "OK",
+ "district": "5",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0OK05205",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0OK05205/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00703843",
+   "name": "BICE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00703843/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2112846.41,
+   "disbursements": 1648511.94,
+   "cash_on_hand_end": 1085948.9,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 910892.35,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 905100.01,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 283518.58,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 13335.47,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 880088.0,
+  "fec_reported_total": 905100.01,
+  "n_committees": 248,
+  "top": [
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-18",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-09",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040394",
+    "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE WILLIAMS COMPANIES, INC.",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-01-23",
+    "last_date": "2024-08-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00040394/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NORTHROP GRUMMAN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-26",
+    "last_date": "2024-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00097568",
+    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "RTX CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-03-22",
+    "last_date": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00097568/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109546",
+    "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "VALERO ENERGY CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2024-03-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00109546/?cycle=2024"
+   },
+   {
+    "committee_id": "C00130773",
+    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-18",
+    "last_date": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00130773/?cycle=2024"
+   },
+   {
+    "committee_id": "C00142711",
+    "name": "THE BOEING COMPANY PAC",
+    "committee_type": "Q",
+    "connected_organization": "THE BOEING COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 10,
+    "first_date": "2023-05-31",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00142711/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144766",
+    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-09",
+    "last_date": "2024-04-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00144766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00158881",
+    "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NEW YORK LIFE INSURANCE COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-26",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00158881/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

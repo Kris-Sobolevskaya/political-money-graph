@@ -1,0 +1,255 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001232",
+ "name": "April McClain Delaney",
+ "chamber": "house",
+ "state": "MD",
+ "district": "6",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4MD06340",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4MD06340/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00854471",
+   "name": "APRIL MCCLAIN DELANEY FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00854471/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5943527.85,
+   "disbursements": 5930648.68,
+   "cash_on_hand_end": 12879.17,
+   "debts_owed": 3898051.37
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1661758.77,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 386428.81,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 3873000.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 17050.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5290.27,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 368738.0,
+  "fec_reported_total": 386428.81,
+  "n_committees": 133,
+  "top": [
+   {
+    "committee_id": "C00271338",
+    "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "HOYER",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-24",
+    "last_date": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00344234",
+    "name": "PAC TO THE FUTURE",
+    "committee_type": "Q",
+    "connected_organization": "PELOSI",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-01",
+    "last_date": "2024-03-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00344234/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685297",
+    "name": "ELECT DEMOCRATIC WOMEN",
+    "committee_type": "Q",
+    "connected_organization": "PRO-CHOICE WOMEN",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-08",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-09-16",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00193433",
+    "name": "EMILYS LIST",
+    "committee_type": "Q",
+    "connected_organization": "WOMEN VOTE",
+    "amount": 5760.0,
+    "n_transactions": 10,
+    "first_date": "2024-06-25",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00193433/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-08",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-09",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-15",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-09",
+    "last_date": "2024-08-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 28512.44,
+  "support_total": 3910.33,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "amount": 3910.33,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   }
+  ],
+  "oppose_total": 212870.17,
+  "oppose_n_committees": 5,
+  "top_oppose": [
+   {
+    "committee_id": "C00876128",
+    "name": "COMMON SENSE COMMON GROUND PAC",
+    "amount": 90211.5,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-08",
+    "last_available_at": "2024-06-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00876128/?cycle=2024"
+   },
+   {
+    "committee_id": "C00662221",
+    "name": "HOUSE FREEDOM ACTION",
+    "amount": 50209.48,
+    "n_expenditures": 3,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2025-01-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00662221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00889188",
+    "name": "COMMON SENSE MARYLAND",
+    "amount": 33025.0,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00889188/?cycle=2024"
+   },
+   {
+    "committee_id": "C00772848",
+    "name": "NO VOTE LEFT BEHIND PAC",
+    "amount": 32200.8,
+    "n_expenditures": 1,
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00772848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00550970",
+    "name": "EQUALITY PAC",
+    "amount": 7223.39,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-02",
+    "last_available_at": "2024-05-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00550970/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

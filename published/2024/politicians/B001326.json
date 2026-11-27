@@ -1,0 +1,291 @@
+{
+ "schema_version": 1,
+ "bioguide": "B001326",
+ "name": "Janelle S. Bynum",
+ "chamber": "house",
+ "state": "OR",
+ "district": "5",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4OR05304",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4OR05304/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00843425",
+   "name": "JANELLE BYNUM FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00843425/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 7524631.65,
+   "disbursements": 7479499.09,
+   "cash_on_hand_end": 45132.56,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 6586068.9,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 769351.44,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 1000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 148684.52,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 19526.79,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 768552.0,
+  "fec_reported_total": 770351.44,
+  "n_committees": 206,
+  "top": [
+   {
+    "committee_id": "C00468314",
+    "name": "DEMOCRACY ENGINE, INC., PAC",
+    "committee_type": "N",
+    "connected_organization": "DEMOCRACY ENGINE, INC.",
+    "amount": 52756.0,
+    "n_transactions": 218,
+    "first_date": "2024-05-23",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00468314/?cycle=2024"
+   },
+   {
+    "committee_id": "C00757419",
+    "name": "SD PAC",
+    "committee_type": "W",
+    "connected_organization": "CRUSH MAGA PAC",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-01-18",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00757419/?cycle=2024"
+   },
+   {
+    "committee_id": "C00679191",
+    "name": "ZINC COLLECTIVE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 13200.0,
+    "n_transactions": 4,
+    "first_date": "2024-05-30",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00679191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00786830",
+    "name": "WELCOMEPAC",
+    "committee_type": "W",
+    "connected_organization": null,
+    "amount": 12600.0,
+    "n_transactions": 4,
+    "first_date": "2024-05-16",
+    "last_date": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00786830/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685297",
+    "name": "ELECT DEMOCRATIC WOMEN",
+    "committee_type": "Q",
+    "connected_organization": "PRO-CHOICE WOMEN",
+    "amount": 12000.0,
+    "n_transactions": 3,
+    "first_date": "2024-05-20",
+    "last_date": "2024-12-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032995",
+    "name": "AMALGAMATED TRANSIT UNION - COPE",
+    "committee_type": "Q",
+    "connected_organization": "AMALGAMATED TRANSIT UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-12",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00032995/?cycle=2024"
+   },
+   {
+    "committee_id": "C00271338",
+    "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "HOYER",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-01",
+    "last_date": "2024-05-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00392738",
+    "name": "HOOPS PAC",
+    "committee_type": "Q",
+    "connected_organization": "WYDEN",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-21",
+    "last_date": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00392738/?cycle=2024"
+   },
+   {
+    "committee_id": "C00399196",
+    "name": "BUILDING RELATIONSHIPS IN DIVERSE GEOGRAPHIC ENVIRONMENTS PAC (BRIDGE PAC)",
+    "committee_type": "Q",
+    "connected_organization": "CLYBURN",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-29",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00399196/?cycle=2024"
+   },
+   {
+    "committee_id": "C00409730",
+    "name": "NEW DEMOCRAT COALITION ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "DEFEND DEMOCRACY NOW PAC",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-21",
+    "last_date": "2024-07-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00409730/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 17338.31,
+  "support_total": 3833222.86,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 2247044.8,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 530355.21,
+    "n_expenditures": 16,
+    "first_available_at": "2024-09-07",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00633248",
+    "name": "314 ACTION FUND",
+    "amount": 473514.9,
+    "n_expenditures": 7,
+    "first_available_at": "2024-04-24",
+    "last_available_at": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00633248/?cycle=2024"
+   },
+   {
+    "committee_id": "C00804823",
+    "name": "MAINSTREAM DEMOCRATS PAC",
+    "amount": 379500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-04",
+    "last_available_at": "2024-05-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00804823/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523621",
+    "name": "UNITED WE CAN",
+    "amount": 103783.45,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00523621/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 96714.63,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00341396",
+    "name": "MOVEON.ORG POLITICAL ACTION",
+    "amount": 2309.87,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-31",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00341396/?cycle=2024"
+   }
+  ],
+  "oppose_total": 2353915.59,
+  "oppose_n_committees": 3,
+  "top_oppose": [
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 1957504.64,
+    "n_expenditures": 10,
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00737411",
+    "name": "THE GOVERNING MAJORITY FUND",
+    "amount": 215690.95,
+    "n_expenditures": 10,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00737411/?cycle=2024"
+   },
+   {
+    "committee_id": "C00698936",
+    "name": "WFW ACTION FUND INC",
+    "amount": 180720.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-12",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00698936/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

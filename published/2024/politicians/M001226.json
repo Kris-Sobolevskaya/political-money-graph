@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001226",
+ "name": "Robert Menendez",
+ "chamber": "house",
+ "state": "NJ",
+ "district": "8",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2NJ08232",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2NJ08232/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00799767",
+   "name": "MENENDEZ FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00799767/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2384982.94,
+   "disbursements": 2463492.82,
+   "cash_on_hand_end": 276685.56,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1558693.85,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 822382.79,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3906.3,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 789336.0,
+  "fec_reported_total": 822382.79,
+  "n_committees": 230,
+  "top": [
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 14048.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-28",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-06",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-05",
+    "last_date": "2023-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-20",
+    "last_date": "2024-07-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-08-23",
+    "last_date": "2024-09-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-22",
+    "last_date": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-18",
+    "last_date": "2024-08-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008268",
+    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "TRANSPORT WORKERS UNION OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-26",
+    "last_date": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00008268/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-13",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-02",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 871173.39,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00365536",
+    "name": "CHC BOLD PAC",
+    "amount": 485899.83,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-03",
+    "last_available_at": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
+   },
+   {
+    "committee_id": "C00848440",
+    "name": "PROTECT PROGRESS",
+    "amount": 215063.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-31",
+    "last_available_at": "2024-05-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00848440/?cycle=2024"
+   },
+   {
+    "committee_id": "C00854299",
+    "name": "BOLD AMERICA",
+    "amount": 70000.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-15",
+    "last_available_at": "2024-06-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00854299/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 62414.24,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-10",
+    "last_available_at": "2024-05-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00760801",
+    "name": "THE TURNOUT PROJECT",
+    "amount": 37796.32,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-24",
+    "last_available_at": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00760801/?cycle=2024"
+   }
+  ],
+  "oppose_total": 458086.25,
+  "oppose_n_committees": 3,
+  "top_oppose": [
+   {
+    "committee_id": "C00855379",
+    "name": "AMERICA'S PROMISE",
+    "amount": 382086.25,
+    "n_expenditures": 7,
+    "first_available_at": "2024-05-01",
+    "last_available_at": "2024-06-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00855379/?cycle=2024"
+   },
+   {
+    "committee_id": "C00876391",
+    "name": "THE IMPACT FUND",
+    "amount": 50000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-28",
+    "last_available_at": "2024-05-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00876391/?cycle=2024"
+   },
+   {
+    "committee_id": "C00832493",
+    "name": "YOUTH SAVE DEMOCRACY PAC",
+    "amount": 26000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-28",
+    "last_available_at": "2024-05-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00832493/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

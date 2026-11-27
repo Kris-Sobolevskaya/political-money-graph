@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "bioguide": "F000474",
+ "name": "Mike Flood",
+ "chamber": "house",
+ "state": "NE",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2NE01118",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2NE01118/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00801241",
+   "name": "MIKE FLOOD FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00801241/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2005390.45,
+   "disbursements": 1791480.44,
+   "cash_on_hand_end": 220781.77,
+   "debts_owed": 102053.5
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1033441.99,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 908881.4,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 62206.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 861.06,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 919518.0,
+  "fec_reported_total": 908881.4,
+  "n_committees": 234,
+  "top": [
+   {
+    "committee_id": "C00444752",
+    "name": "NEBRASKA FARM BUREAU FEDERATION",
+    "committee_type": "Q",
+    "connected_organization": "NEBRASKA FARM BUREAU FEDERATION",
+    "amount": 27250.0,
+    "n_transactions": 9,
+    "first_date": "2023-08-18",
+    "last_date": "2024-11-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00444752/?cycle=2024"
+   },
+   {
+    "committee_id": "C00227744",
+    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 12500.0,
+    "n_transactions": 5,
+    "first_date": "2023-01-20",
+    "last_date": "2024-06-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00227744/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 12000.0,
+    "n_transactions": 5,
+    "first_date": "2023-02-22",
+    "last_date": "2024-05-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00113241",
+    "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL APARTMENT ASSOCIATION",
+    "amount": 11500.0,
+    "n_transactions": 7,
+    "first_date": "2023-06-02",
+    "last_date": "2023-11-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00113241/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-21",
+    "last_date": "2024-08-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005249",
+    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-03-30",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-05-09",
+    "last_date": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-26",
+    "last_date": "2024-03-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-12",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-21",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 143040.78,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 126740.4,
+    "n_expenditures": 2,
+    "first_available_at": "2024-04-26",
+    "last_available_at": "2024-04-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 13014.06,
+    "n_expenditures": 2,
+    "first_available_at": "2024-04-23",
+    "last_available_at": "2024-04-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 3286.32,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

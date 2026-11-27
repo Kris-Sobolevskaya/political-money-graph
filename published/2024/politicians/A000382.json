@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "bioguide": "A000382",
+ "name": "Angela D. Alsobrooks",
+ "chamber": "senate",
+ "state": "MD",
+ "district": null,
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S4MD00327",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S4MD00327/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00840017",
+   "name": "ALSOBROOKS FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00840017/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 31077805.53,
+   "disbursements": 31027960.15,
+   "cash_on_hand_end": 49845.38,
+   "debts_owed": 101342.24
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 23764486.41,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1194819.3,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 58400.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 5852229.46,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 207870.36,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1259396.0,
+  "fec_reported_total": 1253219.3,
+  "n_committees": 230,
+  "top": [
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 92360.0,
+    "n_transactions": 312,
+    "first_date": "2023-11-02",
+    "last_date": "2024-11-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   },
+   {
+    "committee_id": "C00042366",
+    "name": "DSCC",
+    "committee_type": "Y",
+    "connected_organization": "COLORADO SENATE VICTORY 2016",
+    "amount": 57800.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-20",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00042366/?cycle=2024"
+   },
+   {
+    "committee_id": "C00879916",
+    "name": "ALSOBROOKS SLOTKIN VICTORY FUND",
+    "committee_type": "N",
+    "connected_organization": null,
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-30",
+    "last_date": "2024-06-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00879916/?cycle=2024"
+   },
+   {
+    "committee_id": "C00079541",
+    "name": "REPRODUCTIVE FREEDOM FOR ALL PAC",
+    "committee_type": "Q",
+    "connected_organization": "REPRODUCTIVE FREEDOM FOR ALL",
+    "amount": 12250.0,
+    "n_transactions": 4,
+    "first_date": "2023-12-06",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00079541/?cycle=2024"
+   },
+   {
+    "committee_id": "C00585687",
+    "name": "ELECTING WOMEN BAY AREA PAC",
+    "committee_type": "W",
+    "connected_organization": null,
+    "amount": 11218.0,
+    "n_transactions": 18,
+    "first_date": "2023-05-31",
+    "last_date": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00585687/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001636",
+    "name": "SMART TD PAC",
+    "committee_type": "Q",
+    "connected_organization": "SMART TD",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-20",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00001636/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009936",
+    "name": "AMERICAN FEDERATION OF GOVT. EMPL. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF GOV'T EMPLOYEES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-09",
+    "last_date": "2024-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00009936/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-15",
+    "last_date": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-08",
+    "last_date": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 1070766.7,
+  "support_total": 2488709.0,
+  "support_n_committees": 14,
+  "top_support": [
+   {
+    "committee_id": "C00490375",
+    "name": "NATIONAL NURSES UNITED FOR PATIENT PROTECTION",
+    "amount": 968566.36,
+    "n_expenditures": 13,
+    "first_available_at": "2024-09-06",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00490375/?cycle=2024"
+   },
+   {
+    "committee_id": "C00609388",
+    "name": "BLACKPAC",
+    "amount": 870755.38,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00609388/?cycle=2024"
+   },
+   {
+    "committee_id": "C00732172",
+    "name": "SAVE AMERICA FUND",
+    "amount": 145414.55,
+    "n_expenditures": 12,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-05-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00732172/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685693",
+    "name": "CASA IN ACTION PAC",
+    "amount": 131621.19,
+    "n_expenditures": 28,
+    "first_available_at": "2024-09-16",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00685693/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844530",
+    "name": "ROLLING SEA ACTION FUND",
+    "amount": 127500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00844530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "amount": 100000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00348540",
+    "name": "1199 SEIU UNITED HEALTHCARE WORKERS EAST FEDERAL POLITICAL ACTION FUND",
+    "amount": 75000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00348540/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509463",
+    "name": "PROTECTING OUR VOTE PAC",
+    "amount": 24524.5,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00509463/?cycle=2024"
+   },
+   {
+    "committee_id": "C00772244",
+    "name": "UPSET THE SETUP",
+    "amount": 15000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00772244/?cycle=2024"
+   },
+   {
+    "committee_id": "C00684969",
+    "name": "JDCA PAC",
+    "amount": 11200.74,
+    "n_expenditures": 13,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00684969/?cycle=2024"
+   }
+  ],
+  "oppose_total": 26693066.28,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00870030",
+    "name": "MARYLAND'S FUTURE",
+    "amount": 26656755.87,
+    "n_expenditures": 60,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2025-02-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00870030/?cycle=2024"
+   },
+   {
+    "committee_id": "C00747121",
+    "name": "RED SENATE",
+    "amount": 36310.41,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00747121/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

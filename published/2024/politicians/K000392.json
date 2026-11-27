@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "K000392",
+ "name": "David Kustoff",
+ "chamber": "house",
+ "state": "TN",
+ "district": "8",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2TN07103",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2TN07103/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00614826",
+   "name": "KUSTOFF FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00614826/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2498788.64,
+   "disbursements": 1599321.82,
+   "cash_on_hand_end": 2059460.81,
+   "debts_owed": 236500.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1062985.23,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1116370.42,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 239049.07,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 80383.92,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1118303.0,
+  "fec_reported_total": 1116370.42,
+  "n_committees": 273,
+  "top": [
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "REPUBLICAN JEWISH COALITION",
+    "amount": 24247.0,
+    "n_transactions": 15,
+    "first_date": "2023-06-21",
+    "last_date": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039552",
+    "name": "KELLANOVA POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "KELLANOVA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-20",
+    "last_date": "2024-11-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00039552/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-29",
+    "last_date": "2023-08-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "committee_type": "Q",
+    "connected_organization": "MORTGAGE BANKERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-29",
+    "last_date": "2023-12-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005249",
+    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-27",
+    "last_date": "2024-07-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-26",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008151",
+    "name": "FIRST HORIZON CORPORATION FEDERAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "FIRST HORIZON CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-06",
+    "last_date": "2023-11-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00008151/?cycle=2024"
+   },
+   {
+    "committee_id": "C00014019",
+    "name": "COMMITTEE ORGANIZED FOR THE TRADING OF COTTON PAC OF THE AMERICAN COTTON SHIPPERS ASSOCIAT",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COTTON SHIPPERS ASSN",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-23",
+    "last_date": "2024-03-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00014019/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-09-25",
+    "last_date": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023028",
+    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL COTTON COUNCIL OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-30",
+    "last_date": "2024-07-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00023028/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001150",
+ "name": "Adam B. Schiff",
+ "chamber": "senate",
+ "state": "CA",
+ "district": null,
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S4CA00555",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S4CA00555/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00343871",
+   "name": "SCHIFF FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00343871/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 48149196.78,
+   "disbursements": 62791130.49,
+   "cash_on_hand_end": 6381026.62,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 45110628.66,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1015453.06,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 250.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 536367.79,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1486497.27,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1020323.0,
+  "fec_reported_total": 1015703.06,
+  "n_committees": 205,
+  "top": [
+   {
+    "committee_id": "C00879619",
+    "name": "SCHIFF(T) THE SENATE",
+    "committee_type": "S",
+    "connected_organization": null,
+    "amount": 60250.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00879619/?cycle=2024"
+   },
+   {
+    "committee_id": "C00869750",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS LOCAL NO. 11 POLITICAL ACTION COMMITTEE",
+    "committee_type": "O",
+    "connected_organization": "NONE",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-09",
+    "last_date": "2024-02-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00869750/?cycle=2024"
+   },
+   {
+    "committee_id": "C00869768",
+    "name": "LOCAL 18 WATER AND POWER DEFENSE LEAGUE (IBEW)",
+    "committee_type": "O",
+    "connected_organization": null,
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-12",
+    "last_date": "2024-02-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00869768/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-10-10",
+    "last_date": "2023-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+    "amount": 20000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-11",
+    "last_date": "2023-11-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029447",
+    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-24",
+    "last_date": "2023-12-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00029447/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032979",
+    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF TEAMSTERS",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2024-01-23",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00032979/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032995",
+    "name": "AMALGAMATED TRANSIT UNION - COPE",
+    "committee_type": "Q",
+    "connected_organization": "AMALGAMATED TRANSIT UNION",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2024-01-18",
+    "last_date": "2024-01-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00032995/?cycle=2024"
+   },
+   {
+    "committee_id": "C00219568",
+    "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL NO. 12 FEDERAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL NO. 12",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-28",
+    "last_date": "2023-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00219568/?cycle=2024"
+   },
+   {
+    "committee_id": "C00344234",
+    "name": "PAC TO THE FUTURE",
+    "committee_type": "Q",
+    "connected_organization": "PELOSI",
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-10",
+    "last_date": "2024-02-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00344234/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 191700.0,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00832691",
+    "name": "STANDING STRONG PAC",
+    "amount": 170000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00832691/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 16620.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-02-18",
+    "last_available_at": "2024-03-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00787945",
+    "name": "BLUEWAVEAMERICA",
+    "amount": 5080.0,
+    "n_expenditures": 5,
+    "first_available_at": "2023-11-07",
+    "last_available_at": "2024-03-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00787945/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": [
+  {
+   "candidate_id": "H0CA27085",
+   "office": "H",
+   "receipts": 48149196.78,
+   "fec_url": "https://www.fec.gov/data/candidate/H0CA27085/?cycle=2024"
+  }
+ ]
+}

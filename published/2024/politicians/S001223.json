@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001223",
+ "name": "Emilia Strong Sykes",
+ "chamber": "house",
+ "state": "OH",
+ "district": "13",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2OH13264",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2OH13264/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00801274",
+   "name": "EMILIA SYKES FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00801274/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5332291.25,
+   "disbursements": 5260289.76,
+   "cash_on_hand_end": 122678.54,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3357642.35,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1448543.48,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 509720.13,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 6385.29,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1484343.0,
+  "fec_reported_total": 1458543.48,
+  "n_committees": 431,
+  "top": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "committee_type": "W",
+    "connected_organization": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+    "amount": 20000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-17",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 18860.0,
+    "n_transactions": 30,
+    "first_date": "2023-06-30",
+    "last_date": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   },
+   {
+    "committee_id": "C00147512",
+    "name": "CONGRESSIONAL BLACK CAUCUS PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-28",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00147512/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-01",
+    "last_date": "2024-09-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00848937",
+    "name": "BAN ASSAULT WEAPONS NOW PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 13200.0,
+    "n_transactions": 6,
+    "first_date": "2024-08-16",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00848937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE HOME DEPOT INC.",
+    "amount": 12500.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-23",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685297",
+    "name": "ELECT DEMOCRATIC WOMEN",
+    "committee_type": "Q",
+    "connected_organization": "PRO-CHOICE WOMEN",
+    "amount": 12000.0,
+    "n_transactions": 11,
+    "first_date": "2023-03-16",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-18",
+    "last_date": "2024-01-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-18",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 238406.09,
+  "support_total": 1242354.03,
+  "support_n_committees": 12,
+  "top_support": [
+   {
+    "committee_id": "C00625533",
+    "name": "NEW AMERICAN JOBS FUND",
+    "amount": 818252.04,
+    "n_expenditures": 17,
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00625533/?cycle=2024"
+   },
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 150000.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844530",
+    "name": "ROLLING SEA ACTION FUND",
+    "amount": 108612.84,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2025-02-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00844530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 84200.29,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00859660",
+    "name": "NEW DEMOCRAT MAJORITY",
+    "amount": 35211.66,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00859660/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "amount": 18350.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 11050.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-11-19",
+    "last_available_at": "2024-11-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 10000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489799",
+    "name": "PLANNED PARENTHOOD VOTES",
+    "amount": 3531.43,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00489799/?cycle=2024"
+   },
+   {
+    "committee_id": "C00756056",
+    "name": "PROTECT THE VOTE",
+    "amount": 2000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00756056/?cycle=2024"
+   }
+  ],
+  "oppose_total": 1733590.89,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 1516476.05,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 217114.84,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-06",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

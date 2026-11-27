@@ -1,0 +1,244 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001221",
+ "name": "Hillary J. Scholten",
+ "chamber": "house",
+ "state": "MI",
+ "district": "3",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0MI03316",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0MI03316/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00711317",
+   "name": "SCHOLTEN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00711317/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5285875.86,
+   "disbursements": 4946506.33,
+   "cash_on_hand_end": 349714.6,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3741953.07,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1358251.98,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10764.49,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 148267.88,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 26638.44,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1356855.0,
+  "fec_reported_total": 1369016.47,
+  "n_committees": 364,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039552",
+    "name": "KELLANOVA POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "KELLANOVA",
+    "amount": 15000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-22",
+    "last_date": "2024-11-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00039552/?cycle=2024"
+   },
+   {
+    "committee_id": "C00076810",
+    "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL MOTORS COMPANY",
+    "amount": 12000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-15",
+    "last_date": "2024-12-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00076810/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685297",
+    "name": "ELECT DEMOCRATIC WOMEN",
+    "committee_type": "Q",
+    "connected_organization": "PRO-CHOICE WOMEN",
+    "amount": 12000.0,
+    "n_transactions": 8,
+    "first_date": "2023-03-16",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 11000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-02",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-21",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-05",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-15",
+    "last_date": "2024-05-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-02",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "UNITED STEELWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-02",
+    "last_date": "2024-02-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 14782.28,
+  "support_total": 193066.18,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00620971",
+    "name": "FOR OUR FUTURE",
+    "amount": 188607.5,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00620971/?cycle=2024"
+   },
+   {
+    "committee_id": "C00724203",
+    "name": "SOMOS PAC",
+    "amount": 3207.2,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00724203/?cycle=2024"
+   },
+   {
+    "committee_id": "C00733915",
+    "name": "MICHIGAN PEOPLES CHOICE",
+    "amount": 1251.48,
+    "n_expenditures": 1,
+    "first_available_at": "2025-05-05",
+    "last_available_at": "2025-05-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00733915/?cycle=2024"
+   }
+  ],
+  "oppose_total": 33000.0,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00860148",
+    "name": "WEST MICHIGAN FOR CHANGE",
+    "amount": 33000.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-09-14",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00860148/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": [
+  {
+   "candidate_id": "H0MI03316",
+   "office": "H",
+   "receipts": 5285875.86,
+   "fec_url": "https://www.fec.gov/data/candidate/H0MI03316/?cycle=2024"
+  }
+ ]
+}

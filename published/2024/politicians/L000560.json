@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "L000560",
+ "name": "Rick Larsen",
+ "chamber": "house",
+ "state": "WA",
+ "district": "2",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0WA02080",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0WA02080/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00345546",
+   "name": "CITIZENS TO ELECT RICK LARSEN",
+   "fec_url": "https://www.fec.gov/data/committee/C00345546/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2450006.13,
+   "disbursements": 2462884.63,
+   "cash_on_hand_end": 247436.47,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 966214.09,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1468800.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 14992.04,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1449750.0,
+  "fec_reported_total": 1468800.0,
+  "n_committees": 309,
+  "top": [
+   {
+    "committee_id": "C00236760",
+    "name": "ULLICO INC. POLITICAL ACTION COMMITTEE (ULLIPAC)",
+    "committee_type": "Q",
+    "connected_organization": "ULLICO INC.",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-02",
+    "last_date": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00236760/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001636",
+    "name": "SMART TD PAC",
+    "committee_type": "Q",
+    "connected_organization": "SMART TD",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-02-02",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00001636/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-12",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-06-08",
+    "last_date": "2024-08-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-02",
+    "last_date": "2024-08-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-18",
+    "last_date": "2024-09-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008268",
+    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "TRANSPORT WORKERS UNION OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-17",
+    "last_date": "2023-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00008268/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008748",
+    "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "SEMPRA",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-24",
+    "last_date": "2024-02-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00008748/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-31",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-25",
+    "last_date": "2023-09-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 650.28,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00873679",
+    "name": "TOGETHER FOR PROGRESS 2024",
+    "amount": 650.28,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00873679/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

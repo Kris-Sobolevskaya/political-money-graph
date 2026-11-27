@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "J000304",
+ "name": "Ronny Jackson",
+ "chamber": "house",
+ "state": "TX",
+ "district": "13",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0TX13228",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0TX13228/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00730531",
+   "name": "TEXANS FOR RONNY JACKSON",
+   "fec_url": "https://www.fec.gov/data/committee/C00730531/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 6668890.94,
+   "disbursements": 3934218.28,
+   "cash_on_hand_end": 3401947.63,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5526019.09,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 482784.94,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 640418.71,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 19668.2,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 493896.0,
+  "fec_reported_total": 482784.94,
+  "n_committees": 156,
+  "top": [
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 20000.0,
+    "n_transactions": 4,
+    "first_date": "2023-10-03",
+    "last_date": "2024-09-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023028",
+    "name": "NATIONAL COTTON COUNCIL OF AMERICA COMMITTEE FOR THE ADVANCEMENT OF COTTON",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL COTTON COUNCIL OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-29",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00023028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-23",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109546",
+    "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "VALERO ENERGY CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-21",
+    "last_date": "2024-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00109546/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-02",
+    "last_date": "2024-07-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00123612",
+    "name": "TEXTRON INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "BEECHCRAFT INC. POLITICAL ACTION COMMITTEE (BEECHCRAFT PAC)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-20",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00123612/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-19",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-23",
+    "last_date": "2023-03-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00448373",
+    "name": "HUCK PAC FOR AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-04",
+    "last_date": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00448373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-24",
+    "last_date": "2023-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 1561.1,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1561.1,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

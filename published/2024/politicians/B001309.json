@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "B001309",
+ "name": "Tim Burchett",
+ "chamber": "house",
+ "state": "TN",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8TN02119",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8TN02119/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00652149",
+   "name": "BURCHETT FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00652149/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1238069.79,
+   "disbursements": 1336137.46,
+   "cash_on_hand_end": 728190.08,
+   "debts_owed": 1451.94
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1073274.11,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 138816.8,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 5100.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 20878.88,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 113983.0,
+  "fec_reported_total": 138816.8,
+  "n_committees": 52,
+  "top": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-25",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 6500.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-24",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "committee_type": "V",
+    "connected_organization": "NONE",
+    "amount": 5877.0,
+    "n_transactions": 7,
+    "first_date": "2023-09-04",
+    "last_date": "2024-11-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707778",
+    "name": "FRIENDS OF BURCHETT",
+    "committee_type": "N",
+    "connected_organization": null,
+    "amount": 5100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-08",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00707778/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-20",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-15",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012476",
+    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+    "committee_type": "Q",
+    "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-14",
+    "last_date": "2023-11-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00012476/?cycle=2024"
+   },
+   {
+    "committee_id": "C00335091",
+    "name": "TRANSPORTATION INTERMEDIARIES ASSOCIATION'S TIAPAC",
+    "committee_type": "Q",
+    "connected_organization": "TRANSPORTATION INTERMEDIARIES ASSOCIATION",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-12",
+    "last_date": "2023-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00335091/?cycle=2024"
+   },
+   {
+    "committee_id": "C00448373",
+    "name": "HUCK PAC FOR AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-18",
+    "last_date": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00448373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-22",
+    "last_date": "2024-01-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

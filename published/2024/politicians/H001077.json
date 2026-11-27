@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001077",
+ "name": "Clay Higgins",
+ "chamber": "house",
+ "state": "LA",
+ "district": "3",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6LA03148",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6LA03148/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00617662",
+   "name": "CAPTAIN HIGGINS FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00617662/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1029946.49,
+   "disbursements": 732895.62,
+   "cash_on_hand_end": 324568.04,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 371419.28,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 191400.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 467127.21,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 187785.0,
+  "fec_reported_total": 191400.0,
+  "n_committees": 54,
+  "top": [
+   {
+    "committee_id": "C00081414",
+    "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-17",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00081414/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-25",
+    "last_date": "2023-01-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00430157",
+    "name": "CHENIERE ENERGY, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "CHENIERE ENERGY INC.",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-22",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00430157/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-04",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00513549",
+    "name": "PHILLIPS 66 PAC",
+    "committee_type": "Q",
+    "connected_organization": "PHILLIPS 66",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-01",
+    "last_date": "2024-07-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00513549/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-19",
+    "last_date": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 8000.0,
+    "n_transactions": 5,
+    "first_date": "2024-04-17",
+    "last_date": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-17",
+    "last_date": "2024-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-21",
+    "last_date": "2024-07-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00308478",
+    "name": "USA RICE FEDERATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "USA RICE FEDERATION",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-02",
+    "last_date": "2024-09-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00308478/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

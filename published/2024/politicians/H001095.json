@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001095",
+ "name": "Wesley Hunt",
+ "chamber": "house",
+ "state": "TX",
+ "district": "38",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0TX07170",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0TX07170/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00701003",
+   "name": "HUNT FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00701003/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2777569.46,
+   "disbursements": 2065226.84,
+   "cash_on_hand_end": 2487176.16,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1368341.65,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 418300.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 973152.89,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 17774.92,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 367457.0,
+  "fec_reported_total": 418300.0,
+  "n_committees": 138,
+  "top": [
+   {
+    "committee_id": "C00300921",
+    "name": "BLACK AMERICA'S POLITICAL ACTION COMMITTEE",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 11600.0,
+    "n_transactions": 4,
+    "first_date": "2024-08-28",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00300921/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-01",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109546",
+    "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "VALERO ENERGY CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-26",
+    "last_date": "2024-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00109546/?cycle=2024"
+   },
+   {
+    "committee_id": "C00112896",
+    "name": "CONOCOPHILLIPS SPIRIT PAC",
+    "committee_type": "Q",
+    "connected_organization": "CONOCOPHILLIPS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-20",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00112896/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-23",
+    "last_date": "2024-06-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00496307",
+    "name": "MARATHON PETROLEUM CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE (MPAC)",
+    "committee_type": "Q",
+    "connected_organization": "MARATHON PETROLEUM CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-05",
+    "last_date": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00496307/?cycle=2024"
+   },
+   {
+    "committee_id": "C00513549",
+    "name": "PHILLIPS 66 PAC",
+    "committee_type": "Q",
+    "connected_organization": "PHILLIPS 66",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-21",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00513549/?cycle=2024"
+   },
+   {
+    "committee_id": "C00214981",
+    "name": "TEXAS FARM BUREAU AGFUND",
+    "committee_type": "Q",
+    "connected_organization": "TEXAS FARM BUREAU",
+    "amount": 9600.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-01",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00214981/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 8000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-30",
+    "last_date": "2023-12-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00430157",
+    "name": "CHENIERE ENERGY, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "CHENIERE ENERGY INC.",
+    "amount": 7500.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-28",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00430157/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 1111.89,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1111.89,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

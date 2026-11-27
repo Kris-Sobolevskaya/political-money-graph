@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "bioguide": "B001324",
+ "name": "Wesley Bell",
+ "chamber": "house",
+ "state": "MO",
+ "district": "1",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4MO01134",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4MO01134/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00842336",
+   "name": "BELL FOR MISSOURI",
+   "fec_url": "https://www.fec.gov/data/committee/C00842336/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5386197.6,
+   "disbursements": 4952276.71,
+   "cash_on_hand_end": 433920.89,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5136025.24,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 244750.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 125.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 100.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5197.36,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 240632.0,
+  "fec_reported_total": 244875.0,
+  "n_committees": 67,
+  "top": [
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-24",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-10",
+    "last_date": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-12",
+    "last_date": "2024-09-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-12",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-24",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 8632.0,
+    "n_transactions": 6,
+    "first_date": "2024-04-03",
+    "last_date": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00115527",
+    "name": "INTERNATIONAL ASSOCIATION OF HEAT AND FROST INSULATORS AND ALLIED WORKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF HEAT & FROST INSULATORS AND ALLIED WORKERS",
+    "amount": 8000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-21",
+    "last_date": "2024-10-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00115527/?cycle=2024"
+   },
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 6600.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-19",
+    "last_date": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-05",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-29",
+    "last_date": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 460.0,
+  "support_total": 4977826.06,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00799031",
+    "name": "UNITED DEMOCRACY PROJECT ('UDP')",
+    "amount": 3356279.25,
+    "n_expenditures": 41,
+    "first_available_at": "2024-05-31",
+    "last_available_at": "2024-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00799031/?cycle=2024"
+   },
+   {
+    "committee_id": "C00804823",
+    "name": "MAINSTREAM DEMOCRATS PAC",
+    "amount": 905055.22,
+    "n_expenditures": 6,
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00804823/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 487753.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00882431",
+    "name": "EMPOWERING BLACK AMERICANS PAC",
+    "amount": 182801.09,
+    "n_expenditures": 10,
+    "first_available_at": "2024-07-24",
+    "last_available_at": "2024-08-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00882431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 45937.5,
+    "n_expenditures": 4,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ],
+  "oppose_total": 655005.14,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00630665",
+    "name": "JUSTICE DEMOCRATS PAC",
+    "amount": 655005.14,
+    "n_expenditures": 10,
+    "first_available_at": "2024-06-22",
+    "last_available_at": "2024-08-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00630665/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": [
+  {
+   "candidate_id": "S4MO00250",
+   "office": "S",
+   "receipts": 5386197.6,
+   "fec_url": "https://www.fec.gov/data/candidate/S4MO00250/?cycle=2024"
+  }
+ ]
+}

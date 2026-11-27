@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001225",
+ "name": "Eric Sorensen",
+ "chamber": "house",
+ "state": "IL",
+ "district": "17",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2IL17147",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2IL17147/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00793935",
+   "name": "ERIC SORENSEN FOR ILLINOIS",
+   "fec_url": "https://www.fec.gov/data/committee/C00793935/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5046501.25,
+   "disbursements": 4974635.0,
+   "cash_on_hand_end": 112794.28,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3415548.03,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1314865.36,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 17000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 201999.03,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 97088.83,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1316438.0,
+  "fec_reported_total": 1331865.36,
+  "n_committees": 338,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 16592.0,
+    "n_transactions": 43,
+    "first_date": "2023-06-30",
+    "last_date": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-06",
+    "last_date": "2023-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-30",
+    "last_date": "2024-03-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-26",
+    "last_date": "2024-03-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-02",
+    "last_date": "2024-05-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002840",
+    "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-15",
+    "last_date": "2024-08-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00002840/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-02",
+    "last_date": "2024-03-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "UNITED STEELWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-30",
+    "last_date": "2024-07-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-18",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 166.61,
+  "support_total": 940510.22,
+  "support_n_committees": 4,
+  "top_support": [
+   {
+    "committee_id": "C00835959",
+    "name": "FAIRSHAKE",
+    "amount": 817169.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00835959/?cycle=2024"
+   },
+   {
+    "committee_id": "C00550970",
+    "name": "EQUALITY PAC",
+    "amount": 108213.22,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-29",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00550970/?cycle=2024"
+   },
+   {
+    "committee_id": "C00193441",
+    "name": "ILLINOIS AGRICULTURAL ASSOCIATION ACTIVATOR POLITICAL INVOLVEMENT FUND (FED) 'ACTIVATOR'/'ILLINOIS FARM BUREAU ACTIVATOR'",
+    "amount": 15018.0,
+    "n_expenditures": 1,
+    "first_available_at": "2025-09-11",
+    "last_available_at": "2025-09-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00193441/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "amount": 110.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-30",
+    "last_available_at": "2024-08-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   }
+  ],
+  "oppose_total": 86790.6,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 86790.6,
+    "n_expenditures": 14,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-10-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

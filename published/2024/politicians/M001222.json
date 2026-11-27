@@ -1,0 +1,237 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001222",
+ "name": "Max L. Miller",
+ "chamber": "house",
+ "state": "OH",
+ "district": "7",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2OH16051",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2OH16051/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00770818",
+   "name": "MAX MILLER FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00770818/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1989521.73,
+   "disbursements": 1887691.12,
+   "cash_on_hand_end": 174529.39,
+   "debts_owed": 1000000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 780037.64,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 571316.57,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 623833.04,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 14334.48,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 665399.0,
+  "fec_reported_total": 571316.57,
+  "n_committees": 196,
+  "top": [
+   {
+    "committee_id": "C00779827",
+    "name": "MAX MILLER VICTORY",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 112568.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2023-06-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00779827/?cycle=2024"
+   },
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 14900.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-28",
+    "last_date": "2024-02-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   },
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "REPUBLICAN JEWISH COALITION",
+    "amount": 10411.0,
+    "n_transactions": 11,
+    "first_date": "2023-06-21",
+    "last_date": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-14",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-21",
+    "last_date": "2024-05-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-11",
+    "last_date": "2024-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00065870",
+    "name": "POLITICAL EDUCATION PATTERNS POLITICAL ARM INTL UNION OPERATING ENG LOCAL 18",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 18",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-11",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00065870/?cycle=2024"
+   },
+   {
+    "committee_id": "C00386524",
+    "name": "TRUIST FINANCIAL CORPORATION FEDERAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "TRUIST FINANCIAL CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-15",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00386524/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-19",
+    "last_date": "2023-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540187",
+    "name": "INNOVATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "MCHENRY FOR CONGRESS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-21",
+    "last_date": "2023-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00540187/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 112771.66,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00820357",
+    "name": "JOBS & PROSPERITY PAC",
+    "amount": 108915.6,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00820357/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 2308.02,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1548.04,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 19250.0,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00888172",
+    "name": "MAHA ALLIANCE",
+    "amount": 19250.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-11-04",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00888172/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

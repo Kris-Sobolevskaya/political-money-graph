@@ -1,0 +1,88 @@
+{
+ "schema_version": 1,
+ "bioguide": "K000404",
+ "name": "Kimberlyn King-Hinds",
+ "chamber": "house",
+ "state": "MP",
+ "district": "0",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4MP01022",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4MP01022/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00873554",
+   "name": "KING-HINDS FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00873554/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 86429.79,
+   "disbursements": 80648.07,
+   "cash_on_hand_end": 5981.72,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 86429.79,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 0,
+  "fec_reported_total": 0.0,
+  "n_committees": 0,
+  "top": []
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

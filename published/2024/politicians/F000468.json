@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "bioguide": "F000468",
+ "name": "Lizzie Fletcher",
+ "chamber": "house",
+ "state": "TX",
+ "district": "7",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8TX07140",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8TX07140/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00640045",
+   "name": "ELIZABETH PANNILL FLETCHER FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00640045/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2440397.07,
+   "disbursements": 2445442.11,
+   "cash_on_hand_end": 1316661.79,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 921386.5,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 949985.75,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 549634.42,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 19390.4,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 940955.0,
+  "fec_reported_total": 949985.75,
+  "n_committees": 249,
+  "top": [
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-05",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008748",
+    "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "SEMPRA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-01",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00008748/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-08",
+    "last_date": "2023-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012476",
+    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+    "committee_type": "Q",
+    "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-13",
+    "last_date": "2024-08-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00012476/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-15",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035006",
+    "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+    "committee_type": "Q",
+    "connected_organization": "CHEVRON CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-01",
+    "last_date": "2024-07-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00035006/?cycle=2024"
+   },
+   {
+    "committee_id": "C00064766",
+    "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+    "committee_type": "Q",
+    "connected_organization": "UNITED PARCEL SERVICE, INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-16",
+    "last_date": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00064766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-23",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00106146",
+    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN HOSPITAL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-12-04",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00106146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109017",
+    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AT&T INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-14",
+    "last_date": "2024-02-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00109017/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 23717.08,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 20705.08,
+    "n_expenditures": 3,
+    "first_available_at": "2024-02-09",
+    "last_available_at": "2024-02-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 2990.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "amount": 22.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-30",
+    "last_available_at": "2024-08-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

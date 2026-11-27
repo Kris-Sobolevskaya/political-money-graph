@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "F000472",
+ "name": "Scott Franklin",
+ "chamber": "house",
+ "state": "FL",
+ "district": "18",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0FL15104",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0FL15104/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00742247",
+   "name": "SCOTT FRANKLIN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00742247/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 815897.15,
+   "disbursements": 686777.37,
+   "cash_on_hand_end": 481895.48,
+   "debts_owed": 390000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 376418.98,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 439400.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 78.17,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 431315.0,
+  "fec_reported_total": 439400.0,
+  "n_committees": 140,
+  "top": [
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-09",
+    "last_date": "2024-09-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-29",
+    "last_date": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00078451",
+    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL DYNAMICS CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-09-18",
+    "last_date": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00078451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00100321",
+    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "L3HARRIS TECHNOLOGIES, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-21",
+    "last_date": "2023-08-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00100321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-24",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00215285",
+    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL ATOMICS",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-15",
+    "last_date": "2024-03-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00215285/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-17",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00400705",
+    "name": "PUBLIX SUPER MARKETS, INC. ASSOCIATES POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "PUBLIX SUPER MARKETS, INC.",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-05-10",
+    "last_date": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00400705/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-20",
+    "last_date": "2024-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00762427",
+    "name": "APPLIED RESEARCH ASSOCIATES, INC. POLITICAL ACTION COMMITTEE (ARAPAC)",
+    "committee_type": "Q",
+    "connected_organization": "APPLIED RESEARCH ASSOCIATES, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-12",
+    "last_date": "2024-02-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00762427/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001215",
+ "name": "Mariannette Miller-Meeks",
+ "chamber": "house",
+ "state": "IA",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8IA02043",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8IA02043/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00558825",
+   "name": "MILLER-MEEKS FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00558825/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5800753.74,
+   "disbursements": 5755348.76,
+   "cash_on_hand_end": 373743.4,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2234639.1,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2340483.24,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 8000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 42000.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 850204.01,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 325427.39,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2234603.0,
+  "fec_reported_total": 2348483.24,
+  "n_committees": 582,
+  "top": [
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF BROADCASTERS",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-28",
+    "last_date": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00171504",
+    "name": "EYEPAC POLITICAL ACTION COMMITTEE FOR AMERICAN SOCIETY OF CATARACT AND REFRACTIVE SURGERY",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN SOCIETY OF CATARACT & REFRACTIVE SURGERY",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-07",
+    "last_date": "2024-11-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00171504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00450692",
+    "name": "POET PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-26",
+    "last_date": "2024-11-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00450692/?cycle=2024"
+   },
+   {
+    "committee_id": "C00480228",
+    "name": "CONTINUING AMERICA'S STRENGTH AND SECURITY PAC",
+    "committee_type": "Q",
+    "connected_organization": "CASSIDY",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-19",
+    "last_date": "2024-11-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00480228/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-23",
+    "last_date": "2024-11-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00691501",
+    "name": "REJOICE PAC",
+    "committee_type": "Q",
+    "connected_organization": "TEAM JOYCE FOR PENNSYLVANIA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-16",
+    "last_date": "2024-11-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00691501/?cycle=2024"
+   },
+   {
+    "committee_id": "C00774497",
+    "name": "BIPARTISAN CLIMATE FUND",
+    "committee_type": "V",
+    "connected_organization": "NONE",
+    "amount": 15000.0,
+    "n_transactions": 7,
+    "first_date": "2023-09-29",
+    "last_date": "2024-11-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00774497/?cycle=2024"
+   },
+   {
+    "committee_id": "C00623512",
+    "name": "IN THE ARENA PAC",
+    "committee_type": "Q",
+    "connected_organization": "TEAM HILL",
+    "amount": 13000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-22",
+    "last_date": "2024-11-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00623512/?cycle=2024"
+   },
+   {
+    "committee_id": "C00388462",
+    "name": "ITC HOLDINGS CORP. PAC (ITC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "ITC HOLDINGS CORP.",
+    "amount": 12500.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-17",
+    "last_date": "2024-12-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00388462/?cycle=2024"
+   },
+   {
+    "committee_id": "C00303883",
+    "name": "CASE NEW HOLLAND INDUSTRIAL INC. EXCELLENCE IN GOVERNMENT FUND (CNH INDUSTRIAL EXCELLENCE IN GOVERNMENT FUND)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 12000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-03",
+    "last_date": "2024-11-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00303883/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 2007310.34,
+  "support_n_committees": 9,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 779770.11,
+    "n_expenditures": 35,
+    "first_available_at": "2024-06-25",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831404",
+    "name": "WITH HONOR FUND II, INC.",
+    "amount": 548211.0,
+    "n_expenditures": 8,
+    "first_available_at": "2024-05-13",
+    "last_available_at": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00831404/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000422",
+    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "amount": 425000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+   },
+   {
+    "committee_id": "C00798009",
+    "name": "HEALTHCARE FREEDOM SUPER PAC",
+    "amount": 106768.12,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00798009/?cycle=2024"
+   },
+   {
+    "committee_id": "C00608943",
+    "name": "CLEARPATH ACTION FUND, INC.",
+    "amount": 100779.41,
+    "n_expenditures": 5,
+    "first_available_at": "2024-03-21",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00608943/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 18980.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570226",
+    "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
+    "amount": 12000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00570226/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 11398.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-11-19",
+    "last_available_at": "2024-11-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865352",
+    "name": "NEW LEADERS 2024",
+    "amount": 4403.7,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00865352/?cycle=2024"
+   }
+  ],
+  "oppose_total": 6359928.86,
+  "oppose_n_committees": 3,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 3871005.45,
+    "n_expenditures": 14,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 2441720.0,
+    "n_expenditures": 15,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891135",
+    "name": "SAVE WESTERN CULTURE",
+    "amount": 47203.41,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00891135/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

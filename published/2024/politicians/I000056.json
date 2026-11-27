@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "I000056",
+ "name": "Darrell Issa",
+ "chamber": "house",
+ "state": "CA",
+ "district": "48",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0CA48024",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0CA48024/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00721332",
+   "name": "DARRELL ISSA FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00721332/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1782412.46,
+   "disbursements": 755386.07,
+   "cash_on_hand_end": 1644616.32,
+   "debts_owed": 5081387.99
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 823857.52,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 582153.72,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 365118.61,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 11282.61,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 466542.0,
+  "fec_reported_total": 582153.72,
+  "n_committees": 133,
+  "top": [
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-22",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-26",
+    "last_date": "2024-05-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00215285",
+    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL ATOMICS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-24",
+    "last_date": "2024-04-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00215285/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-11",
+    "last_date": "2024-06-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "COMCAST CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-23",
+    "last_date": "2024-03-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00369751",
+    "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "DELL TECHNOLOGIES, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-27",
+    "last_date": "2024-02-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00369751/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432856",
+    "name": "AM GENERAL LLC POLITICAL ACTION COMMITTEE (AM GENERAL PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AM GENERAL LLC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-01",
+    "last_date": "2024-03-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00432856/?cycle=2024"
+   },
+   {
+    "committee_id": "C00458158",
+    "name": "LKQ CORPORATION EMPLOYEE GOOD GOVERNMENT FUND",
+    "committee_type": "Q",
+    "connected_organization": "LKQ CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-30",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00458158/?cycle=2024"
+   },
+   {
+    "committee_id": "C00653188",
+    "name": "BMI POLITICAL ACTION COMMITTEE (BMI PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-14",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00653188/?cycle=2024"
+   },
+   {
+    "committee_id": "C00741355",
+    "name": "MAJORITY PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-21",
+    "last_date": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00741355/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 3562.1,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00809467",
+    "name": "AMERICAN POLICE AND TROOPERS COALITION PAC",
+    "amount": 3562.1,
+    "n_expenditures": 64,
+    "first_available_at": "2024-02-08",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00809467/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

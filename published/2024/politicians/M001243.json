@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001243",
+ "name": "David McCormick",
+ "chamber": "senate",
+ "state": "PA",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S2PA00661",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S2PA00661/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00851980",
+   "name": "FRIENDS OF DAVE MCCORMICK",
+   "fec_url": "https://www.fec.gov/data/committee/C00851980/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 35970836.83,
+   "disbursements": 35373179.48,
+   "cash_on_hand_end": 605477.88,
+   "debts_owed": 20498780.21
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 21181317.53,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1013544.37,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 52800.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 7691846.82,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 5671622.14,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 359705.97,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2181386.0,
+  "fec_reported_total": 1066344.37,
+  "n_committees": 236,
+  "top": [
+   {
+    "committee_id": "C00852012",
+    "name": "TEAM MCCORMICK",
+    "committee_type": "N",
+    "connected_organization": null,
+    "amount": 1420257.0,
+    "n_transactions": 4,
+    "first_date": "2024-09-19",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00852012/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027466",
+    "name": "NRSC",
+    "committee_type": "Y",
+    "connected_organization": "YOUNG VICTORY COMMITTEE",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
+   },
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "REPUBLICAN JEWISH COALITION",
+    "amount": 50796.0,
+    "n_transactions": 121,
+    "first_date": "2024-09-02",
+    "last_date": "2024-11-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-02-02",
+    "last_date": "2024-05-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00082040",
+    "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
+    "committee_type": "Q",
+    "connected_organization": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-23",
+    "last_date": "2024-07-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00082040/?cycle=2024"
+   },
+   {
+    "committee_id": "C00114025",
+    "name": "NATIONAL READY MIXED CONCRETE ASSN. PAC (CONCRETEPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL READY MIXED CONCRETE ASSOC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-22",
+    "last_date": "2024-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00114025/?cycle=2024"
+   },
+   {
+    "committee_id": "C00235655",
+    "name": "BLUEGRASS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "MCCONNELL FOR MAJORITY LEADER COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-22",
+    "last_date": "2024-07-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00235655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-20",
+    "last_date": "2024-06-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00246306",
+    "name": "IPAA WILDCATTERS FUND",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT PETROLEUM ASSOCIATION OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-18",
+    "last_date": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00246306/?cycle=2024"
+   },
+   {
+    "committee_id": "C00295527",
+    "name": "CITIZENS UNITED POLITICAL VICTORY FUND",
+    "committee_type": "Q",
+    "connected_organization": "CITIZENS UNITED",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-17",
+    "last_date": "2024-08-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00295527/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 33851.64,
+  "support_total": 29118550.93,
+  "support_n_committees": 17,
+  "top_support": [
+   {
+    "committee_id": "C00849489",
+    "name": "KEYSTONE RENEWAL PAC",
+    "amount": 13061838.14,
+    "n_expenditures": 40,
+    "first_available_at": "2023-09-24",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00849489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 12610479.71,
+    "n_expenditures": 120,
+    "first_available_at": "2023-09-23",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1257801.36,
+    "n_expenditures": 28,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00811166",
+    "name": "THE SENTINEL ACTION FUND",
+    "amount": 826520.64,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00811166/?cycle=2024"
+   },
+   {
+    "committee_id": "C00544387",
+    "name": "AMERICAN PRINCIPLES PROJECT PAC",
+    "amount": 566650.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00544387/?cycle=2024"
+   },
+   {
+    "committee_id": "C00634774",
+    "name": "COMMON SENSE FOR AMERICA PAC",
+    "amount": 181896.75,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-11-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00634774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00530766",
+    "name": "WOMEN SPEAK OUT PAC",
+    "amount": 177032.83,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00530766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00851410",
+    "name": "PROTECT LIBERTY PAC",
+    "amount": 108876.84,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00851410/?cycle=2024"
+   },
+   {
+    "committee_id": "C00862094",
+    "name": "GREAT OPPORTUNITY PAC, INC.",
+    "amount": 102500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00862094/?cycle=2024"
+   },
+   {
+    "committee_id": "C00883322",
+    "name": "THE L & C COALITION",
+    "amount": 64250.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00883322/?cycle=2024"
+   }
+  ],
+  "oppose_total": 78013194.05,
+  "oppose_n_committees": 13,
+  "top_oppose": [
+   {
+    "committee_id": "C00865444",
+    "name": "WINSENATE",
+    "amount": 60248024.66,
+    "n_expenditures": 93,
+    "first_available_at": "2024-07-14",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00865444/?cycle=2024"
+   },
+   {
+    "committee_id": "C00042366",
+    "name": "DSCC",
+    "amount": 10518407.69,
+    "n_expenditures": 37,
+    "first_available_at": "2024-08-09",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00042366/?cycle=2024"
+   },
+   {
+    "committee_id": "C00740225",
+    "name": "NRDC ACTION VOTES",
+    "amount": 2010000.0,
+    "n_expenditures": 7,
+    "first_available_at": "2024-06-11",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00740225/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 2002066.37,
+    "n_expenditures": 12,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00688655",
+    "name": "EVERYTOWN FOR GUN SAFETY VICTORY FUND (EVERYTOWN VICTORY FUND)",
+    "amount": 1000021.87,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00688655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00890087",
+    "name": "DEFEND OUR CONSTITUTION PAC",
+    "amount": 595000.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00890087/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540443",
+    "name": "GIFFORDS PAC",
+    "amount": 497750.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00540443/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "amount": 400000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489799",
+    "name": "PLANNED PARENTHOOD VOTES",
+    "amount": 354671.24,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00489799/?cycle=2024"
+   },
+   {
+    "committee_id": "C00745745",
+    "name": "IN UNION USA",
+    "amount": 329729.34,
+    "n_expenditures": 4,
+    "first_available_at": "2024-09-17",
+    "last_available_at": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00745745/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

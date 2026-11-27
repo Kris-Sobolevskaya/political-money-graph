@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "G000558",
+ "name": "Brett Guthrie",
+ "chamber": "house",
+ "state": "KY",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8KY02031",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8KY02031/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00445023",
+   "name": "GUTHRIE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00445023/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3849228.99,
+   "disbursements": 5461907.55,
+   "cash_on_hand_end": 366244.44,
+   "debts_owed": 40613.8
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 993769.91,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2842787.93,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 12671.15,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2441021.0,
+  "fec_reported_total": 2842787.93,
+  "n_committees": 554,
+  "top": [
+   {
+    "committee_id": "C00484162",
+    "name": "MEDICAL DEVICE MANUFACTURERS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "MEDICAL DEVICE MANUFACTURERS ASSOCIATION",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-14",
+    "last_date": "2024-04-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00484162/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000422",
+    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MEDICAL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-08",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-23",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002261",
+    "name": "FEDERATION OF AMERICAN HOSPITALS PAC",
+    "committee_type": "Q",
+    "connected_organization": "FEDERATION OF AMERICAN HOSPITALS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-07",
+    "last_date": "2024-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00002261/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-02-07",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-31",
+    "last_date": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005660",
+    "name": "AMERICAN ASSOCIATION OF ORAL & MAXILLOFACIAL SURGEONS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION OF ORAL & MAXILLOFACIAL SURGEONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-18",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00005660/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008839",
+    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN PODIATRIC MEDICAL ASSOCIATION, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-31",
+    "last_date": "2024-02-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00008839/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010082",
+    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-16",
+    "last_date": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00010082/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010983",
+    "name": "JOHNSON & JOHNSON POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON & JOHNSON",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-21",
+    "last_date": "2024-02-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00010983/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

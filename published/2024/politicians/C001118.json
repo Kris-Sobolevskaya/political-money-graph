@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001118",
+ "name": "Ben Cline",
+ "chamber": "house",
+ "state": "VA",
+ "district": "6",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8VA06104",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8VA06104/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00661561",
+   "name": "BEN CLINE FOR CONGRESS, INC.",
+   "fec_url": "https://www.fec.gov/data/committee/C00661561/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1030467.03,
+   "disbursements": 969485.9,
+   "cash_on_hand_end": 328322.03,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 522502.02,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 489735.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 18230.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 472720.0,
+  "fec_reported_total": 489735.0,
+  "n_committees": 156,
+  "top": [
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-31",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-11",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-01",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-30",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-22",
+    "last_date": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00326439",
+    "name": "HOUSE CONSERVATIVES FUND",
+    "committee_type": "Q",
+    "connected_organization": "CLINE",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-26",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00326439/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365502",
+    "name": "BWX TECHNOLOGIES, INC POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "BWX TECHNOLOGIES INC",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-13",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00365502/?cycle=2024"
+   },
+   {
+    "committee_id": "C00411116",
+    "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+    "committee_type": "Q",
+    "connected_organization": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-11",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00411116/?cycle=2024"
+   },
+   {
+    "committee_id": "C00426775",
+    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "CHARTER COMMUNICATIONS INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-27",
+    "last_date": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00426775/?cycle=2024"
+   },
+   {
+    "committee_id": "C00477653",
+    "name": "COX ENTERPRISES PAC (COXPAC) INC.",
+    "committee_type": "Q",
+    "connected_organization": "COX ENTERPRISES INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-07",
+    "last_date": "2024-08-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00477653/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

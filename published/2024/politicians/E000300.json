@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "bioguide": "E000300",
+ "name": "Gabe Evans",
+ "chamber": "house",
+ "state": "CO",
+ "district": "8",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4CO08034",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4CO08034/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00849844",
+   "name": "ELECTGABEEVANS.COM",
+   "fec_url": "https://www.fec.gov/data/committee/C00849844/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2734308.76,
+   "disbursements": 2659316.37,
+   "cash_on_hand_end": 74992.39,
+   "debts_owed": 76000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1476152.99,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 611950.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 6000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 20273.14,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 617750.08,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2182.55,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 598145.0,
+  "fec_reported_total": 617950.0,
+  "n_committees": 203,
+  "top": [
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-28",
+    "last_date": "2024-07-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE HOME DEPOT INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-23",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-28",
+    "last_date": "2024-06-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "committee_type": "W",
+    "connected_organization": "PROTECT THE HOUSE 2024",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-26",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00525543",
+    "name": "PROJECT WEST POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "CORY GARDNER FOR SENATE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-14",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00525543/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "committee_type": "Q",
+    "connected_organization": "TEAM HUDSON",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-21",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00563726",
+    "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+    "committee_type": "Q",
+    "connected_organization": "SMITH VICTORY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-03",
+    "last_date": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00563726/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570226",
+    "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
+    "committee_type": "W",
+    "connected_organization": "COMMANDER ZINKE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-12",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00570226/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570945",
+    "name": "E-PAC",
+    "committee_type": "Q",
+    "connected_organization": "STEFANIK",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-31",
+    "last_date": "2024-03-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00570945/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "committee_type": "Q",
+    "connected_organization": "EMMER VICTORY COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-28",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 23369.34,
+  "support_total": 1363726.44,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 1222943.8,
+    "n_expenditures": 98,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-10-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523241",
+    "name": "SPECIAL OPERATIONS FOR AMERICA",
+    "amount": 63620.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00523241/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 55250.17,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570226",
+    "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
+    "amount": 12000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00570226/?cycle=2024"
+   },
+   {
+    "committee_id": "C00866517",
+    "name": "GO AMERICA PAC",
+    "amount": 9000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-31",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00866517/?cycle=2024"
+   },
+   {
+    "committee_id": "C00809970",
+    "name": "HISPANIC LEADERSHIP TRUST",
+    "amount": 666.42,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00809970/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 246.05,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   }
+  ],
+  "oppose_total": 10228485.89,
+  "oppose_n_committees": 12,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 5676521.96,
+    "n_expenditures": 24,
+    "first_available_at": "2024-09-12",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 1934074.03,
+    "n_expenditures": 8,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 829854.02,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   },
+   {
+    "committee_id": "C00840702",
+    "name": "PRO-CHOICE WOMEN",
+    "amount": 450000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00840702/?cycle=2024"
+   },
+   {
+    "committee_id": "C00885707",
+    "name": "MAINSTREAM COLORADO FUND",
+    "amount": 389000.0,
+    "n_expenditures": 13,
+    "first_available_at": "2024-08-29",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00885707/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692319",
+    "name": "VPP",
+    "amount": 283945.03,
+    "n_expenditures": 9,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00692319/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365536",
+    "name": "CHC BOLD PAC",
+    "amount": 271975.29,
+    "n_expenditures": 5,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2025-02-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
+   },
+   {
+    "committee_id": "C00854299",
+    "name": "BOLD AMERICA",
+    "amount": 205000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00854299/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 68586.37,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "amount": 56389.12,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

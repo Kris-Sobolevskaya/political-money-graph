@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001237",
+ "name": "Kristen McDonald Rivet",
+ "chamber": "house",
+ "state": "MI",
+ "district": "8",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4MI08218",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4MI08218/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00864207",
+   "name": "KRISTEN FOR MICHIGAN",
+   "fec_url": "https://www.fec.gov/data/committee/C00864207/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 6067031.69,
+   "disbursements": 6050001.17,
+   "cash_on_hand_end": 17030.52,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 4942450.14,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 926635.94,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 13000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 7657.3,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 177288.21,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.1,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 977088.0,
+  "fec_reported_total": 939635.94,
+  "n_committees": 225,
+  "top": [
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 88813.0,
+    "n_transactions": 231,
+    "first_date": "2024-09-03",
+    "last_date": "2024-12-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   },
+   {
+    "committee_id": "C00193433",
+    "name": "EMILYS LIST",
+    "committee_type": "Q",
+    "connected_organization": "WOMEN VOTE",
+    "amount": 12654.0,
+    "n_transactions": 65,
+    "first_date": "2024-06-25",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00193433/?cycle=2024"
+   },
+   {
+    "committee_id": "C00573261",
+    "name": "END CITIZENS UNITED",
+    "committee_type": "Q",
+    "connected_organization": "LET AMERICA VOTE PAC",
+    "amount": 10800.0,
+    "n_transactions": 4,
+    "first_date": "2024-06-21",
+    "last_date": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00573261/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-06",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-21",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-23",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-15",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002840",
+    "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-05",
+    "last_date": "2024-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00002840/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-30",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "UNITED STEELWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-09",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 14712.08,
+  "support_total": 917309.4,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 625822.75,
+    "n_expenditures": 19,
+    "first_available_at": "2024-09-07",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 142987.22,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   },
+   {
+    "committee_id": "C00760736",
+    "name": "RESIST RECLAIM REBUILD PAC",
+    "amount": 120000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00760736/?cycle=2024"
+   },
+   {
+    "committee_id": "C00620971",
+    "name": "FOR OUR FUTURE",
+    "amount": 20234.4,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00620971/?cycle=2024"
+   },
+   {
+    "committee_id": "C00733915",
+    "name": "MICHIGAN PEOPLES CHOICE",
+    "amount": 5055.0,
+    "n_expenditures": 1,
+    "first_available_at": "2025-05-05",
+    "last_available_at": "2025-05-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00733915/?cycle=2024"
+   },
+   {
+    "committee_id": "C00724203",
+    "name": "SOMOS PAC",
+    "amount": 3207.2,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00724203/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 2.83,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   }
+  ],
+  "oppose_total": 1211964.18,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 1117574.33,
+    "n_expenditures": 34,
+    "first_available_at": "2024-09-04",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844613",
+    "name": "WIN IT BACK PAC",
+    "amount": 94389.85,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00844613/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

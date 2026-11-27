@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "bioguide": "V000138",
+ "name": "Eugene Simon Vindman",
+ "chamber": "house",
+ "state": "VA",
+ "district": "7",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4VA07234",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4VA07234/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00856955",
+   "name": "VINDMAN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00856955/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 18096189.51,
+   "disbursements": 17961255.77,
+   "cash_on_hand_end": 134933.74,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 17428791.3,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 394192.92,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 5000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 190780.12,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 77425.17,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 402262.0,
+  "fec_reported_total": 399192.92,
+  "n_committees": 131,
+  "top": [
+   {
+    "committee_id": "C00679191",
+    "name": "ZINC COLLECTIVE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 13200.0,
+    "n_transactions": 4,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00679191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035451",
+    "name": "AIR LINE PILOTS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AIR LINE PILOTS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-29",
+    "last_date": "2024-07-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00035451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00412791",
+    "name": "FORWARD TOGETHER PAC",
+    "committee_type": "Q",
+    "connected_organization": "WARNER",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-09",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00412791/?cycle=2024"
+   },
+   {
+    "committee_id": "C00418897",
+    "name": "VOTEVETS",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-17",
+    "last_date": "2024-05-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00418897/?cycle=2024"
+   },
+   {
+    "committee_id": "C00538835",
+    "name": "COMMON GROUND PAC",
+    "committee_type": "Q",
+    "connected_organization": "KAINE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-18",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00538835/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571174",
+    "name": "SERVE AMERICA PAC",
+    "committee_type": "Q",
+    "connected_organization": "MOULTON LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-24",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00571174/?cycle=2024"
+   },
+   {
+    "committee_id": "C00771113",
+    "name": "BACK THE BOLD",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-14",
+    "last_date": "2024-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00771113/?cycle=2024"
+   },
+   {
+    "committee_id": "C00498931",
+    "name": "COMMONWEALTH PAC",
+    "committee_type": "Q",
+    "connected_organization": "CONNOLLY VICTORY FUND",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-17",
+    "last_date": "2024-12-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00498931/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-17",
+    "last_date": "2024-07-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-17",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 79383.13,
+  "support_total": 2155913.48,
+  "support_n_committees": 6,
+  "top_support": [
+   {
+    "committee_id": "C00848440",
+    "name": "PROTECT PROGRESS",
+    "amount": 889852.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-23",
+    "last_available_at": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00848440/?cycle=2024"
+   },
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 528044.56,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-28",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00418897",
+    "name": "VOTEVETS",
+    "amount": 408300.37,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-22",
+    "last_available_at": "2024-05-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00418897/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 245067.7,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685693",
+    "name": "CASA IN ACTION PAC",
+    "amount": 83648.85,
+    "n_expenditures": 9,
+    "first_available_at": "2024-09-06",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00685693/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523621",
+    "name": "UNITED WE CAN",
+    "amount": 1000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00523621/?cycle=2024"
+   }
+  ],
+  "oppose_total": 1750792.32,
+  "oppose_n_committees": 3,
+  "top_oppose": [
+   {
+    "committee_id": "C00668905",
+    "name": "AMERICAN PATRIOTS PAC",
+    "amount": 1524017.32,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00668905/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 203875.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 22900.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

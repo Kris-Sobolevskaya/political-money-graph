@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "bioguide": "G000605",
+ "name": "Adam Gray",
+ "chamber": "house",
+ "state": "CA",
+ "district": "13",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2CA13115",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2CA13115/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00801431",
+   "name": "ADAM GRAY FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00801431/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 6432861.59,
+   "disbursements": 6293278.56,
+   "cash_on_hand_end": 191957.72,
+   "debts_owed": 20565.55
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5255055.1,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 677578.2,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 15839.53,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 484388.76,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 701013.0,
+  "fec_reported_total": 693417.73,
+  "n_committees": 203,
+  "top": [
+   {
+    "committee_id": "C00422774",
+    "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "SCHIFF LEADS PAC",
+    "amount": 16600.0,
+    "n_transactions": 4,
+    "first_date": "2024-02-16",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00271338",
+    "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "HOYER",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-01",
+    "last_date": "2024-11-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00617803",
+    "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+    "committee_type": "Q",
+    "connected_organization": "JEFFRIES",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-13",
+    "last_date": "2024-11-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00617803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00771238",
+    "name": "DEFEND THE DREAM",
+    "committee_type": "Q",
+    "connected_organization": "PADILLA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-20",
+    "last_date": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00771238/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-06",
+    "last_date": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-21",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-13",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-24",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-14",
+    "last_date": "2024-07-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-01",
+    "last_date": "2024-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 93596.68,
+  "support_total": 1562934.67,
+  "support_n_committees": 10,
+  "top_support": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 542209.76,
+    "n_expenditures": 11,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00724203",
+    "name": "SOMOS PAC",
+    "amount": 502504.16,
+    "n_expenditures": 15,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00724203/?cycle=2024"
+   },
+   {
+    "committee_id": "C00757419",
+    "name": "SD PAC",
+    "amount": 293500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00757419/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 81380.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00884874",
+    "name": "SP25",
+    "amount": 62655.59,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00884874/?cycle=2024"
+   },
+   {
+    "committee_id": "C00612820",
+    "name": "COMMUNITY CHANGE VOTERS",
+    "amount": 61354.45,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00612820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00758011",
+    "name": "VOTAR ES PODER PAC",
+    "amount": 13710.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00758011/?cycle=2024"
+   },
+   {
+    "committee_id": "C00754242",
+    "name": "THEY SEE BLUE",
+    "amount": 2376.76,
+    "n_expenditures": 8,
+    "first_available_at": "2024-09-22",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00754242/?cycle=2024"
+   },
+   {
+    "committee_id": "C00606962",
+    "name": "WORKING FAMILIES PARTY PAC",
+    "amount": 2000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00606962/?cycle=2024"
+   },
+   {
+    "committee_id": "C00341396",
+    "name": "MOVEON.ORG POLITICAL ACTION",
+    "amount": 1243.95,
+    "n_expenditures": 2,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00341396/?cycle=2024"
+   }
+  ],
+  "oppose_total": 3852501.35,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 3806420.34,
+    "n_expenditures": 26,
+    "first_available_at": "2024-09-18",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 46081.01,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

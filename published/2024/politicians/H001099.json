@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001099",
+ "name": "Mike Haridopolos",
+ "chamber": "house",
+ "state": "FL",
+ "district": "8",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4FL08168",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4FL08168/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00877324",
+   "name": "MIKE HARIDOPOLOS FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00877324/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1759340.7,
+   "disbursements": 1501177.87,
+   "cash_on_hand_end": 258162.83,
+   "debts_owed": 13530.99
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1314574.34,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 370000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 15000.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 18440.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 41326.36,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 338109.0,
+  "fec_reported_total": 370000.0,
+  "n_committees": 105,
+  "top": [
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-20",
+    "last_date": "2024-08-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-25",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00100321",
+    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "L3HARRIS TECHNOLOGIES, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-24",
+    "last_date": "2024-08-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00100321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00361253",
+    "name": "FLORIDA TRANSPORTATION BUILDERS ASSOCIATION, INC. FEDERAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "FLORIDA TRANSPORTATION BUILDERS ASSOCIATION, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-08",
+    "last_date": "2024-07-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00361253/?cycle=2024"
+   },
+   {
+    "committee_id": "C00411116",
+    "name": "SPACE EXPLORATION TECHNOLOGIES CORP. PAC",
+    "committee_type": "Q",
+    "connected_organization": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-14",
+    "last_date": "2024-05-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00411116/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-03",
+    "last_date": "2024-05-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00448373",
+    "name": "HUCK PAC FOR AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-30",
+    "last_date": "2024-04-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00448373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-29",
+    "last_date": "2024-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "committee_type": "Q",
+    "connected_organization": "EMMER VICTORY COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-13",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-15",
+    "last_date": "2024-09-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 396425.44,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00878678",
+    "name": "FIGHT FOR FLORIDA PAC",
+    "amount": 296427.94,
+    "n_expenditures": 9,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-08-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00878678/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835967",
+    "name": "CONSERVATIVES FOR AMERICAN EXCELLENCE INC.",
+    "amount": 99997.5,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-09",
+    "last_available_at": "2024-08-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00835967/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

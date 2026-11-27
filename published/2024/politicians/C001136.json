@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001136",
+ "name": "Herbert C. Conaway, Jr.",
+ "chamber": "house",
+ "state": "NJ",
+ "district": "3",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4NJ03080",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4NJ03080/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00859496",
+   "name": "HERB CONAWAY FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00859496/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1353247.91,
+   "disbursements": 1315833.57,
+   "cash_on_hand_end": 37414.34,
+   "debts_owed": 23595.41
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 878820.61,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 445850.02,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 23285.51,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5291.77,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 379304.0,
+  "fec_reported_total": 445850.02,
+  "n_committees": 111,
+  "top": [
+   {
+    "committee_id": "C00000422",
+    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MEDICAL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-28",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-30",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-10",
+    "last_date": "2024-08-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00017194",
+    "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LO 825 POLITICAL ACTION AND EDUCATION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 825",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-28",
+    "last_date": "2024-06-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00017194/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-09",
+    "last_date": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00255752",
+    "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-28",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00255752/?cycle=2024"
+   },
+   {
+    "committee_id": "C00359539",
+    "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-01",
+    "last_date": "2024-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00359539/?cycle=2024"
+   },
+   {
+    "committee_id": "C00418897",
+    "name": "VOTEVETS",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-11",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00418897/?cycle=2024"
+   },
+   {
+    "committee_id": "C00617803",
+    "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+    "committee_type": "Q",
+    "connected_organization": "JEFFRIES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-03",
+    "last_date": "2024-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00617803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00633248",
+    "name": "314 ACTION FUND",
+    "committee_type": "W",
+    "connected_organization": "314 ACTION VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-28",
+    "last_date": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00633248/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

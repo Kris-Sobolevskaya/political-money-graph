@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "C000127",
+ "name": "Maria Cantwell",
+ "chamber": "senate",
+ "state": "WA",
+ "district": null,
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S8WA00194",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S8WA00194/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00349506",
+   "name": "FRIENDS OF MARIA",
+   "fec_url": "https://www.fec.gov/data/committee/C00349506/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 11147595.82,
+   "disbursements": 10726015.97,
+   "cash_on_hand_end": 611211.19,
+   "debts_owed": 2173182.85
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 10134572.64,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 76800.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 753191.33,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 183031.85,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 127330.0,
+  "fec_reported_total": 76800.0,
+  "n_committees": 89,
+  "top": [
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-11-09",
+    "last_date": "2024-06-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004325",
+    "name": "SEAFARERS POLITICAL ACTIVITY DONATION - SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
+    "committee_type": "Q",
+    "connected_organization": "SEAFARERS INTERNATIONAL UNION OF NA-AGLIW",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-15",
+    "last_date": "2023-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00004325/?cycle=2024"
+   },
+   {
+    "committee_id": "C00021295",
+    "name": "BRACEPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-18",
+    "last_date": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00021295/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023580",
+    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+    "committee_type": "Q",
+    "connected_organization": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-13",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
+   },
+   {
+    "committee_id": "C00243659",
+    "name": "HY-VEE INC EMPLOYEES' POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "HY-VEE PAC",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-28",
+    "last_date": "2024-08-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00243659/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432963",
+    "name": "AMERICAN ROLL-ON ROLL-OFF CARRIER GROUP, INC. FREEDOM PAC / ARC FREEDOM PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ROLL-ON ROLL-OFF CARRIER GROUP, INC.",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-22",
+    "last_date": "2023-11-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00432963/?cycle=2024"
+   },
+   {
+    "committee_id": "C00455584",
+    "name": "OFFSHORE MARINE SERVICE ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "OFFSHORE MARINE SERVICE ASSOCIATION",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2024-02-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00455584/?cycle=2024"
+   },
+   {
+    "committee_id": "C00297853",
+    "name": "UNITED CATCHER BOATS PAC",
+    "committee_type": "Q",
+    "connected_organization": "UNITED CATCHER BOATS PAC",
+    "amount": 4500.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-09",
+    "last_date": "2024-11-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00297853/?cycle=2024"
+   },
+   {
+    "committee_id": "C00081414",
+    "name": "AMERICAN SUGAR CANE LEAGUE OF USA, INC PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN SUGAR CANE LEAGUE OF USA, INC",
+    "amount": 4000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-17",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00081414/?cycle=2024"
+   },
+   {
+    "committee_id": "C00257642",
+    "name": "PEOPLE FOR PATTY MURRAY",
+    "committee_type": "S",
+    "connected_organization": "CORTEZ MASTO, HASSAN, MURRAY VICTORY FUND",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-15",
+    "last_date": "2023-03-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00257642/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 3858.28,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00873679",
+    "name": "TOGETHER FOR PROGRESS 2024",
+    "amount": 3858.28,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00873679/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

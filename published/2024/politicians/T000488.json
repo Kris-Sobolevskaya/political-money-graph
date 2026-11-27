@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "T000488",
+ "name": "Shri Thanedar",
+ "chamber": "house",
+ "state": "MI",
+ "district": "13",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2MI13204",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2MI13204/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00798132",
+   "name": "SHRI FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00798132/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 9660670.47,
+   "disbursements": 2873299.51,
+   "cash_on_hand_end": 6904567.7,
+   "debts_owed": 11470000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1071523.16,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 274500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 5305400.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3009247.31,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 258650.0,
+  "fec_reported_total": 274500.0,
+  "n_committees": 90,
+  "top": [
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-01",
+    "last_date": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00336743",
+    "name": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION PAC (AAHOA PAC)",
+    "committee_type": "Q",
+    "connected_organization": "ASIAN AMERICAN HOTEL OWNERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-25",
+    "last_date": "2024-03-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00336743/?cycle=2024"
+   },
+   {
+    "committee_id": "C00344234",
+    "name": "PAC TO THE FUTURE",
+    "committee_type": "Q",
+    "connected_organization": "PELOSI",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-07",
+    "last_date": "2023-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00344234/?cycle=2024"
+   },
+   {
+    "committee_id": "C00674127",
+    "name": "INDIAN AMERICAN IMPACT FUND",
+    "committee_type": "Q",
+    "connected_organization": "THE IMPACT FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-27",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00674127/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-18",
+    "last_date": "2023-12-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00506907",
+    "name": "ASPIRE PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 9500.0,
+    "n_transactions": 6,
+    "first_date": "2023-10-25",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00506907/?cycle=2024"
+   },
+   {
+    "committee_id": "C00076810",
+    "name": "GENERAL MOTORS COMPANY POLITICAL ACTION COMMITTEE (GM PAC)",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL MOTORS COMPANY",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-15",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00076810/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 6000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-13",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00081547",
+    "name": "DTE ENERGY COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "DTE ENERGY CO.",
+    "amount": 6000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-08",
+    "last_date": "2024-05-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00081547/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "UNITED STEELWORKERS",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-24",
+    "last_date": "2023-05-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 1010142.0,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00848440",
+    "name": "PROTECT PROGRESS",
+    "amount": 1010142.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-24",
+    "last_available_at": "2024-07-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00848440/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

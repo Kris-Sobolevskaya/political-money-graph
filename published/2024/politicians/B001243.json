@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "bioguide": "B001243",
+ "name": "Marsha Blackburn",
+ "chamber": "senate",
+ "state": "TN",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S8TN00337",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S8TN00337/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00376939",
+   "name": "MARSHA FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00376939/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 13571274.34,
+   "disbursements": 12059746.53,
+   "cash_on_hand_end": 5138614.78,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3874099.59,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2143308.88,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 7275127.24,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 278738.63,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2154234.0,
+  "fec_reported_total": 2143308.88,
+  "n_committees": 497,
+  "top": [
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 42380.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-28",
+    "last_date": "2024-03-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 31100.0,
+    "n_transactions": 4,
+    "first_date": "2024-02-29",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-30",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002261",
+    "name": "FEDERATION OF AMERICAN HOSPITALS PAC",
+    "committee_type": "Q",
+    "connected_organization": "FEDERATION OF AMERICAN HOSPITALS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-07",
+    "last_date": "2023-02-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00002261/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-21",
+    "last_date": "2024-08-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008839",
+    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN PODIATRIC MEDICAL ASSOCIATION, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-02",
+    "last_date": "2023-05-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00008839/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009282",
+    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+    "committee_type": "Q",
+    "connected_organization": "NORFOLK SOUTHERN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-09",
+    "last_date": "2024-09-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00009282/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010082",
+    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-09",
+    "last_date": "2024-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00010082/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-21",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012880",
+    "name": "AMERICAN PHYSICAL THERAPY ASSOCIATION PHYSICAL THERAPY POLITICAL ACTION COMMITTEE (PT-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN PHYSICAL THERAPY ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-06-14",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00012880/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 390569.2,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00343459",
+    "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+    "amount": 290569.2,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00343459/?cycle=2024"
+   },
+   {
+    "committee_id": "C00760124",
+    "name": "NATIONAL VICTORY ACTION FUND",
+    "amount": 100000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-15",
+    "last_available_at": "2024-05-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00760124/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

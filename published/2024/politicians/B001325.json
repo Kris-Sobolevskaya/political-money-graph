@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "bioguide": "B001325",
+ "name": "Sheri Biggs",
+ "chamber": "house",
+ "state": "SC",
+ "district": "3",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4SC01313",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4SC01313/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00866426",
+   "name": "SHERI BIGGS FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00866426/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1076795.61,
+   "disbursements": 972710.35,
+   "cash_on_hand_end": 104085.26,
+   "debts_owed": 395000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 403495.6,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 278300.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 395000.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 272664.0,
+  "fec_reported_total": 278300.0,
+  "n_committees": 97,
+  "top": [
+   {
+    "committee_id": "C00173153",
+    "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-01",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00173153/?cycle=2024"
+   },
+   {
+    "committee_id": "C00327189",
+    "name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
+    "committee_type": "W",
+    "connected_organization": "MCMORRIS RODGERS WIN THE FUTURE FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-04",
+    "last_date": "2024-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00327189/?cycle=2024"
+   },
+   {
+    "committee_id": "C00332296",
+    "name": "SUSAN B. ANTHONY LIST. INC. CANDIDATE FUND (DBA SUSAN B. ANTHONY PRO-LIFE AMERICA CANDIDATE FUND)",
+    "committee_type": "Q",
+    "connected_organization": "SUSAN B. ANTHONY LIST, INC. (DBA SUSAN B. ANTHONY PRO-LIFE AMERICA)",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-02",
+    "last_date": "2024-12-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00332296/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-17",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-20",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-06",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00153445",
+    "name": "NATIONAL HEALTH CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL HEALTH CORPORATION",
+    "amount": 8000.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-21",
+    "last_date": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00153445/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144766",
+    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-20",
+    "last_date": "2024-12-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00144766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00439521",
+    "name": "AMERICAN SECURITY PAC",
+    "committee_type": "Q",
+    "connected_organization": "MIKE ROGERS VICTORY",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-09",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00439521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00406850",
+    "name": "BLUE CROSS BLUE SHIELD OF SOUTH CAROLINA FEDERAL GOVERNMENT PROGRAMS",
+    "committee_type": "Q",
+    "connected_organization": "BLUE CROSS BLUE SHIELD OF SOUTH CAROLINA",
+    "amount": 5800.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-18",
+    "last_date": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00406850/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 394277.33,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00772152",
+    "name": "ELECT PRINCIPLED VETERANS FUND (EPV FUND)",
+    "amount": 313565.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-29",
+    "last_available_at": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00772152/?cycle=2024"
+   },
+   {
+    "committee_id": "C00864926",
+    "name": "AMERICA LEADS ACTION INC.",
+    "amount": 66580.87,
+    "n_expenditures": 12,
+    "first_available_at": "2024-06-18",
+    "last_available_at": "2024-08-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00864926/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835967",
+    "name": "CONSERVATIVES FOR AMERICAN EXCELLENCE INC.",
+    "amount": 14131.46,
+    "n_expenditures": 4,
+    "first_available_at": "2024-06-23",
+    "last_available_at": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00835967/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

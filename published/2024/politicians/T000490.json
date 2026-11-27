@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "bioguide": "T000490",
+ "name": "David J. Taylor",
+ "chamber": "house",
+ "state": "OH",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4OH02248",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4OH02248/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00860213",
+   "name": "DAVE TAYLOR FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00860213/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2299491.25,
+   "disbursements": 2171683.51,
+   "cash_on_hand_end": 127807.74,
+   "debts_owed": 1707300.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 346814.85,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 214850.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 1726326.4,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 11500.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 209300.0,
+  "fec_reported_total": 214850.0,
+  "n_committees": 80,
+  "top": [
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-23",
+    "last_date": "2024-04-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-10-14",
+    "last_date": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-22",
+    "last_date": "2024-12-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144766",
+    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-18",
+    "last_date": "2024-11-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00144766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-24",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024968",
+    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN OPTOMETRIC ASSOCIATION",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-23",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00024968/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-26",
+    "last_date": "2024-06-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-13",
+    "last_date": "2024-08-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00065870",
+    "name": "POLITICAL EDUCATION PATTERNS POLITICAL ARM INTL UNION OPERATING ENG LOCAL 18",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 18",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-09",
+    "last_date": "2024-08-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00065870/?cycle=2024"
+   },
+   {
+    "committee_id": "C00114025",
+    "name": "NATIONAL READY MIXED CONCRETE ASSN. PAC (CONCRETEPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL READY MIXED CONCRETE ASSOC",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-26",
+    "last_date": "2024-09-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00114025/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 55147.87,
+  "support_total": 4040.46,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 2308.02,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1732.44,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 1383.58,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00860106",
+    "name": "SOUTHERN OHIO CONSERVATIVES PAC",
+    "amount": 1383.58,
+    "n_expenditures": 1,
+    "first_available_at": "2024-03-01",
+    "last_available_at": "2024-03-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00860106/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

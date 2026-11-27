@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "bioguide": "L000598",
+ "name": "Nick LaLota",
+ "chamber": "house",
+ "state": "NY",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2NY01190",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2NY01190/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00806018",
+   "name": "LALOTA FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00806018/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4271171.67,
+   "disbursements": 3673656.56,
+   "cash_on_hand_end": 676077.66,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1234508.92,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1533118.46,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 15000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1285282.59,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 203261.7,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1286635.0,
+  "fec_reported_total": 1548118.46,
+  "n_committees": 350,
+  "top": [
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-22",
+    "last_date": "2024-12-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831651",
+    "name": "LEADERSHIP AMERICA NEEDS",
+    "committee_type": "W",
+    "connected_organization": null,
+    "amount": 10100.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-30",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00831651/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008268",
+    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "TRANSPORT WORKERS UNION OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-19",
+    "last_date": "2024-05-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00008268/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-01",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-01",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00055582",
+    "name": "NY REPUBLICAN FEDERAL CAMPAIGN COMMITTEE",
+    "committee_type": "Y",
+    "connected_organization": "REPUBLICAN NATIONAL COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-07",
+    "last_date": "2023-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00055582/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "committee_type": "Y",
+    "connected_organization": "COLE COMBINED COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-12",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00084491",
+    "name": "INTERNATIONAL FRANCHISE ASSOCIATION FRANCHISING POLITICAL ACTION COMMITTEE INC",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL FRANCHISE ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-05",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00084491/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-22",
+    "last_date": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00106146",
+    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN HOSPITAL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-21",
+    "last_date": "2024-10-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00106146/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 127830.0,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 127830.0,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ],
+  "oppose_total": 1415275.68,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00786830",
+    "name": "WELCOMEPAC",
+    "amount": 1264000.0,
+    "n_expenditures": 13,
+    "first_available_at": "2024-08-02",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00786830/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 151275.68,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

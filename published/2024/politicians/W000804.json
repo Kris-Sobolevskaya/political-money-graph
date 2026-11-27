@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "W000804",
+ "name": "Robert J. Wittman",
+ "chamber": "house",
+ "state": "VA",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8VA01147",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8VA01147/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00441014",
+   "name": "ROB WITTMAN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00441014/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2845017.73,
+   "disbursements": 2005527.71,
+   "cash_on_hand_end": 1375880.13,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1413780.54,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 975367.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 500.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 447048.72,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 8321.47,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 947245.0,
+  "fec_reported_total": 975867.0,
+  "n_committees": 224,
+  "top": [
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-27",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027532",
+    "name": "AMERICAN MARITIME OFFICERS VOLUNTARY POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MARITIME OFFICERS",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-05-05",
+    "last_date": "2024-08-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00027532/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-15",
+    "last_date": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-26",
+    "last_date": "2024-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00041566",
+    "name": "AMERICAN SOCIETY OF ASSOCIATION EXECUTIVES (ASAE) PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN SOCIETY OF ASSOCIATION EXECUTIVES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-19",
+    "last_date": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00041566/?cycle=2024"
+   },
+   {
+    "committee_id": "C00078451",
+    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL DYNAMICS CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-29",
+    "last_date": "2024-03-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00078451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NORTHROP GRUMMAN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-23",
+    "last_date": "2024-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00089136",
+    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+    "committee_type": "Q",
+    "connected_organization": "ALTRIA GROUP, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-22",
+    "last_date": "2024-01-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00089136/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-22",
+    "last_date": "2024-03-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00097568",
+    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "RTX CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-22",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00097568/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001114",
+ "name": "John R. Curtis",
+ "chamber": "senate",
+ "state": "UT",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S4UT00282",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S4UT00282/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00647339",
+   "name": "JOHN CURTIS FOR UTAH",
+   "fec_url": "https://www.fec.gov/data/committee/C00647339/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 5748063.58,
+   "disbursements": 5346220.15,
+   "cash_on_hand_end": 788682.66,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2319425.97,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2047722.96,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1369004.86,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 11909.79,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 914058.0,
+  "fec_reported_total": 2047722.96,
+  "n_committees": 286,
+  "top": [
+   {
+    "committee_id": "C00391797",
+    "name": "DIRIGO PAC",
+    "committee_type": "Q",
+    "connected_organization": "COLLINS VICTORY COMMITTEE",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-14",
+    "last_date": "2024-03-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00391797/?cycle=2024"
+   },
+   {
+    "committee_id": "C00064766",
+    "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+    "committee_type": "Q",
+    "connected_organization": "UNITED PARCEL SERVICE, INC.",
+    "amount": 12500.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-17",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00064766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-12",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00480228",
+    "name": "CONTINUING AMERICA'S STRENGTH AND SECURITY PAC",
+    "committee_type": "Q",
+    "connected_organization": "CASSIDY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-04",
+    "last_date": "2024-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00480228/?cycle=2024"
+   },
+   {
+    "committee_id": "C00566851",
+    "name": "JOBS OPPORTUNITY AND NEW IDEAS PAC",
+    "committee_type": "Q",
+    "connected_organization": "ERNST",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-03",
+    "last_date": "2024-05-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00566851/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571976",
+    "name": "THE PETER NORBECK LEADERSHIP PAC",
+    "committee_type": "Q",
+    "connected_organization": "ROUNDS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00571976/?cycle=2024"
+   },
+   {
+    "committee_id": "C00621912",
+    "name": "1-800 CONTACTS, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "1-800 CONTACTS, INC.",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-21",
+    "last_date": "2023-11-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00621912/?cycle=2024"
+   },
+   {
+    "committee_id": "C00693002",
+    "name": "FOX CORPORATION POLITICAL ACTION COMMITTEE (FOX PAC)",
+    "committee_type": "Q",
+    "connected_organization": "FOX CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-30",
+    "last_date": "2023-11-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00693002/?cycle=2024"
+   },
+   {
+    "committee_id": "C00346353",
+    "name": "CRH AMERICAS, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "CRH AMERICAS, INC.",
+    "amount": 9500.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-13",
+    "last_date": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00346353/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029447",
+    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF FIRE FIGHTERS",
+    "amount": 9000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-10",
+    "last_date": "2024-05-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00029447/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 32794.52,
+  "support_total": 7678928.32,
+  "support_n_committees": 4,
+  "top_support": [
+   {
+    "committee_id": "C00855064",
+    "name": "CONSERVATIVE VALUES FOR UTAH",
+    "amount": 4989120.15,
+    "n_expenditures": 33,
+    "first_available_at": "2024-03-03",
+    "last_available_at": "2024-06-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00855064/?cycle=2024"
+   },
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 1945951.23,
+    "n_expenditures": 7,
+    "first_available_at": "2024-05-29",
+    "last_available_at": "2024-06-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00608943",
+    "name": "CLEARPATH ACTION FUND, INC.",
+    "amount": 485993.44,
+    "n_expenditures": 8,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00608943/?cycle=2024"
+   },
+   {
+    "committee_id": "C00877233",
+    "name": "AMERICAN CONSERVATION COALITION PAC (ACC PAC)",
+    "amount": 257863.5,
+    "n_expenditures": 10,
+    "first_available_at": "2024-05-16",
+    "last_available_at": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00877233/?cycle=2024"
+   }
+  ],
+  "oppose_total": 129232.47,
+  "oppose_n_committees": 3,
+  "top_oppose": [
+   {
+    "committee_id": "C00854448",
+    "name": "UTAHNS FOR LIBERTY",
+    "amount": 100000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-01-27",
+    "last_available_at": "2024-01-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00854448/?cycle=2024"
+   },
+   {
+    "committee_id": "C00742635",
+    "name": "GUN RIGHTS AMERICA",
+    "amount": 18500.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-10",
+    "last_available_at": "2024-06-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00742635/?cycle=2024"
+   },
+   {
+    "committee_id": "C00528901",
+    "name": "HOMETOWN FREEDOM ACTION NETWORK",
+    "amount": 10732.47,
+    "n_expenditures": 7,
+    "first_available_at": "2024-04-13",
+    "last_available_at": "2024-04-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00528901/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": [
+  {
+   "candidate_id": "H8UT03238",
+   "office": "H",
+   "receipts": 5640855.75,
+   "fec_url": "https://www.fec.gov/data/candidate/H8UT03238/?cycle=2024"
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "N000147",
+ "name": "Eleanor Holmes Norton",
+ "chamber": "house",
+ "state": "DC",
+ "district": "0",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0DC00058",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0DC00058/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00244335",
+   "name": "CITIZENS FOR ELEANOR HOLMES NORTON",
+   "fec_url": "https://www.fec.gov/data/committee/C00244335/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 307917.0,
+   "disbursements": 312252.49,
+   "cash_on_hand_end": 33085.14,
+   "debts_owed": 50000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 80667.0,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 157250.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 70000.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 148750.0,
+  "fec_reported_total": 157250.0,
+  "n_committees": 47,
+  "top": [
+   {
+    "committee_id": "C00004861",
+    "name": "UNITE HERE TIP CAMPAIGN COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "UNITE HERE",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-23",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004861/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-05",
+    "last_date": "2024-07-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-22",
+    "last_date": "2024-06-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00267849",
+    "name": "ALLIED PILOTS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "*ALLIED PILOTS ASSOCIATION",
+    "amount": 9500.0,
+    "n_transactions": 5,
+    "first_date": "2023-04-04",
+    "last_date": "2024-09-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00267849/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032995",
+    "name": "AMALGAMATED TRANSIT UNION - COPE",
+    "committee_type": "Q",
+    "connected_organization": "AMALGAMATED TRANSIT UNION",
+    "amount": 8500.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-13",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00032995/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010322",
+    "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
+    "committee_type": "W",
+    "connected_organization": "AMERICAN POSTAL WORKERS UNION",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-04",
+    "last_date": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00010322/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035451",
+    "name": "AIR LINE PILOTS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AIR LINE PILOTS ASSOCIATION",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-26",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00035451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-14",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002881",
+    "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-20",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00002881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-31",
+    "last_date": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

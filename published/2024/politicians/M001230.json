@@ -1,0 +1,327 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001230",
+ "name": "Ryan Mackenzie",
+ "chamber": "house",
+ "state": "PA",
+ "district": "7",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8PA15195",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8PA15195/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00846501",
+   "name": "MACKENZIE FOR CONGRESS COMMITTEE",
+   "fec_url": "https://www.fec.gov/data/committee/C00846501/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1818407.11,
+   "disbursements": 1715167.2,
+   "cash_on_hand_end": 103239.91,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 886645.14,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 419249.05,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 502315.34,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 197.58,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 343453.0,
+  "fec_reported_total": 429249.05,
+  "n_committees": 113,
+  "top": [
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "REPUBLICAN JEWISH COALITION",
+    "amount": 10276.0,
+    "n_transactions": 25,
+    "first_date": "2024-07-31",
+    "last_date": "2024-11-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-19",
+    "last_date": "2024-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-15",
+    "last_date": "2024-09-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "committee_type": "Q",
+    "connected_organization": "EMMER VICTORY COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-02",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-29",
+    "last_date": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00689208",
+    "name": "RVFPAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 8300.0,
+    "n_transactions": 5,
+    "first_date": "2024-04-25",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00689208/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-13",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00082040",
+    "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
+    "committee_type": "Q",
+    "connected_organization": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-17",
+    "last_date": "2024-12-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00082040/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "committee_type": "Q",
+    "connected_organization": "TEAM HUDSON",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-08",
+    "last_date": "2024-06-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432096",
+    "name": "KEYSTONE ALLIANCE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-06",
+    "last_date": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00432096/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 159024.0,
+  "support_total": 485417.45,
+  "support_n_committees": 6,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 395317.01,
+    "n_expenditures": 23,
+    "first_available_at": "2024-09-18",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 58987.94,
+    "n_expenditures": 9,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 16700.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "amount": 11925.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00743377",
+    "name": "LV STRONG",
+    "amount": 2250.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-04-17",
+    "last_available_at": "2024-04-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00743377/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 237.5,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   }
+  ],
+  "oppose_total": 9743842.15,
+  "oppose_n_committees": 8,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 6779140.38,
+    "n_expenditures": 17,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 1141480.27,
+    "n_expenditures": 26,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00864363",
+    "name": "PRO-CHOICE MAJORITY 2024",
+    "amount": 673916.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00864363/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692319",
+    "name": "VPP",
+    "amount": 461334.01,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00692319/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 361693.12,
+    "n_expenditures": 17,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00473918",
+    "name": "WOMEN VOTE",
+    "amount": 186829.37,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00473918/?cycle=2024"
+   },
+   {
+    "committee_id": "C00815753",
+    "name": "J STREET ACTION FUND",
+    "amount": 104995.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00815753/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891135",
+    "name": "SAVE WESTERN CULTURE",
+    "amount": 34454.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00891135/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

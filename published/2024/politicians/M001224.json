@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001224",
+ "name": "Nathaniel Moran",
+ "chamber": "house",
+ "state": "TX",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2TX01112",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2TX01112/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00796086",
+   "name": "NATHANIEL MORAN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00796086/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1084376.71,
+   "disbursements": 822175.05,
+   "cash_on_hand_end": 380946.12,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 323316.25,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 355200.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 4733.7,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 400626.75,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 500.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 366980.0,
+  "fec_reported_total": 355200.0,
+  "n_committees": 133,
+  "top": [
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-23",
+    "last_date": "2023-03-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00437525",
+    "name": "TEXAS SPINE AND JOINT LTD PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-26",
+    "last_date": "2023-07-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00437525/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-01-07",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00214981",
+    "name": "TEXAS FARM BUREAU AGFUND",
+    "committee_type": "Q",
+    "connected_organization": "TEXAS FARM BUREAU",
+    "amount": 9600.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-26",
+    "last_date": "2023-12-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00214981/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 8000.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-04",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00268904",
+    "name": "TRINITY INDUSTRIES EMPLOYEE POLITICAL ACTION COMMITTEE (SF) INC.",
+    "committee_type": "Q",
+    "connected_organization": "TRINITY INDUSTRIES INC.",
+    "amount": 8000.0,
+    "n_transactions": 4,
+    "first_date": "2023-01-31",
+    "last_date": "2023-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00268904/?cycle=2024"
+   },
+   {
+    "committee_id": "C00106146",
+    "name": "AMERICAN HOSPITAL ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN HOSPITAL ASSOCIATION",
+    "amount": 7000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-21",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00106146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144766",
+    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+    "amount": 6500.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-15",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00144766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00481531",
+    "name": "TEXAS REPUBLICANS UNITED POLITICAL ACTION COMMITTEE (TRU PAC)",
+    "committee_type": "Q",
+    "connected_organization": "TEAM MCCAUL TEXAS VICTORY",
+    "amount": 6500.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-03",
+    "last_date": "2023-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00481531/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 1813.44,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1813.44,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

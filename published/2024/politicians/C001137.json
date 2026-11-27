@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001137",
+ "name": "Jeff Crank",
+ "chamber": "house",
+ "state": "CO",
+ "district": "5",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6CO05142",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6CO05142/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00865592",
+   "name": "JEFF CRANK FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00865592/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1128627.35,
+   "disbursements": 1062074.21,
+   "cash_on_hand_end": 66553.14,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 733287.34,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 355550.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 37252.95,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2537.06,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 235451.0,
+  "fec_reported_total": 355550.0,
+  "n_committees": 91,
+  "top": [
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-13",
+    "last_date": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00100321",
+    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "L3HARRIS TECHNOLOGIES, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-24",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00100321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00165159",
+    "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-04",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00165159/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-14",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-22",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00525543",
+    "name": "PROJECT WEST POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "CORY GARDNER FOR SENATE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-14",
+    "last_date": "2024-05-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00525543/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2024-05-16",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-18",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-18",
+    "last_date": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-10",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 610645.28,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 504372.51,
+    "n_expenditures": 41,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00864926",
+    "name": "AMERICA LEADS ACTION INC.",
+    "amount": 106272.77,
+    "n_expenditures": 8,
+    "first_available_at": "2024-06-12",
+    "last_available_at": "2024-06-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00864926/?cycle=2024"
+   }
+  ],
+  "oppose_total": 6240.0,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00742635",
+    "name": "GUN RIGHTS AMERICA",
+    "amount": 6240.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-10",
+    "last_available_at": "2024-06-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00742635/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

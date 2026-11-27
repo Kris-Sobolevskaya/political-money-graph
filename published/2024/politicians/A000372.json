@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "A000372",
+ "name": "Rick W. Allen",
+ "chamber": "house",
+ "state": "GA",
+ "district": "12",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2GA12121",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2GA12121/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00504019",
+   "name": "RICK W. ALLEN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00504019/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1224020.6,
+   "disbursements": 908308.25,
+   "cash_on_hand_end": 1174956.66,
+   "debts_owed": 1639945.28
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 626892.66,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 594650.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2477.94,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 573150.0,
+  "fec_reported_total": 594650.0,
+  "n_committees": 181,
+  "top": [
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-16",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF BROADCASTERS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-26",
+    "last_date": "2024-08-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-09",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012468",
+    "name": "THE COCA-COLA COMPANY NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "THE COCA-COLA COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-24",
+    "last_date": "2024-07-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00012468/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034157",
+    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AFLAC",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-24",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00034157/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034272",
+    "name": "NATIONAL CHICKEN COUNCIL POLITICAL ACTION COMMITTEE (FKA) NATIONAL BROILER COUNCIL PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CHICKEN COUNCIL",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-02",
+    "last_date": "2024-01-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00034272/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-28",
+    "last_date": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00104802",
+    "name": "DELTA AIR LINES PAC",
+    "committee_type": "Q",
+    "connected_organization": "DELTA AIRLINES",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-28",
+    "last_date": "2024-06-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00104802/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-11",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00170258",
+    "name": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-20",
+    "last_date": "2024-04-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00170258/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

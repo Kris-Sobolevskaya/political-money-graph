@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001119",
+ "name": "Angie Craig",
+ "chamber": "house",
+ "state": "MN",
+ "district": "2",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6MN02131",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6MN02131/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00575209",
+   "name": "ANGIE CRAIG FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00575209/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 8288031.44,
+   "disbursements": 8295355.52,
+   "cash_on_hand_end": 23602.41,
+   "debts_owed": 373000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5738584.27,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2245654.82,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 12000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 234704.61,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 57087.74,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2222542.0,
+  "fec_reported_total": 2257654.82,
+  "n_committees": 565,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 16650.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00343459",
+    "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
+    "amount": 12500.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-30",
+    "last_date": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00343459/?cycle=2024"
+   },
+   {
+    "committee_id": "C00193433",
+    "name": "EMILYS LIST",
+    "committee_type": "Q",
+    "connected_organization": "WOMEN VOTE",
+    "amount": 10050.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-21",
+    "last_date": "2024-09-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00193433/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000422",
+    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MEDICAL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-27",
+    "last_date": "2024-10-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-27",
+    "last_date": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-22",
+    "last_date": "2024-03-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001388",
+    "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
+    "committee_type": "Q",
+    "connected_organization": "DAIRY FARMERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-07",
+    "last_date": "2024-07-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00001388/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-20",
+    "last_date": "2024-02-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-03",
+    "last_date": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002840",
+    "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-17",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00002840/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 16259.28,
+  "support_total": 1448266.52,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00835959",
+    "name": "FAIRSHAKE",
+    "amount": 973501.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00835959/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692319",
+    "name": "VPP",
+    "amount": 284052.07,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00692319/?cycle=2024"
+   },
+   {
+    "committee_id": "C00550970",
+    "name": "EQUALITY PAC",
+    "amount": 119219.21,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00550970/?cycle=2024"
+   },
+   {
+    "committee_id": "C00684530",
+    "name": "PLANNED PARENTHOOD OF MINNESOTA POLITICAL ACTION FUND",
+    "amount": 57857.85,
+    "n_expenditures": 12,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00684530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 12519.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-11-19",
+    "last_available_at": "2024-11-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 1060.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-02",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00508440",
+    "name": "HUMAN RIGHTS CAMPAIGN EQUALITY VOTES PAC",
+    "amount": 57.39,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00508440/?cycle=2024"
+   }
+  ],
+  "oppose_total": 5247.46,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00882779",
+    "name": "NORTH STAR VALUES",
+    "amount": 5247.46,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00882779/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

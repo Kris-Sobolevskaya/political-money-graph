@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001218",
+ "name": "Richard McCormick",
+ "chamber": "house",
+ "state": "GA",
+ "district": "7",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0GA07273",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0GA07273/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00706747",
+   "name": "FRIENDS OF MCCORMICK",
+   "fec_url": "https://www.fec.gov/data/committee/C00706747/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2277571.82,
+   "disbursements": 1684550.99,
+   "cash_on_hand_end": 697822.91,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1020787.94,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 446100.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 795519.59,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 15164.29,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 420251.0,
+  "fec_reported_total": 446100.0,
+  "n_committees": 130,
+  "top": [
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE HOME DEPOT INC.",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-23",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00343137",
+    "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAOS",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
+    "amount": 11000.0,
+    "n_transactions": 5,
+    "first_date": "2023-01-26",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00343137/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012468",
+    "name": "THE COCA-COLA COMPANY NONPARTISAN COMMITTEE FOR GOOD GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "THE COCA-COLA COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-06",
+    "last_date": "2024-12-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00012468/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034157",
+    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AFLAC",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-24",
+    "last_date": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00034157/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-18",
+    "last_date": "2024-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00064766",
+    "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+    "committee_type": "Q",
+    "connected_organization": "UNITED PARCEL SERVICE, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-16",
+    "last_date": "2023-11-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00064766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00104802",
+    "name": "DELTA AIR LINES PAC",
+    "committee_type": "Q",
+    "connected_organization": "DELTA AIRLINES",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-01-09",
+    "last_date": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00104802/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-09",
+    "last_date": "2023-06-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00359539",
+    "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+    "amount": 8500.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-27",
+    "last_date": "2024-08-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00359539/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 8000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-23",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 15024.0,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00831404",
+    "name": "WITH HONOR FUND II, INC.",
+    "amount": 15024.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-10",
+    "last_available_at": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00831404/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

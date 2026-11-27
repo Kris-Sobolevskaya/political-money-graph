@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "bioguide": "B001323",
+ "name": "Nicholas J. Begich III",
+ "chamber": "house",
+ "state": "AK",
+ "district": "0",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2AK01083",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2AK01083/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00792341",
+   "name": "ALASKANS FOR NICK BEGICH",
+   "fec_url": "https://www.fec.gov/data/committee/C00792341/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2810467.65,
+   "disbursements": 2747371.58,
+   "cash_on_hand_end": 104330.06,
+   "debts_owed": 425000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2309088.23,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 318750.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 5000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 599.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 176570.41,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 460.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 370003.0,
+  "fec_reported_total": 323750.0,
+  "n_committees": 134,
+  "top": [
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "committee_type": "Q",
+    "connected_organization": "CLUB FOR GROWTH",
+    "amount": 19935.0,
+    "n_transactions": 39,
+    "first_date": "2024-10-04",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571000",
+    "name": "TRUE NORTH PAC",
+    "committee_type": "Q",
+    "connected_organization": "SULLIVAN",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-20",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00571000/?cycle=2024"
+   },
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "REPUBLICAN JEWISH COALITION",
+    "amount": 5272.0,
+    "n_transactions": 10,
+    "first_date": "2024-09-18",
+    "last_date": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010082",
+    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-18",
+    "last_date": "2024-12-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00010082/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024349",
+    "name": "ALASKA AIR GROUP INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "ALASKA AIR GROUP INC.",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-16",
+    "last_date": "2024-12-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00024349/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-18",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040394",
+    "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE WILLIAMS COMPANIES, INC.",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-12",
+    "last_date": "2024-10-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00040394/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-29",
+    "last_date": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "committee_type": "Y",
+    "connected_organization": "COLE COMBINED COMMITTEE",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-27",
+    "last_date": "2024-08-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 1029512.9,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 687782.26,
+    "n_expenditures": 33,
+    "first_available_at": "2024-09-18",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "amount": 303494.56,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00817122",
+    "name": "GOA VICTORY FUND",
+    "amount": 22243.11,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00817122/?cycle=2024"
+   },
+   {
+    "committee_id": "C00662221",
+    "name": "HOUSE FREEDOM ACTION",
+    "amount": 15755.47,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00662221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 237.5,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   }
+  ],
+  "oppose_total": 9822755.64,
+  "oppose_n_committees": 4,
+  "top_oppose": [
+   {
+    "committee_id": "C00825091",
+    "name": "VOTE ALASKA BEFORE PARTY",
+    "amount": 7968732.54,
+    "n_expenditures": 45,
+    "first_available_at": "2024-08-05",
+    "last_available_at": "2024-11-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00825091/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 1521326.1,
+    "n_expenditures": 10,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00473918",
+    "name": "WOMEN VOTE",
+    "amount": 194256.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00473918/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 138441.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

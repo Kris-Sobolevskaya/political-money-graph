@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001200",
+ "name": "Darren Soto",
+ "chamber": "house",
+ "state": "FL",
+ "district": "9",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6FL09179",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6FL09179/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00581074",
+   "name": "DARREN SOTO FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00581074/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2159165.71,
+   "disbursements": 2209327.97,
+   "cash_on_hand_end": 14118.54,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 739349.51,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1393146.36,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 6000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 6000.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 14669.84,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1404131.0,
+  "fec_reported_total": 1399146.36,
+  "n_committees": 369,
+  "top": [
+   {
+    "committee_id": "C00224790",
+    "name": "GRAYROBINSON P.A. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "GRAYROBINSON P.A.",
+    "amount": 17000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-07",
+    "last_date": "2024-09-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00224790/?cycle=2024"
+   },
+   {
+    "committee_id": "C00161141",
+    "name": "GUIDEWELL MUTUAL HOLDING CORPORATION POLITICAL ACTION COMMITTEE (GUIDEWELL PAC)",
+    "committee_type": "Q",
+    "connected_organization": "GUIDEWELL MUTUAL HOLDING CORPORATION",
+    "amount": 15000.0,
+    "n_transactions": 7,
+    "first_date": "2023-04-21",
+    "last_date": "2024-12-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00161141/?cycle=2024"
+   },
+   {
+    "committee_id": "C00197228",
+    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+    "committee_type": "Q",
+    "connected_organization": "ELEVANCE HEALTH, INC.",
+    "amount": 12500.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-08",
+    "last_date": "2024-11-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00197228/?cycle=2024"
+   },
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+    "amount": 12000.0,
+    "n_transactions": 7,
+    "first_date": "2023-03-08",
+    "last_date": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00286807",
+    "name": "PROFESSIONAL AVIATION SAFETY SPECIALISTS PAC",
+    "committee_type": "Q",
+    "connected_organization": "PROFESSIONAL AVIATION SAFETY SPECIALISTS",
+    "amount": 11000.0,
+    "n_transactions": 6,
+    "first_date": "2023-09-14",
+    "last_date": "2024-12-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00286807/?cycle=2024"
+   },
+   {
+    "committee_id": "C00625988",
+    "name": "FUTURE FORUM PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10500.0,
+    "n_transactions": 8,
+    "first_date": "2023-03-27",
+    "last_date": "2024-11-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00625988/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-06",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-08",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002840",
+    "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-12",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00002840/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-03-16",
+    "last_date": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 15625.0,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00562777",
+    "name": "LATINO VICTORY FUND",
+    "amount": 15625.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00562777/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

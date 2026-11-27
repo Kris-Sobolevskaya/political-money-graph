@@ -1,0 +1,264 @@
+{
+ "schema_version": 1,
+ "bioguide": "J000312",
+ "name": "James C. Justice",
+ "chamber": "senate",
+ "state": "WV",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S4WV00332",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S4WV00332/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00839100",
+   "name": "JIM JUSTICE FOR U.S. SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00839100/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4587416.08,
+   "disbursements": 3893648.88,
+   "cash_on_hand_end": 693940.57,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2727259.36,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 704300.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1145554.22,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10302.5,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 975804.0,
+  "fec_reported_total": 704300.0,
+  "n_committees": 174,
+  "top": [
+   {
+    "committee_id": "C00841114",
+    "name": "JUSTICE VICTORY COMMITTEE",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 153550.0,
+    "n_transactions": 7,
+    "first_date": "2023-12-29",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00841114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 19000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-29",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "committee_type": "V",
+    "connected_organization": "NONE",
+    "amount": 14846.0,
+    "n_transactions": 520,
+    "first_date": "2023-07-01",
+    "last_date": "2024-11-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-06-20",
+    "last_date": "2024-03-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00082917",
+    "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-25",
+    "last_date": "2023-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00082917/?cycle=2024"
+   },
+   {
+    "committee_id": "C00089136",
+    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+    "committee_type": "Q",
+    "connected_organization": "ALTRIA GROUP, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-20",
+    "last_date": "2024-09-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00089136/?cycle=2024"
+   },
+   {
+    "committee_id": "C00167668",
+    "name": "ARCH RESOURCES INC. POLITICAL ACTION COMMITTEE (ARCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "ARCH RESOURCES, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-08",
+    "last_date": "2023-06-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00167668/?cycle=2024"
+   },
+   {
+    "committee_id": "C00235655",
+    "name": "BLUEGRASS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "MCCONNELL FOR MAJORITY LEADER COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-08",
+    "last_date": "2023-06-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00235655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00346353",
+    "name": "CRH AMERICAS, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "CRH AMERICAS, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-09",
+    "last_date": "2023-06-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00346353/?cycle=2024"
+   },
+   {
+    "committee_id": "C00390674",
+    "name": "FREEDOM FUND",
+    "committee_type": "Q",
+    "connected_organization": "CRAPO",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-25",
+    "last_date": "2023-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00390674/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 3764380.31,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 3025543.7,
+    "n_expenditures": 5,
+    "first_available_at": "2024-01-24",
+    "last_available_at": "2024-04-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00839159",
+    "name": "TEAM WEST VIRGINIA",
+    "amount": 483191.93,
+    "n_expenditures": 15,
+    "first_available_at": "2024-04-26",
+    "last_available_at": "2024-06-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00839159/?cycle=2024"
+   },
+   {
+    "committee_id": "C00855924",
+    "name": "CONSERVATIVE AMERICANS PAC",
+    "amount": 176584.22,
+    "n_expenditures": 3,
+    "first_available_at": "2023-12-08",
+    "last_available_at": "2023-12-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00855924/?cycle=2024"
+   },
+   {
+    "committee_id": "C00693838",
+    "name": "MORE JOBS, LESS GOVERNMENT",
+    "amount": 75000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2023-06-05",
+    "last_available_at": "2023-06-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00693838/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 4060.46,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 2106089.96,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00487470",
+    "name": "CLUB FOR GROWTH ACTION",
+    "amount": 2106037.79,
+    "n_expenditures": 43,
+    "first_available_at": "2023-05-02",
+    "last_available_at": "2023-12-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00487470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "amount": 52.17,
+    "n_expenditures": 1,
+    "first_available_at": "2023-07-21",
+    "last_available_at": "2023-07-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,345 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001241",
+ "name": "Dave Min",
+ "chamber": "house",
+ "state": "CA",
+ "district": "47",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4CA47085",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4CA47085/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00831537",
+   "name": "DAVE MIN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00831537/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 6835943.16,
+   "disbursements": 6662877.38,
+   "cash_on_hand_end": 173065.78,
+   "debts_owed": 40000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5757172.33,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 673126.31,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 5101.12,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 6600.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 220808.17,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 173135.23,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 594378.0,
+  "fec_reported_total": 678227.43,
+  "n_committees": 169,
+  "top": [
+   {
+    "committee_id": "C00891242",
+    "name": "SOUTHERN CALIF4NIA VICTORY FUND",
+    "committee_type": "H",
+    "connected_organization": null,
+    "amount": 32686.0,
+    "n_transactions": 4,
+    "first_date": "2024-10-25",
+    "last_date": "2024-11-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00891242/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-30",
+    "last_date": "2024-11-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00461418",
+    "name": "NATIONAL UNION OF HEALTHCARE WORKERS FEDERAL COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL UNION OF HEALTHCARE WORKERS",
+    "amount": 12000.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-21",
+    "last_date": "2024-11-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00461418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00422774",
+    "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "SCHIFF LEADS PAC",
+    "amount": 11600.0,
+    "n_transactions": 3,
+    "first_date": "2024-06-28",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-26",
+    "last_date": "2024-04-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-09",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-13",
+    "last_date": "2024-08-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-09",
+    "last_date": "2024-04-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-19",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-08",
+    "last_date": "2024-04-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 33840.93,
+  "support_total": 3392946.19,
+  "support_n_committees": 11,
+  "top_support": [
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 1257299.52,
+    "n_expenditures": 24,
+    "first_available_at": "2024-09-05",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 907304.36,
+    "n_expenditures": 12,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00688655",
+    "name": "EVERYTOWN FOR GUN SAFETY VICTORY FUND (EVERYTOWN VICTORY FUND)",
+    "amount": 559985.72,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00688655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00739771",
+    "name": "UNITE TO WIN",
+    "amount": 322115.22,
+    "n_expenditures": 10,
+    "first_available_at": "2024-02-08",
+    "last_available_at": "2024-04-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00739771/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 200000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   },
+   {
+    "committee_id": "C00589507",
+    "name": "AAPI VICTORY FUND, INC.",
+    "amount": 75000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-02-15",
+    "last_available_at": "2024-02-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00589507/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "amount": 66812.54,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00869305",
+    "name": "UNITE HERE LOCAL 11 PAC",
+    "amount": 2199.36,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00869305/?cycle=2024"
+   },
+   {
+    "committee_id": "C00341396",
+    "name": "MOVEON.ORG POLITICAL ACTION",
+    "amount": 1417.68,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00341396/?cycle=2024"
+   },
+   {
+    "committee_id": "C00754242",
+    "name": "THEY SEE BLUE",
+    "amount": 788.44,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00754242/?cycle=2024"
+   }
+  ],
+  "oppose_total": 8095051.0,
+  "oppose_n_committees": 6,
+  "top_oppose": [
+   {
+    "committee_id": "C00799031",
+    "name": "UNITED DEMOCRACY PROJECT ('UDP')",
+    "amount": 4615288.76,
+    "n_expenditures": 23,
+    "first_available_at": "2024-02-04",
+    "last_available_at": "2024-03-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00799031/?cycle=2024"
+   },
+   {
+    "committee_id": "C00487470",
+    "name": "CLUB FOR GROWTH ACTION",
+    "amount": 2105431.31,
+    "n_expenditures": 29,
+    "first_available_at": "2024-09-04",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00487470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844613",
+    "name": "WIN IT BACK PAC",
+    "amount": 1213523.59,
+    "n_expenditures": 37,
+    "first_available_at": "2024-09-13",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00844613/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 83333.34,
+    "n_expenditures": 2,
+    "first_available_at": "2024-02-10",
+    "last_available_at": "2024-02-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00853119",
+    "name": "VIABLE PAC",
+    "amount": 58500.0,
+    "n_expenditures": 8,
+    "first_available_at": "2024-02-17",
+    "last_available_at": "2024-02-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00853119/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 18974.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

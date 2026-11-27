@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "Y000067",
+ "name": "Rudy Yakym III",
+ "chamber": "house",
+ "state": "IN",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2IN02295",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2IN02295/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00822767",
+   "name": "RUDY FOR INDIANA",
+   "fec_url": "https://www.fec.gov/data/committee/C00822767/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3726754.51,
+   "disbursements": 3265287.94,
+   "cash_on_hand_end": 609579.3,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2241307.75,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 730897.16,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 749554.89,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4994.71,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 647310.0,
+  "fec_reported_total": 730897.16,
+  "n_committees": 239,
+  "top": [
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INDIANA DENTAL PAC",
+    "amount": 12000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-31",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00197228",
+    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+    "committee_type": "Q",
+    "connected_organization": "ELEVANCE HEALTH, INC.",
+    "amount": 12000.0,
+    "n_transactions": 5,
+    "first_date": "2023-04-26",
+    "last_date": "2024-11-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00197228/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-25",
+    "last_date": "2024-06-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-07",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-11",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 11,
+    "first_date": "2023-02-15",
+    "last_date": "2024-03-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00250399",
+    "name": "AUTOMOTIVE FREE INTERNATIONAL TRADE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-30",
+    "last_date": "2024-05-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00250399/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE HOME DEPOT INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-28",
+    "last_date": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432856",
+    "name": "AM GENERAL LLC POLITICAL ACTION COMMITTEE (AM GENERAL PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AM GENERAL LLC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-09",
+    "last_date": "2024-03-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00432856/?cycle=2024"
+   },
+   {
+    "committee_id": "C00546119",
+    "name": "SELECT MEDICAL CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "SELECT MEDICAL CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-12",
+    "last_date": "2024-01-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00546119/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

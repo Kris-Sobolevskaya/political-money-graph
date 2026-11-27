@@ -1,0 +1,236 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001101",
+ "name": "Pat Harrigan",
+ "chamber": "house",
+ "state": "NC",
+ "district": "10",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2NC13243",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2NC13243/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00802298",
+   "name": "THE PAT HARRIGAN COMMITTEE",
+   "fec_url": "https://www.fec.gov/data/committee/C00802298/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1915655.19,
+   "disbursements": 1936861.45,
+   "cash_on_hand_end": 52841.35,
+   "debts_owed": 99590.9
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 961205.43,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 392300.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 503000.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 49113.96,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10035.8,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 380300.0,
+  "fec_reported_total": 392300.0,
+  "n_committees": 127,
+  "top": [
+   {
+    "committee_id": "C00144766",
+    "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL BEER WHOLESALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-14",
+    "last_date": "2024-11-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00144766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-04-15",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00296640",
+    "name": "REPUBLICAN MAJORITY FUND",
+    "committee_type": "Q",
+    "connected_organization": "COTTON VICTORY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-10",
+    "last_date": "2024-04-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00296640/?cycle=2024"
+   },
+   {
+    "committee_id": "C00386524",
+    "name": "TRUIST FINANCIAL CORPORATION FEDERAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "TRUIST FINANCIAL CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-12",
+    "last_date": "2024-04-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00386524/?cycle=2024"
+   },
+   {
+    "committee_id": "C00448373",
+    "name": "HUCK PAC FOR AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-21",
+    "last_date": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00448373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-25",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540187",
+    "name": "INNOVATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "MCHENRY FOR CONGRESS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-19",
+    "last_date": "2024-03-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00540187/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-11",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-17",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2024-07-25",
+    "last_date": "2024-12-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 702458.6,
+  "support_n_committees": 4,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 327965.6,
+    "n_expenditures": 31,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-03-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00772152",
+    "name": "ELECT PRINCIPLED VETERANS FUND (EPV FUND)",
+    "amount": 264642.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-02-21",
+    "last_available_at": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00772152/?cycle=2024"
+   },
+   {
+    "committee_id": "C00889535",
+    "name": "DEFENDING NC PAC",
+    "amount": 89851.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00889535/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523241",
+    "name": "SPECIAL OPERATIONS FOR AMERICA",
+    "amount": 20000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-02-22",
+    "last_available_at": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00523241/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

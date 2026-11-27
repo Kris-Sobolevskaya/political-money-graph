@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001242",
+ "name": "Bernie Moreno",
+ "chamber": "senate",
+ "state": "OH",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S4OH00192",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S4OH00192/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00837484",
+   "name": "BERNIE MORENO FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00837484/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 26920693.53,
+   "disbursements": 26388504.54,
+   "cash_on_hand_end": 378319.71,
+   "debts_owed": 8470685.25
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 14811193.79,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 909531.43,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 53325.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 4500838.1,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 6508602.11,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 137203.1,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 999572.0,
+  "fec_reported_total": 962856.43,
+  "n_committees": 207,
+  "top": [
+   {
+    "committee_id": "C00448696",
+    "name": "SENATE CONSERVATIVES FUND",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 66210.0,
+    "n_transactions": 10,
+    "first_date": "2024-03-14",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027466",
+    "name": "NRSC",
+    "committee_type": "Y",
+    "connected_organization": "YOUNG VICTORY COMMITTEE",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "committee_type": "Q",
+    "connected_organization": "CLUB FOR GROWTH",
+    "amount": 43000.0,
+    "n_transactions": 112,
+    "first_date": "2024-02-02",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   },
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "REPUBLICAN JEWISH COALITION",
+    "amount": 24874.0,
+    "n_transactions": 75,
+    "first_date": "2024-05-29",
+    "last_date": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00332296",
+    "name": "SUSAN B. ANTHONY LIST. INC. CANDIDATE FUND (DBA SUSAN B. ANTHONY PRO-LIFE AMERICA CANDIDATE FUND)",
+    "committee_type": "Q",
+    "connected_organization": "SUSAN B. ANTHONY LIST, INC. (DBA SUSAN B. ANTHONY PRO-LIFE AMERICA)",
+    "amount": 11915.0,
+    "n_transactions": 37,
+    "first_date": "2024-05-09",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00332296/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-12-11",
+    "last_date": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-19",
+    "last_date": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024869",
+    "name": "GENERAL ELECTRIC COMPANY AEROSPACE EMPLOYEE POLITICAL ACTION COMMITTEE (GE AEROSPACE PAC)",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL ELECTRIC COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-11-25",
+    "last_date": "2024-11-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00024869/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-12-12",
+    "last_date": "2024-12-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-07",
+    "last_date": "2024-12-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 390767.0,
+  "support_total": 66396528.78,
+  "support_n_committees": 19,
+  "top_support": [
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 40134929.71,
+    "n_expenditures": 10,
+    "first_available_at": "2024-08-24",
+    "last_available_at": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 12716050.42,
+    "n_expenditures": 130,
+    "first_available_at": "2024-03-25",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571703",
+    "name": "SLF PAC",
+    "amount": 6938926.82,
+    "n_expenditures": 19,
+    "first_available_at": "2024-07-22",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00571703/?cycle=2024"
+   },
+   {
+    "committee_id": "C00811166",
+    "name": "THE SENTINEL ACTION FUND",
+    "amount": 2940700.75,
+    "n_expenditures": 29,
+    "first_available_at": "2024-06-06",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00811166/?cycle=2024"
+   },
+   {
+    "committee_id": "C00530766",
+    "name": "WOMEN SPEAK OUT PAC",
+    "amount": 868164.43,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00530766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00448696",
+    "name": "SENATE CONSERVATIVES FUND",
+    "amount": 749166.55,
+    "n_expenditures": 139,
+    "first_available_at": "2024-03-29",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 616977.8,
+    "n_expenditures": 35,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00886804",
+    "name": "FRECKA PAC",
+    "amount": 460700.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00886804/?cycle=2024"
+   },
+   {
+    "committee_id": "C00634774",
+    "name": "COMMON SENSE FOR AMERICA PAC",
+    "amount": 271678.49,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-11-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00634774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00760124",
+    "name": "NATIONAL VICTORY ACTION FUND",
+    "amount": 185000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00760124/?cycle=2024"
+   }
+  ],
+  "oppose_total": 85304196.54,
+  "oppose_n_committees": 14,
+  "top_oppose": [
+   {
+    "committee_id": "C00865444",
+    "name": "WINSENATE",
+    "amount": 72265921.99,
+    "n_expenditures": 57,
+    "first_available_at": "2024-07-27",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00865444/?cycle=2024"
+   },
+   {
+    "committee_id": "C00790923",
+    "name": "BUCKEYE LEADERSHIP FUND, INC.",
+    "amount": 3768159.49,
+    "n_expenditures": 14,
+    "first_available_at": "2024-02-11",
+    "last_available_at": "2024-03-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00790923/?cycle=2024"
+   },
+   {
+    "committee_id": "C00666388",
+    "name": "DUTY AND COUNTRY",
+    "amount": 3193055.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-03-15",
+    "last_available_at": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00666388/?cycle=2024"
+   },
+   {
+    "committee_id": "C00845685",
+    "name": "LEADERSHIP FOR OHIO FUND",
+    "amount": 2229013.12,
+    "n_expenditures": 4,
+    "first_available_at": "2024-02-08",
+    "last_available_at": "2024-03-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00845685/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 1501725.5,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 675304.24,
+    "n_expenditures": 10,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00886614",
+    "name": "YOUR COMMUNITY PAC",
+    "amount": 601832.96,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00886614/?cycle=2024"
+   },
+   {
+    "committee_id": "C00868679",
+    "name": "AMERICANS FOR CONTRACEPTION VICTORY FUND",
+    "amount": 383889.27,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00868679/?cycle=2024"
+   },
+   {
+    "committee_id": "C00573261",
+    "name": "END CITIZENS UNITED",
+    "amount": 255800.0,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00573261/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835041",
+    "name": "FORWARD BLUE",
+    "amount": 188500.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00835041/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001089",
+ "name": "Josh Hawley",
+ "chamber": "senate",
+ "state": "MO",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S8MO00160",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S8MO00160/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00652727",
+   "name": "JOSH HAWLEY FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00652727/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 13808806.06,
+   "disbursements": 17492872.3,
+   "cash_on_hand_end": 298262.88,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 6979078.18,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 397882.21,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 1900.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 6112944.64,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 317001.03,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 478285.0,
+  "fec_reported_total": 399782.21,
+  "n_committees": 85,
+  "top": [
+   {
+    "committee_id": "C00448696",
+    "name": "SENATE CONSERVATIVES FUND",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 56123.0,
+    "n_transactions": 18,
+    "first_date": "2023-02-06",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
+   },
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 35086.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-19",
+    "last_date": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 17100.0,
+    "n_transactions": 4,
+    "first_date": "2024-02-29",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-12",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023580",
+    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+    "committee_type": "Q",
+    "connected_organization": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-31",
+    "last_date": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
+   },
+   {
+    "committee_id": "C00235655",
+    "name": "BLUEGRASS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "MCCONNELL FOR MAJORITY LEADER COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-16",
+    "last_date": "2023-02-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00235655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00296640",
+    "name": "REPUBLICAN MAJORITY FUND",
+    "committee_type": "Q",
+    "connected_organization": "COTTON VICTORY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-07",
+    "last_date": "2024-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00296640/?cycle=2024"
+   },
+   {
+    "committee_id": "C00379479",
+    "name": "THE HAWKEYE PAC",
+    "committee_type": "Q",
+    "connected_organization": "GOLDFINCH PAC",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-13",
+    "last_date": "2024-03-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00379479/?cycle=2024"
+   },
+   {
+    "committee_id": "C00413948",
+    "name": "ARKANSAS FOR LEADERSHIP POLITICAL ACTION COMMITTEE (ARKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "BOOZMAN",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-11",
+    "last_date": "2024-07-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00413948/?cycle=2024"
+   },
+   {
+    "committee_id": "C00442368",
+    "name": "COMMON VALUES PAC",
+    "committee_type": "Q",
+    "connected_organization": "BARRASSO",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-15",
+    "last_date": "2023-02-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00442368/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 1049327.94,
+  "support_n_committees": 4,
+  "top_support": [
+   {
+    "committee_id": "C00448696",
+    "name": "SENATE CONSERVATIVES FUND",
+    "amount": 908872.05,
+    "n_expenditures": 213,
+    "first_available_at": "2023-03-02",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
+   },
+   {
+    "committee_id": "C00524181",
+    "name": "SENATE CONSERVATIVES ACTION",
+    "amount": 126494.89,
+    "n_expenditures": 20,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00524181/?cycle=2024"
+   },
+   {
+    "committee_id": "C00613489",
+    "name": "MISSOURI FARM BUREAU FEDERATION FEDERAL PAC",
+    "amount": 9461.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00613489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00696112",
+    "name": "PROTECT AMERICAN VALUES PAC",
+    "amount": 4500.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00696112/?cycle=2024"
+   }
+  ],
+  "oppose_total": 379164.6,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00855809",
+    "name": "PATRIOTS PREVAIL PAC",
+    "amount": 379164.6,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00855809/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

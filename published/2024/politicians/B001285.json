@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "bioguide": "B001285",
+ "name": "Julia Brownley",
+ "chamber": "house",
+ "state": "CA",
+ "district": "26",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2CA00120",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2CA00120/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00513077",
+   "name": "JULIA BROWNLEY FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00513077/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1599723.3,
+   "disbursements": 1006558.68,
+   "cash_on_hand_end": 942357.13,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 802508.4,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 756412.51,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 40802.39,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 755250.0,
+  "fec_reported_total": 756412.51,
+  "n_committees": 202,
+  "top": [
+   {
+    "committee_id": "C00365965",
+    "name": "AMERICAN ACADEMY OF PEDIATRIC DENTISTRY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ACADEMY OF PEDIATRIC DENTISTRY",
+    "amount": 15000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-27",
+    "last_date": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00365965/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-26",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-08",
+    "last_date": "2024-08-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-26",
+    "last_date": "2024-02-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-13",
+    "last_date": "2023-05-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008268",
+    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "TRANSPORT WORKERS UNION OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-17",
+    "last_date": "2023-05-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00008268/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009936",
+    "name": "AMERICAN FEDERATION OF GOVT. EMPL. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF GOV'T EMPLOYEES",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-10",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00009936/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-20",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00019653",
+    "name": "EDISON INTERNATIONAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "EDISON INTERNATIONAL",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-02-01",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00019653/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-09",
+    "last_date": "2024-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 241680.27,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00699801",
+    "name": "VETERANS AID PAC",
+    "amount": 108855.29,
+    "n_expenditures": 167,
+    "first_available_at": "2023-02-02",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00699801/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685982",
+    "name": "UNITED VETERANS ALLIANCE OF AMERICA PAC",
+    "amount": 51857.16,
+    "n_expenditures": 175,
+    "first_available_at": "2023-05-04",
+    "last_available_at": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00685982/?cycle=2024"
+   },
+   {
+    "committee_id": "C00671685",
+    "name": "AUTISM HEAR US NOW PAC",
+    "amount": 50880.91,
+    "n_expenditures": 175,
+    "first_available_at": "2023-05-04",
+    "last_available_at": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00671685/?cycle=2024"
+   },
+   {
+    "committee_id": "C00712885",
+    "name": "AMERICAN VETERANS INITIATIVE PAC",
+    "amount": 26920.55,
+    "n_expenditures": 50,
+    "first_available_at": "2024-08-01",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00712885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00787671",
+    "name": "FIREFIGHTERS COALITION OF AMERICA PAC",
+    "amount": 3166.36,
+    "n_expenditures": 63,
+    "first_available_at": "2024-02-08",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00787671/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

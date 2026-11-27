@@ -1,0 +1,345 @@
+{
+ "schema_version": 1,
+ "bioguide": "V000135",
+ "name": "Derrick Van Orden",
+ "chamber": "house",
+ "state": "WI",
+ "district": "3",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0WI03175",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0WI03175/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00742007",
+   "name": "VAN ORDEN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00742007/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 7658526.55,
+   "disbursements": 7319385.43,
+   "cash_on_hand_end": 516806.06,
+   "debts_owed": 92228.61
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5011673.47,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1021185.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 18700.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1549657.87,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 57310.21,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 988582.0,
+  "fec_reported_total": 1039885.0,
+  "n_committees": 326,
+  "top": [
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-07-21",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-11",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "committee_type": "Y",
+    "connected_organization": "COLE COMBINED COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-12",
+    "last_date": "2024-08-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-30",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00149104",
+    "name": "CHS INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-31",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00149104/?cycle=2024"
+   },
+   {
+    "committee_id": "C00173153",
+    "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-15",
+    "last_date": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00173153/?cycle=2024"
+   },
+   {
+    "committee_id": "C00197095",
+    "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE (NMPAC)",
+    "committee_type": "Q",
+    "connected_organization": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-27",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00197095/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "COMCAST CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-21",
+    "last_date": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00390161",
+    "name": "EUREKA POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "CALVERT VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-16",
+    "last_date": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00390161/?cycle=2024"
+   },
+   {
+    "committee_id": "C00404392",
+    "name": "CONSERVATIVE OPPORTUNITY LEADERSHIP AND ENTERPRISE PAC",
+    "committee_type": "Q",
+    "connected_organization": "COLE COMBINED COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-25",
+    "last_date": "2024-07-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00404392/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 180770.13,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00763870",
+    "name": "CAREER EDUCATION PAC",
+    "amount": 59560.04,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00763870/?cycle=2024"
+   },
+   {
+    "committee_id": "C00722025",
+    "name": "SEAL PAC USA",
+    "amount": 55750.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00722025/?cycle=2024"
+   },
+   {
+    "committee_id": "C00541433",
+    "name": "HUNTER ACTION FUND (HAF)",
+    "amount": 38500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00541433/?cycle=2024"
+   },
+   {
+    "committee_id": "C00681825",
+    "name": "LAW ENFORCEMENT FOR A SAFER AMERICA PAC",
+    "amount": 12000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00681825/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 7721.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 4379.09,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 2860.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   }
+  ],
+  "oppose_total": 6376398.2,
+  "oppose_n_committees": 9,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 3072911.0,
+    "n_expenditures": 13,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00418897",
+    "name": "VOTEVETS",
+    "amount": 1057822.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00418897/?cycle=2024"
+   },
+   {
+    "committee_id": "C00886614",
+    "name": "YOUR COMMUNITY PAC",
+    "amount": 963988.46,
+    "n_expenditures": 11,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00886614/?cycle=2024"
+   },
+   {
+    "committee_id": "C00808998",
+    "name": "DEMOCRACYFIRST PAC",
+    "amount": 531547.3,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00808998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00840702",
+    "name": "PRO-CHOICE WOMEN",
+    "amount": 325000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00840702/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 268064.69,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00764233",
+    "name": "DEFEND THE VOTE",
+    "amount": 102500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00764233/?cycle=2024"
+   },
+   {
+    "committee_id": "C00786830",
+    "name": "WELCOMEPAC",
+    "amount": 31857.73,
+    "n_expenditures": 8,
+    "first_available_at": "2023-12-11",
+    "last_available_at": "2024-01-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00786830/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891135",
+    "name": "SAVE WESTERN CULTURE",
+    "amount": 22707.02,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-31",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00891135/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

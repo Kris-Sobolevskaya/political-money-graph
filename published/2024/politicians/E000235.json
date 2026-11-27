@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "E000235",
+ "name": "Mike Ezell",
+ "chamber": "house",
+ "state": "MS",
+ "district": "4",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2MS04258",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2MS04258/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00776393",
+   "name": "COMMITTEE TO ELECT MIKE EZELL",
+   "fec_url": "https://www.fec.gov/data/committee/C00776393/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1227959.76,
+   "disbursements": 1084766.62,
+   "cash_on_hand_end": 151465.05,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 644867.78,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 561841.98,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 21250.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 513364.0,
+  "fec_reported_total": 561841.98,
+  "n_committees": 176,
+  "top": [
+   {
+    "committee_id": "C00004952",
+    "name": "ELECTRIC COOPERATIVES OF MISSISSIPPI ACTION COMMITTEE FOR RURAL ELECTRIFICATION",
+    "committee_type": "Q",
+    "connected_organization": "ELECTRIC COOPERATIVES OF MISSISSIPPI",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-30",
+    "last_date": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00004952/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-06",
+    "last_date": "2024-02-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-20",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035006",
+    "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+    "committee_type": "Q",
+    "connected_organization": "CHEVRON CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-12",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00035006/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-11",
+    "last_date": "2024-08-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144147",
+    "name": "MISSISSIPPI POWER COMPANY FEDERAL PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-25",
+    "last_date": "2024-02-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00144147/?cycle=2024"
+   },
+   {
+    "committee_id": "C00325092",
+    "name": "HUNTINGTON INGALLS INDUSTRIES, INC. EMPLOYEES POLITICAL ACTION COMMITTEE (HIIPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-05-09",
+    "last_date": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00325092/?cycle=2024"
+   },
+   {
+    "committee_id": "C00363879",
+    "name": "ENTERGY CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (ENPAC)",
+    "committee_type": "Q",
+    "connected_organization": "ENTERGY CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-02-23",
+    "last_date": "2024-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00363879/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-23",
+    "last_date": "2023-03-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2023-08-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 75500.0,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00715433",
+    "name": "CONSTITUTIONAL LEADERSHIP PAC",
+    "amount": 75500.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00715433/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

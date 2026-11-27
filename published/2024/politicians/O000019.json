@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "O000019",
+ "name": "Jay Obernolte",
+ "chamber": "house",
+ "state": "CA",
+ "district": "23",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0CA08135",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0CA08135/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00720078",
+   "name": "JAY OBERNOLTE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00720078/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1532906.86,
+   "disbursements": 905220.42,
+   "cash_on_hand_end": 997839.76,
+   "debts_owed": 1125000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 514607.67,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 985223.72,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 29857.6,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3217.87,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 981904.0,
+  "fec_reported_total": 985223.72,
+  "n_committees": 292,
+  "top": [
+   {
+    "committee_id": "C00008748",
+    "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "SEMPRA",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-05-11",
+    "last_date": "2024-02-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00008748/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF BROADCASTERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-03",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-12-21",
+    "last_date": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00019653",
+    "name": "EDISON INTERNATIONAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "EDISON INTERNATIONAL",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-02-01",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00019653/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035006",
+    "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+    "committee_type": "Q",
+    "connected_organization": "CHEVRON CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-26",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00035006/?cycle=2024"
+   },
+   {
+    "committee_id": "C00089458",
+    "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-20",
+    "last_date": "2024-05-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00089458/?cycle=2024"
+   },
+   {
+    "committee_id": "C00215285",
+    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL ATOMICS",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-24",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00215285/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-20",
+    "last_date": "2024-06-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "COMCAST CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-17",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00343459",
+    "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-27",
+    "last_date": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00343459/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

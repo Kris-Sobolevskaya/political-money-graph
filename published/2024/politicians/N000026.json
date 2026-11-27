@@ -1,0 +1,218 @@
+{
+ "schema_version": 1,
+ "bioguide": "N000026",
+ "name": "Troy E. Nehls",
+ "chamber": "house",
+ "state": "TX",
+ "district": "22",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0TX22302",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0TX22302/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00730150",
+   "name": "NEHLS FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00730150/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 896335.99,
+   "disbursements": 999390.09,
+   "cash_on_hand_end": 289078.7,
+   "debts_owed": 126.73
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 418299.57,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 431271.47,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 14350.02,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 32414.93,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 407496.0,
+  "fec_reported_total": 431271.47,
+  "n_committees": 151,
+  "top": [
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-01",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00268904",
+    "name": "TRINITY INDUSTRIES EMPLOYEE POLITICAL ACTION COMMITTEE (SF) INC.",
+    "committee_type": "Q",
+    "connected_organization": "TRINITY INDUSTRIES INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-01-31",
+    "last_date": "2023-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00268904/?cycle=2024"
+   },
+   {
+    "committee_id": "C00513549",
+    "name": "PHILLIPS 66 PAC",
+    "committee_type": "Q",
+    "connected_organization": "PHILLIPS 66",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-06",
+    "last_date": "2024-03-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00513549/?cycle=2024"
+   },
+   {
+    "committee_id": "C00214981",
+    "name": "TEXAS FARM BUREAU AGFUND",
+    "committee_type": "Q",
+    "connected_organization": "TEXAS FARM BUREAU",
+    "amount": 9600.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-08",
+    "last_date": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00214981/?cycle=2024"
+   },
+   {
+    "committee_id": "C00430157",
+    "name": "CHENIERE ENERGY, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "CHENIERE ENERGY INC.",
+    "amount": 8500.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-22",
+    "last_date": "2024-05-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00430157/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040394",
+    "name": "THE WILLIAMS COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE WILLIAMS COMPANIES, INC.",
+    "amount": 8000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-20",
+    "last_date": "2024-08-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00040394/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2023-01-27",
+    "last_date": "2024-02-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236778",
+    "name": "OWNER-OPERATOR INDEPENDENT DRIVERS ASSN INC POLITICAL ACTION COMMITTEE (AKA OOIDA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "OWNER OPERATOR INDEPENDENT DRIVERS ASSOCIATION",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-23",
+    "last_date": "2024-01-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00236778/?cycle=2024"
+   },
+   {
+    "committee_id": "C00686287",
+    "name": "PLAINS ALL AMERICAN GP LLC PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-20",
+    "last_date": "2024-03-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00686287/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 7000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-26",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 52227.98,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00715433",
+    "name": "CONSTITUTIONAL LEADERSHIP PAC",
+    "amount": 51000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-08-02",
+    "last_available_at": "2024-08-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00715433/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1227.98,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

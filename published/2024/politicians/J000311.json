@@ -1,0 +1,264 @@
+{
+ "schema_version": 1,
+ "bioguide": "J000311",
+ "name": "Brian Jack",
+ "chamber": "house",
+ "state": "GA",
+ "district": "3",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4GA03126",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4GA03126/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00872473",
+   "name": "BRIAN JACK FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00872473/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2296183.1,
+   "disbursements": 2056006.77,
+   "cash_on_hand_end": 240176.33,
+   "debts_owed": 7515.71
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1228335.96,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 629289.67,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 7775.55,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 415397.47,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 15384.45,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 740246.0,
+  "fec_reported_total": 629289.67,
+  "n_committees": 201,
+  "top": [
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-14",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-26",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00531517",
+    "name": "GIVING US SECURITY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "BILIRAKIS",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2024-04-29",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00531517/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "committee_type": "Q",
+    "connected_organization": "EMMER VICTORY COMMITTEE",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-21",
+    "last_date": "2024-05-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-29",
+    "last_date": "2024-05-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-05-14",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00807412",
+    "name": "HELLFIRE PAC",
+    "committee_type": "Q",
+    "connected_organization": "HUNT",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-02",
+    "last_date": "2024-05-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00807412/?cycle=2024"
+   },
+   {
+    "committee_id": "C00295527",
+    "name": "CITIZENS UNITED POLITICAL VICTORY FUND",
+    "committee_type": "Q",
+    "connected_organization": "CITIZENS UNITED",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-27",
+    "last_date": "2024-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00295527/?cycle=2024"
+   },
+   {
+    "committee_id": "C00387464",
+    "name": "ALAMO PAC",
+    "committee_type": "Q",
+    "connected_organization": "CORNYN",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-25",
+    "last_date": "2024-03-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00387464/?cycle=2024"
+   },
+   {
+    "committee_id": "C00404392",
+    "name": "CONSERVATIVE OPPORTUNITY LEADERSHIP AND ENTERPRISE PAC",
+    "committee_type": "Q",
+    "connected_organization": "COLE COMBINED COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-03",
+    "last_date": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00404392/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 2381315.28,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 1308411.86,
+    "n_expenditures": 3,
+    "first_available_at": "2024-05-15",
+    "last_available_at": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835967",
+    "name": "CONSERVATIVES FOR AMERICAN EXCELLENCE INC.",
+    "amount": 496015.89,
+    "n_expenditures": 26,
+    "first_available_at": "2024-05-03",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00835967/?cycle=2024"
+   },
+   {
+    "committee_id": "C00487470",
+    "name": "CLUB FOR GROWTH ACTION",
+    "amount": 430698.74,
+    "n_expenditures": 10,
+    "first_available_at": "2024-05-02",
+    "last_available_at": "2024-06-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00487470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00824292",
+    "name": "AMERICAN LEADERSHIP PAC",
+    "amount": 99155.79,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-15",
+    "last_available_at": "2024-05-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00824292/?cycle=2024"
+   },
+   {
+    "committee_id": "C00853770",
+    "name": "A STRONG INNOVATION ECONOMY REQUIRES STRONG IP PROTECTION",
+    "amount": 47033.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-07",
+    "last_available_at": "2024-08-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00853770/?cycle=2024"
+   }
+  ],
+  "oppose_total": 63589.0,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00873398",
+    "name": "LEAD THE WAY PAC INC.",
+    "amount": 58289.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-22",
+    "last_available_at": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00873398/?cycle=2024"
+   },
+   {
+    "committee_id": "C00736140",
+    "name": "HOLD THE LINE PAC",
+    "amount": 5300.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-04-16",
+    "last_available_at": "2024-05-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00736140/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

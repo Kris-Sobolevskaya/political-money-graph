@@ -1,0 +1,255 @@
+{
+ "schema_version": 1,
+ "bioguide": "M000194",
+ "name": "Nancy Mace",
+ "chamber": "house",
+ "state": "SC",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0SC01394",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0SC01394/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00710103",
+   "name": "NANCY MACE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00710103/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3481911.88,
+   "disbursements": 3028236.46,
+   "cash_on_hand_end": 664636.24,
+   "debts_owed": 100.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1181000.83,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 593500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1705017.58,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2393.47,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 559791.0,
+  "fec_reported_total": 593500.0,
+  "n_committees": 188,
+  "top": [
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "committee_type": "Q",
+    "connected_organization": "UBS AMERICAS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-07",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00304832",
+    "name": "CONSTELLATION BRANDS INC POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "CONSTELLATION BRANDS, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-04",
+    "last_date": "2023-05-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00304832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00327189",
+    "name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
+    "committee_type": "W",
+    "connected_organization": "MCMORRIS RODGERS WIN THE FUTURE FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2023-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00327189/?cycle=2024"
+   },
+   {
+    "committee_id": "C00406850",
+    "name": "BLUE CROSS BLUE SHIELD OF SOUTH CAROLINA FEDERAL GOVERNMENT PROGRAMS",
+    "committee_type": "Q",
+    "connected_organization": "BLUE CROSS BLUE SHIELD OF SOUTH CAROLINA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-22",
+    "last_date": "2023-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00406850/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-08",
+    "last_date": "2023-03-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-24",
+    "last_date": "2023-03-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570945",
+    "name": "E-PAC",
+    "committee_type": "Q",
+    "connected_organization": "STEFANIK",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2024-02-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00570945/?cycle=2024"
+   },
+   {
+    "committee_id": "C00709816",
+    "name": "BOOZ ALLEN HAMILTON INC. PAC (BOOZ ALLEN PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-14",
+    "last_date": "2024-10-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00709816/?cycle=2024"
+   },
+   {
+    "committee_id": "C00755173",
+    "name": "HONOR COURAGE COMMITMENT PAC",
+    "committee_type": "Q",
+    "connected_organization": "GONZALES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-21",
+    "last_date": "2023-06-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00755173/?cycle=2024"
+   },
+   {
+    "committee_id": "C00817338",
+    "name": "MVL PAC",
+    "committee_type": "Q",
+    "connected_organization": "LAWLER",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-23",
+    "last_date": "2023-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00817338/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 25100.0,
+  "support_total": 964378.01,
+  "support_n_committees": 4,
+  "top_support": [
+   {
+    "committee_id": "C00487470",
+    "name": "CLUB FOR GROWTH ACTION",
+    "amount": 485249.07,
+    "n_expenditures": 13,
+    "first_available_at": "2024-04-22",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00487470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844613",
+    "name": "WIN IT BACK PAC",
+    "amount": 357291.43,
+    "n_expenditures": 21,
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-06-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00844613/?cycle=2024"
+   },
+   {
+    "committee_id": "C00809830",
+    "name": "YOUR LOWCOUNTRY NEIGHBORS",
+    "amount": 115000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2023-09-28",
+    "last_available_at": "2024-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00809830/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "amount": 6837.51,
+    "n_expenditures": 3,
+    "first_available_at": "2024-05-25",
+    "last_available_at": "2024-05-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   }
+  ],
+  "oppose_total": 3578229.09,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00872085",
+    "name": "SOUTH CAROLINA PATRIOTS PAC",
+    "amount": 3307831.95,
+    "n_expenditures": 52,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-06-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00872085/?cycle=2024"
+   },
+   {
+    "committee_id": "C00878686",
+    "name": "PALMETTO VALUES",
+    "amount": 270397.14,
+    "n_expenditures": 5,
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-06-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00878686/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,237 @@
+{
+ "schema_version": 1,
+ "bioguide": "K000398",
+ "name": "Thomas H. Kean, Jr.",
+ "chamber": "house",
+ "state": "NJ",
+ "district": "7",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0NJ07261",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0NJ07261/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00703058",
+   "name": "KEAN FOR CONGRESS INC",
+   "fec_url": "https://www.fec.gov/data/committee/C00703058/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 6023132.92,
+   "disbursements": 6068925.14,
+   "cash_on_hand_end": 48286.67,
+   "debts_owed": 7295.7
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3382308.65,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1392832.78,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 20000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 6600.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1157213.75,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 64177.74,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1251378.0,
+  "fec_reported_total": 1412832.78,
+  "n_committees": 371,
+  "top": [
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 22340.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-21",
+    "last_date": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-16",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-30",
+    "last_date": "2023-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "committee_type": "Y",
+    "connected_organization": "COLE COMBINED COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-12",
+    "last_date": "2024-06-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00082040",
+    "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
+    "committee_type": "Q",
+    "connected_organization": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-27",
+    "last_date": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00082040/?cycle=2024"
+   },
+   {
+    "committee_id": "C00089458",
+    "name": "NATIONAL STONE, SAND & GRAVEL ASSOCIATION ROCKPAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL STONE, SAND AND GRAVEL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-27",
+    "last_date": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00089458/?cycle=2024"
+   },
+   {
+    "committee_id": "C00114025",
+    "name": "NATIONAL READY MIXED CONCRETE ASSN. PAC (CONCRETEPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL READY MIXED CONCRETE ASSOC",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-21",
+    "last_date": "2024-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00114025/?cycle=2024"
+   },
+   {
+    "committee_id": "C00130773",
+    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-21",
+    "last_date": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00130773/?cycle=2024"
+   },
+   {
+    "committee_id": "C00158881",
+    "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NEW YORK LIFE INSURANCE COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-16",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00158881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00164418",
+    "name": "NEW JERSEY REPUBLICAN STATE COMMITTEE",
+    "committee_type": "Y",
+    "connected_organization": "TRUMP VICTORY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-30",
+    "last_date": "2024-03-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00164418/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 8300.0,
+  "support_total": 204144.17,
+  "support_n_committees": 2,
+  "top_support": [
+   {
+    "committee_id": "C00739565",
+    "name": "JERSEY REAL",
+    "amount": 152297.17,
+    "n_expenditures": 17,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2025-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00739565/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 51847.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ],
+  "oppose_total": 2988756.16,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 2933918.4,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00740225",
+    "name": "NRDC ACTION VOTES",
+    "amount": 54837.76,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00740225/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "bioguide": "W000806",
+ "name": "Daniel Webster",
+ "chamber": "house",
+ "state": "FL",
+ "district": "11",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0FL08208",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0FL08208/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00481911",
+   "name": "DANIEL WEBSTER FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00481911/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1019865.25,
+   "disbursements": 1147708.53,
+   "cash_on_hand_end": 100028.54,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 525341.24,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 370800.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 3500.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 116457.98,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3766.03,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 345366.0,
+  "fec_reported_total": 374300.0,
+  "n_committees": 135,
+  "top": [
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-09",
+    "last_date": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-24",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00358663",
+    "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN RESORT DEVELOPMENT ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-15",
+    "last_date": "2024-06-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00358663/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-31",
+    "last_date": "2023-05-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00448373",
+    "name": "HUCK PAC FOR AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-18",
+    "last_date": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00448373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2023-05-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-25",
+    "last_date": "2024-09-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027532",
+    "name": "AMERICAN MARITIME OFFICERS VOLUNTARY POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MARITIME OFFICERS",
+    "amount": 8000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-05",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00027532/?cycle=2024"
+   },
+   {
+    "committee_id": "C00163832",
+    "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+    "committee_type": "Q",
+    "connected_organization": "CSX CORPORATION",
+    "amount": 7000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-28",
+    "last_date": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00163832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "committee_type": "Q",
+    "connected_organization": "UNION PACIFIC CORP.",
+    "amount": 6000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-02",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 13007.5,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 13007.5,
+    "n_expenditures": 2,
+    "first_available_at": "2024-08-08",
+    "last_available_at": "2024-08-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

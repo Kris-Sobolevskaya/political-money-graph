@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "D000628",
+ "name": "Neal P. Dunn",
+ "chamber": "house",
+ "state": "FL",
+ "district": "2",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6FL02208",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6FL02208/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00582304",
+   "name": "FRIENDS OF NEAL DUNN",
+   "fec_url": "https://www.fec.gov/data/committee/C00582304/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1648134.72,
+   "disbursements": 1803682.97,
+   "cash_on_hand_end": 89457.98,
+   "debts_owed": 661.91
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 585856.71,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 836807.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 198202.73,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 27268.28,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 826213.0,
+  "fec_reported_total": 836807.0,
+  "n_committees": 282,
+  "top": [
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-02-14",
+    "last_date": "2024-08-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-06",
+    "last_date": "2023-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040253",
+    "name": "ALLSTATE INSURANCE COMPANY PAC",
+    "committee_type": "Q",
+    "connected_organization": "ALLSTATE INSURANCE CO.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-19",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00040253/?cycle=2024"
+   },
+   {
+    "committee_id": "C00113803",
+    "name": "AMERICAN OSTEOPATHIC INFORMATION ASSOCIATION - OSTEOPATHIC POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN OSTEOPATHIC INFORMATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-05-11",
+    "last_date": "2024-04-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00113803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00140061",
+    "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-02-08",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00140061/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "COMCAST CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-07",
+    "last_date": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00250753",
+    "name": "AUTO CARE ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AUTO CARE ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-18",
+    "last_date": "2023-05-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00250753/?cycle=2024"
+   },
+   {
+    "committee_id": "C00255752",
+    "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-02",
+    "last_date": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00255752/?cycle=2024"
+   },
+   {
+    "committee_id": "C00343137",
+    "name": "POLITICAL ACTION COMMITTEE OF THE AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS--PAC OF AAOS",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-04-18",
+    "last_date": "2024-08-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00343137/?cycle=2024"
+   },
+   {
+    "committee_id": "C00359539",
+    "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-03",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00359539/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

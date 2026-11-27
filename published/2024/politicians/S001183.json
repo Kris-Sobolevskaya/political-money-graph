@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001183",
+ "name": "David Schweikert",
+ "chamber": "house",
+ "state": "AZ",
+ "district": "1",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4AZ06045",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4AZ06045/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00540617",
+   "name": "FRIENDS OF DAVID SCHWEIKERT",
+   "fec_url": "https://www.fec.gov/data/committee/C00540617/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4213494.89,
+   "disbursements": 4216607.92,
+   "cash_on_hand_end": 49823.92,
+   "debts_owed": 168177.46
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1753393.57,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1568134.77,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 880729.52,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1237.03,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1465349.0,
+  "fec_reported_total": 1578134.77,
+  "n_committees": 432,
+  "top": [
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "committee_type": "Q",
+    "connected_organization": "CLUB FOR GROWTH",
+    "amount": 23034.0,
+    "n_transactions": 56,
+    "first_date": "2023-11-28",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   },
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "REPUBLICAN JEWISH COALITION",
+    "amount": 14880.0,
+    "n_transactions": 28,
+    "first_date": "2024-03-18",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00015933",
+    "name": "PINNACLE WEST CAPITAL CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "PINNACLE WEST CAPITAL CORPORATION",
+    "amount": 12500.0,
+    "n_transactions": 6,
+    "first_date": "2023-06-06",
+    "last_date": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00015933/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-29",
+    "last_date": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-02",
+    "last_date": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-29",
+    "last_date": "2024-09-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-23",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-23",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COUNCIL OF INSURANCE AGENTS & BROKERS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-08",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00048579",
+    "name": "SALT RIVER VALLEY WATER USERS' ASSOCIATION POLITICAL INVOLVEMENT COMMITTEE ( SRPPIC)",
+    "committee_type": "Q",
+    "connected_organization": "SALT RIVER VALLEY WATER USERS' ASSOCIATION POLITICAL INVOLVEMENT COMMITTEE ( SRPPIC)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-02-08",
+    "last_date": "2024-01-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00048579/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 822669.86,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 722171.45,
+    "n_expenditures": 47,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00608943",
+    "name": "CLEARPATH ACTION FUND, INC.",
+    "amount": 41925.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-16",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00608943/?cycle=2024"
+   },
+   {
+    "committee_id": "C00817122",
+    "name": "GOA VICTORY FUND",
+    "amount": 23714.15,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00817122/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "amount": 16256.62,
+    "n_expenditures": 13,
+    "first_available_at": "2023-12-08",
+    "last_available_at": "2024-09-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 12820.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 5540.39,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 242.25,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   }
+  ],
+  "oppose_total": 10709568.05,
+  "oppose_n_committees": 10,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 5599578.27,
+    "n_expenditures": 25,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 4142891.96,
+    "n_expenditures": 20,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 333751.39,
+    "n_expenditures": 14,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   },
+   {
+    "committee_id": "C00483883",
+    "name": "RETIRED AMERICANS PAC",
+    "amount": 267500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00483883/?cycle=2024"
+   },
+   {
+    "committee_id": "C00808998",
+    "name": "DEMOCRACYFIRST PAC",
+    "amount": 186227.07,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00808998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00633248",
+    "name": "314 ACTION FUND",
+    "amount": 136856.14,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00633248/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891135",
+    "name": "SAVE WESTERN CULTURE",
+    "amount": 19843.22,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-31",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00891135/?cycle=2024"
+   },
+   {
+    "committee_id": "C00587022",
+    "name": "COURAGEOUS CONSERVATIVES PAC",
+    "amount": 8450.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00587022/?cycle=2024"
+   },
+   {
+    "committee_id": "C00678839",
+    "name": "INDIVISIBLE ACTION",
+    "amount": 7500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00678839/?cycle=2024"
+   },
+   {
+    "committee_id": "C00869321",
+    "name": "VICTORY PAC",
+    "amount": 6970.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-07-25",
+    "last_available_at": "2024-07-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00869321/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

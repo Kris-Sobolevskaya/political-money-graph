@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "S000168",
+ "name": "Maria Elvira Salazar",
+ "chamber": "house",
+ "state": "FL",
+ "district": "27",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8FL27185",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8FL27185/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00714261",
+   "name": "SALAZAR FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00714261/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3230463.98,
+   "disbursements": 1849517.0,
+   "cash_on_hand_end": 1410827.14,
+   "debts_owed": 14300.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 910896.0,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 999203.48,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 5000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1312044.1,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3320.4,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 918306.0,
+  "fec_reported_total": 1004203.48,
+  "n_committees": 262,
+  "top": [
+   {
+    "committee_id": "C00816108",
+    "name": "HISPANIC LEADERSHIP TRUST PARTNERSHIP",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 15500.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-30",
+    "last_date": "2023-12-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00816108/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COUNCIL OF ENGINEERING COMPANIES",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-20",
+    "last_date": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00114108",
+    "name": "AMERICAN SOCIETY OF TRAVEL ADVISORS, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN SOCIETY OF TRAVEL ADVISORS, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-25",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00114108/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "COMCAST CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-21",
+    "last_date": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00327189",
+    "name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
+    "committee_type": "W",
+    "connected_organization": "MCMORRIS RODGERS WIN THE FUTURE FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-26",
+    "last_date": "2024-05-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00327189/?cycle=2024"
+   },
+   {
+    "committee_id": "C00343459",
+    "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00343459/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-29",
+    "last_date": "2023-09-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-16",
+    "last_date": "2023-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "committee_type": "W",
+    "connected_organization": "PROTECT THE HOUSE 2024",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-14",
+    "last_date": "2023-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00563726",
+    "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+    "committee_type": "Q",
+    "connected_organization": "SMITH VICTORY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-22",
+    "last_date": "2024-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00563726/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,280 @@
+{
+ "schema_version": 1,
+ "bioguide": "O000177",
+ "name": "Robert F. Onder, Jr.",
+ "chamber": "house",
+ "state": "MO",
+ "district": "3",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4MO03221",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4MO03221/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00870238",
+   "name": "ONDER FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00870238/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1778242.31,
+   "disbursements": 1627798.17,
+   "cash_on_hand_end": 150444.14,
+   "debts_owed": 900000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 654649.56,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 222347.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 900231.76,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1013.99,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 26225.0,
+  "fec_reported_total": 222347.0,
+  "n_committees": 9,
+  "top": [
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-23",
+    "last_date": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-10",
+    "last_date": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489419",
+    "name": "AKSM UROLOGY POLITICAL ACTION COMMITTEE 'AKSM UROLOGY PAC'",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-27",
+    "last_date": "2024-08-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00489419/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-16",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00416594",
+    "name": "JIM JORDAN FOR CONGRESS",
+    "committee_type": "H",
+    "connected_organization": "BUCKEYE VICTORY FUND",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-12",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00416594/?cycle=2024"
+   },
+   {
+    "committee_id": "C00857359",
+    "name": "BRANDON GILL FOR TEXAS",
+    "committee_type": "H",
+    "connected_organization": "BRANDON GILL VICTORY FUND",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00857359/?cycle=2024"
+   },
+   {
+    "committee_id": "C00445023",
+    "name": "GUTHRIE FOR CONGRESS",
+    "committee_type": "H",
+    "connected_organization": "LANGWORTHY LEADERSHIP & ACCOUNTABILITY FUND",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-15",
+    "last_date": "2024-09-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00445023/?cycle=2024"
+   },
+   {
+    "committee_id": "C00855288",
+    "name": "TROY DOWNING FOR CONGRESS",
+    "committee_type": "H",
+    "connected_organization": "WAR VETERANS FUND 2024",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-25",
+    "last_date": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00855288/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "committee_type": "Q",
+    "connected_organization": "CLUB FOR GROWTH",
+    "amount": 225.0,
+    "n_transactions": 3,
+    "first_date": "2024-10-21",
+    "last_date": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 602237.53,
+  "support_total": 1696435.0,
+  "support_n_committees": 6,
+  "top_support": [
+   {
+    "committee_id": "C00487470",
+    "name": "CLUB FOR GROWTH ACTION",
+    "amount": 1248619.24,
+    "n_expenditures": 17,
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00487470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 257694.85,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-31",
+    "last_available_at": "2024-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00875526",
+    "name": "MAKE DC LISTEN PAC",
+    "amount": 145498.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-07-18",
+    "last_available_at": "2024-07-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00875526/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844613",
+    "name": "WIN IT BACK PAC",
+    "amount": 23929.74,
+    "n_expenditures": 5,
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00844613/?cycle=2024"
+   },
+   {
+    "committee_id": "C00662221",
+    "name": "HOUSE FREEDOM ACTION",
+    "amount": 11301.17,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-30",
+    "last_available_at": "2024-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00662221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00628115",
+    "name": "MISSOURI RIGHT TO LIFE VICTORY FUND",
+    "amount": 9392.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-07-26",
+    "last_available_at": "2024-07-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00628115/?cycle=2024"
+   }
+  ],
+  "oppose_total": 2903090.83,
+  "oppose_n_committees": 4,
+  "top_oppose": [
+   {
+    "committee_id": "C00835967",
+    "name": "CONSERVATIVES FOR AMERICAN EXCELLENCE INC.",
+    "amount": 1142691.34,
+    "n_expenditures": 14,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-07-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00835967/?cycle=2024"
+   },
+   {
+    "committee_id": "C00864926",
+    "name": "AMERICA LEADS ACTION INC.",
+    "amount": 1038463.81,
+    "n_expenditures": 4,
+    "first_available_at": "2024-07-24",
+    "last_available_at": "2024-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00864926/?cycle=2024"
+   },
+   {
+    "committee_id": "C00874156",
+    "name": "MISSOURI CONSERVATIVES FOR CONGRESS PAC",
+    "amount": 370020.98,
+    "n_expenditures": 21,
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-08-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00874156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00883207",
+    "name": "NATIONAL INTEREST PAC",
+    "amount": 351914.7,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-18",
+    "last_available_at": "2024-07-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00883207/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "bioguide": "K000394",
+ "name": "Andy Kim",
+ "chamber": "senate",
+ "state": "NJ",
+ "district": null,
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S4NJ00466",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S4NJ00466/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00648220",
+   "name": "ANDY KIM FOR NEW JERSEY",
+   "fec_url": "https://www.fec.gov/data/committee/C00648220/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 12441003.62,
+   "disbursements": 11981836.13,
+   "cash_on_hand_end": 621700.08,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 11094385.53,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 725533.82,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 578909.18,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 42175.09,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 593217.0,
+  "fec_reported_total": 725533.82,
+  "n_committees": 134,
+  "top": [
+   {
+    "committee_id": "C00441949",
+    "name": "JSTREETPAC",
+    "committee_type": "Q",
+    "connected_organization": "J STREET",
+    "amount": 16947.0,
+    "n_transactions": 24,
+    "first_date": "2023-11-16",
+    "last_date": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-27",
+    "last_date": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-29",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023580",
+    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+    "committee_type": "Q",
+    "connected_organization": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-28",
+    "last_date": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-03",
+    "last_date": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00091561",
+    "name": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION POLITICAL ACTION COM (NARFE-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ACTIVE AND RETIRED FEDERAL EMPLOYEES ASSOCIATION (NARFE)",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-21",
+    "last_date": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00091561/?cycle=2024"
+   },
+   {
+    "committee_id": "C00110338",
+    "name": "AMERICAN CRYSTAL SUGAR COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN CRYSTAL SUGAR COMPAY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-22",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00347195",
+    "name": "PRAIRIE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "DURBIN",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-22",
+    "last_date": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00347195/?cycle=2024"
+   },
+   {
+    "committee_id": "C00497073",
+    "name": "LOBO PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-28",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00497073/?cycle=2024"
+   },
+   {
+    "committee_id": "C00544254",
+    "name": "PERIMETER PAC",
+    "committee_type": "Q",
+    "connected_organization": "DUCKWORTH",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-25",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00544254/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 310220.75,
+  "support_total": 123284.92,
+  "support_n_committees": 6,
+  "top_support": [
+   {
+    "committee_id": "C00831404",
+    "name": "WITH HONOR FUND II, INC.",
+    "amount": 40000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-30",
+    "last_available_at": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00831404/?cycle=2024"
+   },
+   {
+    "committee_id": "C00689745",
+    "name": "MAKE THE ROAD ACTION POLITICAL COMMITTEE",
+    "amount": 39146.46,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00689745/?cycle=2024"
+   },
+   {
+    "committee_id": "C00573261",
+    "name": "END CITIZENS UNITED",
+    "amount": 23542.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-01",
+    "last_available_at": "2024-05-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00573261/?cycle=2024"
+   },
+   {
+    "committee_id": "C00679316",
+    "name": "COMMITTEE TO BUILD THE ECONOMY",
+    "amount": 12927.92,
+    "n_expenditures": 3,
+    "first_available_at": "2024-05-30",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00679316/?cycle=2024"
+   },
+   {
+    "committee_id": "C00678839",
+    "name": "INDIVISIBLE ACTION",
+    "amount": 5168.54,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-16",
+    "last_available_at": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00678839/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835041",
+    "name": "FORWARD BLUE",
+    "amount": 2500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00835041/?cycle=2024"
+   }
+  ],
+  "oppose_total": 324788.84,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00880906",
+    "name": "UNITED 2024",
+    "amount": 324788.84,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00880906/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": [
+  {
+   "candidate_id": "H8NJ03206",
+   "office": "H",
+   "receipts": 12441003.62,
+   "fec_url": "https://www.fec.gov/data/candidate/H8NJ03206/?cycle=2024"
+  }
+ ]
+}

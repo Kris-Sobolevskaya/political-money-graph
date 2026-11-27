@@ -1,0 +1,327 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001201",
+ "name": "Thomas R. Suozzi",
+ "chamber": "house",
+ "state": "NY",
+ "district": "3",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6NY03247",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6NY03247/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00607200",
+   "name": "SUOZZI FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00607200/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 9646883.39,
+   "disbursements": 7675778.0,
+   "cash_on_hand_end": 2034341.17,
+   "debts_owed": 379.2
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 7242273.42,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1863507.24,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 15437.01,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 520352.38,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5313.34,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1800000.0,
+  "fec_reported_total": 1878944.25,
+  "n_committees": 413,
+  "top": [
+   {
+    "committee_id": "C00679191",
+    "name": "ZINC COLLECTIVE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 16500.0,
+    "n_transactions": 5,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00679191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-19",
+    "last_date": "2024-03-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-23",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2024-01-24",
+    "last_date": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "UNITED STEELWORKERS",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-01-26",
+    "last_date": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003632",
+    "name": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-15",
+    "last_date": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00003632/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004861",
+    "name": "UNITE HERE TIP CAMPAIGN COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "UNITE HERE",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-01-11",
+    "last_date": "2024-01-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00004861/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008268",
+    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "TRANSPORT WORKERS UNION OF AMERICA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-11",
+    "last_date": "2024-03-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00008268/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011262",
+    "name": "BROTHERHOOD OF RAILROAD SIGNALMEN POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "BROTHERHOOD OF RAILROAD SIGNALMEN",
+    "amount": 15000.0,
+    "n_transactions": 6,
+    "first_date": "2023-10-25",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00011262/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012476",
+    "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+    "committee_type": "Q",
+    "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-24",
+    "last_date": "2024-06-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00012476/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 324815.29,
+  "support_total": 4592692.43,
+  "support_n_committees": 14,
+  "top_support": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 1046950.99,
+    "n_expenditures": 19,
+    "first_available_at": "2023-12-29",
+    "last_available_at": "2024-02-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00859355",
+    "name": "BATTLEGROUND NEW YORK",
+    "amount": 1021759.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-01-15",
+    "last_available_at": "2024-02-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00859355/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835959",
+    "name": "FAIRSHAKE",
+    "amount": 902176.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00835959/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 702721.01,
+    "n_expenditures": 9,
+    "first_available_at": "2024-01-11",
+    "last_available_at": "2024-02-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00877191",
+    "name": "COMMON SENSE NEW YORK",
+    "amount": 345670.2,
+    "n_expenditures": 31,
+    "first_available_at": "2024-05-25",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00877191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00754051",
+    "name": "WORKERS VOTE",
+    "amount": 272362.38,
+    "n_expenditures": 4,
+    "first_available_at": "2024-01-18",
+    "last_available_at": "2024-02-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00754051/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 112774.0,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00887141",
+    "name": "NY COMMON GROUND",
+    "amount": 104790.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00887141/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 43626.0,
+    "n_expenditures": 9,
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00684969",
+    "name": "JDCA PAC",
+    "amount": 30457.03,
+    "n_expenditures": 7,
+    "first_available_at": "2024-01-17",
+    "last_available_at": "2024-04-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00684969/?cycle=2024"
+   }
+  ],
+  "oppose_total": 2956786.2,
+  "oppose_n_committees": 4,
+  "top_oppose": [
+   {
+    "committee_id": "C00865055",
+    "name": "SECURE NYS PAC",
+    "amount": 1449640.5,
+    "n_expenditures": 9,
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-02-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00865055/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 917193.76,
+    "n_expenditures": 9,
+    "first_available_at": "2024-01-18",
+    "last_available_at": "2024-02-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "amount": 534951.94,
+    "n_expenditures": 9,
+    "first_available_at": "2024-01-07",
+    "last_available_at": "2024-02-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00681825",
+    "name": "LAW ENFORCEMENT FOR A SAFER AMERICA PAC",
+    "amount": 55000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-02-08",
+    "last_available_at": "2024-02-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00681825/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

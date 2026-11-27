@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "bioguide": "R000608",
+ "name": "Jacky Rosen",
+ "chamber": "senate",
+ "state": "NV",
+ "district": null,
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S8NV00156",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S8NV00156/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00606939",
+   "name": "ROSEN FOR NEVADA",
+   "fec_url": "https://www.fec.gov/data/committee/C00606939/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 43915245.2,
+   "disbursements": 46560379.83,
+   "cash_on_hand_end": 1780095.8,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 33769624.63,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2574528.14,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 57800.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 6088216.91,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1425075.52,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2684055.0,
+  "fec_reported_total": 2632328.14,
+  "n_committees": 527,
+  "top": [
+   {
+    "committee_id": "C00879619",
+    "name": "SCHIFF(T) THE SENATE",
+    "committee_type": "S",
+    "connected_organization": null,
+    "amount": 66250.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00879619/?cycle=2024"
+   },
+   {
+    "committee_id": "C00422774",
+    "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "SCHIFF LEADS PAC",
+    "amount": 18300.0,
+    "n_transactions": 4,
+    "first_date": "2024-02-14",
+    "last_date": "2024-11-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-02",
+    "last_date": "2024-11-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365270",
+    "name": "M-PAC",
+    "committee_type": "Q",
+    "connected_organization": "SENATE VICTORY 2023",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-21",
+    "last_date": "2024-11-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00365270/?cycle=2024"
+   },
+   {
+    "committee_id": "C00412791",
+    "name": "FORWARD TOGETHER PAC",
+    "committee_type": "Q",
+    "connected_organization": "WARNER",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-28",
+    "last_date": "2024-11-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00412791/?cycle=2024"
+   },
+   {
+    "committee_id": "C00431874",
+    "name": "FOLLOW THE NORTH STAR FUND",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-30",
+    "last_date": "2024-11-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00431874/?cycle=2024"
+   },
+   {
+    "committee_id": "C00458570",
+    "name": "A NEW DIRECTION PAC",
+    "committee_type": "Q",
+    "connected_organization": "SHAHEEN",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-29",
+    "last_date": "2024-11-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00458570/?cycle=2024"
+   },
+   {
+    "committee_id": "C00538835",
+    "name": "COMMON GROUND PAC",
+    "committee_type": "Q",
+    "connected_organization": "KAINE",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-27",
+    "last_date": "2024-11-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00538835/?cycle=2024"
+   },
+   {
+    "committee_id": "C00769109",
+    "name": "HEALTH JOBS JUSTICE",
+    "committee_type": "Q",
+    "connected_organization": "OSSOFF",
+    "amount": 15000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-22",
+    "last_date": "2024-11-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00769109/?cycle=2024"
+   },
+   {
+    "committee_id": "C00771238",
+    "name": "DEFEND THE DREAM",
+    "committee_type": "Q",
+    "connected_organization": "PADILLA",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-28",
+    "last_date": "2024-11-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00771238/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 259598.25,
+  "support_total": 6927572.7,
+  "support_n_committees": 24,
+  "top_support": [
+   {
+    "committee_id": "C00724203",
+    "name": "SOMOS PAC",
+    "amount": 1726532.5,
+    "n_expenditures": 22,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00724203/?cycle=2024"
+   },
+   {
+    "committee_id": "C00754051",
+    "name": "WORKERS VOTE",
+    "amount": 1695960.61,
+    "n_expenditures": 107,
+    "first_available_at": "2024-08-16",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00754051/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 1254587.68,
+    "n_expenditures": 21,
+    "first_available_at": "2024-09-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "amount": 442040.63,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-23",
+    "last_available_at": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00620971",
+    "name": "FOR OUR FUTURE",
+    "amount": 320578.21,
+    "n_expenditures": 44,
+    "first_available_at": "2024-08-12",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00620971/?cycle=2024"
+   },
+   {
+    "committee_id": "C00343459",
+    "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
+    "amount": 245143.56,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00343459/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835041",
+    "name": "FORWARD BLUE",
+    "amount": 237786.92,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00835041/?cycle=2024"
+   },
+   {
+    "committee_id": "C00418897",
+    "name": "VOTEVETS",
+    "amount": 223274.04,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-23",
+    "last_available_at": "2024-09-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00418897/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865444",
+    "name": "WINSENATE",
+    "amount": 169363.21,
+    "n_expenditures": 11,
+    "first_available_at": "2024-07-18",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00865444/?cycle=2024"
+   },
+   {
+    "committee_id": "C00689745",
+    "name": "MAKE THE ROAD ACTION POLITICAL COMMITTEE",
+    "amount": 168409.9,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00689745/?cycle=2024"
+   }
+  ],
+  "oppose_total": 30331935.58,
+  "oppose_n_committees": 14,
+  "top_oppose": [
+   {
+    "committee_id": "C00844613",
+    "name": "WIN IT BACK PAC",
+    "amount": 12131685.98,
+    "n_expenditures": 76,
+    "first_available_at": "2024-08-02",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00844613/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027466",
+    "name": "NRSC",
+    "amount": 10208325.6,
+    "n_expenditures": 19,
+    "first_available_at": "2024-08-16",
+    "last_available_at": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571703",
+    "name": "SLF PAC",
+    "amount": 3016401.95,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-10-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00571703/?cycle=2024"
+   },
+   {
+    "committee_id": "C00847145",
+    "name": "STATE ACTION FUND PAC INC.",
+    "amount": 2486418.79,
+    "n_expenditures": 18,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00847145/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 1288635.59,
+    "n_expenditures": 15,
+    "first_available_at": "2024-08-08",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00769232",
+    "name": "JEFFERSON RISING",
+    "amount": 810500.0,
+    "n_expenditures": 7,
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00769232/?cycle=2024"
+   },
+   {
+    "committee_id": "C00838169",
+    "name": "REPUBLICAN LEADERSHIP FUND INC.",
+    "amount": 113745.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-05-23",
+    "last_available_at": "2024-06-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00838169/?cycle=2024"
+   },
+   {
+    "committee_id": "C00862094",
+    "name": "GREAT OPPORTUNITY PAC, INC.",
+    "amount": 102500.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00862094/?cycle=2024"
+   },
+   {
+    "committee_id": "C00747121",
+    "name": "RED SENATE",
+    "amount": 74004.41,
+    "n_expenditures": 53,
+    "first_available_at": "2024-10-02",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00747121/?cycle=2024"
+   },
+   {
+    "committee_id": "C00528554",
+    "name": "RJC VICTORY FUND",
+    "amount": 48756.41,
+    "n_expenditures": 6,
+    "first_available_at": "2024-09-17",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00528554/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

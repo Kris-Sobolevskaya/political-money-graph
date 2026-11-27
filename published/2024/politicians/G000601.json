@@ -1,0 +1,255 @@
+{
+ "schema_version": 1,
+ "bioguide": "G000601",
+ "name": "Craig A. Goldman",
+ "chamber": "house",
+ "state": "TX",
+ "district": "12",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4TX12065",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4TX12065/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00855528",
+   "name": "CRAIG GOLDMAN FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00855528/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3196797.92,
+   "disbursements": 2660901.46,
+   "cash_on_hand_end": 535896.46,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2308291.71,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 615419.86,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 6600.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 266486.35,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 594875.0,
+  "fec_reported_total": 615419.86,
+  "n_committees": 151,
+  "top": [
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-04",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-01-24",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00113241",
+    "name": "NATIONAL APARTMENT ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL APARTMENT ASSOCIATION",
+    "amount": 15000.0,
+    "n_transactions": 4,
+    "first_date": "2023-12-11",
+    "last_date": "2024-05-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00113241/?cycle=2024"
+   },
+   {
+    "committee_id": "C00755173",
+    "name": "HONOR COURAGE COMMITMENT PAC",
+    "committee_type": "Q",
+    "connected_organization": "GONZALES",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-04",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00755173/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-18",
+    "last_date": "2024-04-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00015933",
+    "name": "PINNACLE WEST CAPITAL CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "PINNACLE WEST CAPITAL CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-01-25",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00015933/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "committee_type": "Q",
+    "connected_organization": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-01",
+    "last_date": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024968",
+    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN OPTOMETRIC ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-26",
+    "last_date": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00024968/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109546",
+    "name": "VALERO ENERGY CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "VALERO ENERGY CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-19",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00109546/?cycle=2024"
+   },
+   {
+    "committee_id": "C00135855",
+    "name": "DIAMONDBACK ENERGY, INC. POLITICAL ACTION COMMITTEE (DIAMONDBACK ENERGY PAC)",
+    "committee_type": "Q",
+    "connected_organization": "DIAMONDBACK ENERGY, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-27",
+    "last_date": "2024-04-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00135855/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 9028.15,
+  "support_total": 1455562.23,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 725091.41,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-09",
+    "last_available_at": "2024-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835967",
+    "name": "CONSERVATIVES FOR AMERICAN EXCELLENCE INC.",
+    "amount": 601855.55,
+    "n_expenditures": 10,
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2024-05-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00835967/?cycle=2024"
+   },
+   {
+    "committee_id": "C00864926",
+    "name": "AMERICA LEADS ACTION INC.",
+    "amount": 112327.8,
+    "n_expenditures": 6,
+    "first_available_at": "2024-05-11",
+    "last_available_at": "2024-05-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00864926/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 15102.49,
+    "n_expenditures": 2,
+    "first_available_at": "2024-02-16",
+    "last_available_at": "2024-02-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1184.98,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 44388.44,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00797332",
+    "name": "TEXANS FOR FREEDOM",
+    "amount": 44388.44,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-16",
+    "last_available_at": "2024-05-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00797332/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

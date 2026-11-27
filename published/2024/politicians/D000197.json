@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "D000197",
+ "name": "Diana DeGette",
+ "chamber": "house",
+ "state": "CO",
+ "district": "1",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6CO01141",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6CO01141/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00311639",
+   "name": "DIANA DEGETTE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00311639/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1103161.98,
+   "disbursements": 1182532.98,
+   "cash_on_hand_end": 269469.18,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 393149.63,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 698408.54,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 11603.81,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 705763.0,
+  "fec_reported_total": 698408.54,
+  "n_committees": 225,
+  "top": [
+   {
+    "committee_id": "C00107771",
+    "name": "XCEL ENERGY EMPLOYEE POLITICAL ACTION COMMITTEE (XPAC)",
+    "committee_type": "Q",
+    "connected_organization": "XCEL ENERGY",
+    "amount": 12500.0,
+    "n_transactions": 5,
+    "first_date": "2023-01-10",
+    "last_date": "2024-12-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00107771/?cycle=2024"
+   },
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION",
+    "amount": 10500.0,
+    "n_transactions": 5,
+    "first_date": "2023-10-30",
+    "last_date": "2024-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-26",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008839",
+    "name": "AMERICAN PODIATRIC MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN PODIATRIC MEDICAL ASSOCIATION, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-13",
+    "last_date": "2023-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00008839/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012880",
+    "name": "AMERICAN PHYSICAL THERAPY ASSOCIATION PHYSICAL THERAPY POLITICAL ACTION COMMITTEE (PT-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN PHYSICAL THERAPY ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-19",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00012880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-18",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-04",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040279",
+    "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "ABBOTT LABORATORIES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-22",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00040279/?cycle=2024"
+   },
+   {
+    "committee_id": "C00140061",
+    "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-22",
+    "last_date": "2024-06-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00140061/?cycle=2024"
+   },
+   {
+    "committee_id": "C00143560",
+    "name": "ACADEMY OF NUTRITION AND DIETETICS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "ACADEMY OF NURITION AND DIETETICS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-12",
+    "last_date": "2023-10-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00143560/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

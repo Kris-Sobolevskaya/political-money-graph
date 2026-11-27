@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "P000610",
+ "name": "Stacey E. Plaskett",
+ "chamber": "house",
+ "state": "VI",
+ "district": "0",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2VI00082",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2VI00082/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00528182",
+   "name": "VIRGIN ISLANDS FOR PLASKETT",
+   "fec_url": "https://www.fec.gov/data/committee/C00528182/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 680670.67,
+   "disbursements": 716163.19,
+   "cash_on_hand_end": 11246.37,
+   "debts_owed": 57927.5
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 342337.62,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 334670.41,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3662.64,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 344919.0,
+  "fec_reported_total": 334670.41,
+  "n_committees": 129,
+  "top": [
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-19",
+    "last_date": "2023-05-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00536573",
+    "name": "ABBVIE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "ABBVIE",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-26",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00536573/?cycle=2024"
+   },
+   {
+    "committee_id": "C00130773",
+    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
+    "amount": 9000.0,
+    "n_transactions": 6,
+    "first_date": "2023-07-12",
+    "last_date": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00130773/?cycle=2024"
+   },
+   {
+    "committee_id": "C00107235",
+    "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 8500.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-27",
+    "last_date": "2024-07-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00107235/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077321",
+    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-18",
+    "last_date": "2024-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "THE HOME DEPOT INC.",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-23",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00388827",
+    "name": "ROCKET LIMITED PARTNERSHIP PAC (ROCKET PAC)",
+    "committee_type": "Q",
+    "connected_organization": "ROCKET LIMITED PARTNERSHIP",
+    "amount": 7500.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-22",
+    "last_date": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00388827/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 6500.0,
+    "n_transactions": 10,
+    "first_date": "2023-03-21",
+    "last_date": "2024-08-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00068692",
+    "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "FEDEX CORPORATION",
+    "amount": 6000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-08",
+    "last_date": "2023-12-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00068692/?cycle=2024"
+   },
+   {
+    "committee_id": "C00617381",
+    "name": "THE COLLECTIVE PAC",
+    "committee_type": "Q",
+    "connected_organization": "ELECT BLACK DEMOCRATS",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-10",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00617381/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

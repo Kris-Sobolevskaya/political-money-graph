@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "bioguide": "F000463",
+ "name": "Deb Fischer",
+ "chamber": "senate",
+ "state": "NE",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S2NE00094",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S2NE00094/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00498907",
+   "name": "DEB FISCHER FOR US SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00498907/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 6555361.2,
+   "disbursements": 7930346.81,
+   "cash_on_hand_end": 25211.83,
+   "debts_owed": 95547.54
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2675034.51,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2295535.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 52800.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 9400.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1260675.68,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 261916.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2468762.0,
+  "fec_reported_total": 2348335.0,
+  "n_committees": 552,
+  "top": [
+   {
+    "committee_id": "C00027466",
+    "name": "NRSC",
+    "committee_type": "Y",
+    "connected_organization": "YOUNG VICTORY COMMITTEE",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-26",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 21300.0,
+    "n_transactions": 4,
+    "first_date": "2024-02-29",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540054",
+    "name": "NEBRASKA SANDHILLS PAC",
+    "committee_type": "Q",
+    "connected_organization": "FISCHER",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-20",
+    "last_date": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00540054/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-07",
+    "last_date": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002881",
+    "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-19",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00002881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-07",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "committee_type": "Q",
+    "connected_organization": "MORTGAGE BANKERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-29",
+    "last_date": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009282",
+    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+    "committee_type": "Q",
+    "connected_organization": "NORFOLK SOUTHERN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-07",
+    "last_date": "2024-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00009282/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF BROADCASTERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-14",
+    "last_date": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010082",
+    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-04",
+    "last_date": "2024-01-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00010082/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 782590.65,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00489856",
+    "name": "ESAFUND",
+    "amount": 528032.88,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00489856/?cycle=2024"
+   },
+   {
+    "committee_id": "C00634774",
+    "name": "COMMON SENSE FOR AMERICA PAC",
+    "amount": 178525.59,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-11-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00634774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 31390.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00379479",
+    "name": "THE HAWKEYE PAC",
+    "amount": 17608.35,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00379479/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 13697.51,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509893",
+    "name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+    "amount": 10036.32,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00509893/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 3300.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   }
+  ],
+  "oppose_total": 7623635.16,
+  "oppose_n_committees": 5,
+  "top_oppose": [
+   {
+    "committee_id": "C00876482",
+    "name": "RETIRE CAREER POLITICIANS",
+    "amount": 7229667.92,
+    "n_expenditures": 63,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00876482/?cycle=2024"
+   },
+   {
+    "committee_id": "C00854893",
+    "name": "RAILROADERS FOR PUBLIC SAFETY",
+    "amount": 166595.18,
+    "n_expenditures": 27,
+    "first_available_at": "2024-08-23",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00854893/?cycle=2024"
+   },
+   {
+    "committee_id": "C00483883",
+    "name": "RETIRED AMERICANS PAC",
+    "amount": 101728.4,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00483883/?cycle=2024"
+   },
+   {
+    "committee_id": "C00745745",
+    "name": "IN UNION USA",
+    "amount": 75643.66,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00745745/?cycle=2024"
+   },
+   {
+    "committee_id": "C00620021",
+    "name": "COMMON DEFENSE ACTION FUND",
+    "amount": 50000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00620021/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

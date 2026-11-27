@@ -1,0 +1,282 @@
+{
+ "schema_version": 1,
+ "bioguide": "N000189",
+ "name": "Dan Newhouse",
+ "chamber": "house",
+ "state": "WA",
+ "district": "4",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4WA04104",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4WA04104/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00559393",
+   "name": "DAN NEWHOUSE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00559393/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2512738.99,
+   "disbursements": 2422532.6,
+   "cash_on_hand_end": 104807.45,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 989050.62,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1449320.04,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 74265.03,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 103.3,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1446290.0,
+  "fec_reported_total": 1449320.04,
+  "n_committees": 375,
+  "top": [
+   {
+    "committee_id": "C00010322",
+    "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
+    "committee_type": "W",
+    "connected_organization": "AMERICAN POSTAL WORKERS UNION",
+    "amount": 11000.0,
+    "n_transactions": 7,
+    "first_date": "2023-01-26",
+    "last_date": "2024-12-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00010322/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001388",
+    "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
+    "committee_type": "Q",
+    "connected_organization": "DAIRY FARMERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-01",
+    "last_date": "2024-05-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00001388/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001636",
+    "name": "SMART TD PAC",
+    "committee_type": "Q",
+    "connected_organization": "SMART TD",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-02-09",
+    "last_date": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00001636/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 9,
+    "first_date": "2023-02-07",
+    "last_date": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007948",
+    "name": "WEYERHAEUSER COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "WEYERHAEUSER COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-08",
+    "last_date": "2024-06-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00007948/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023580",
+    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+    "committee_type": "Q",
+    "connected_organization": "BRANCH 193 NATIONAL ASSOCIATION OF LETTER CARRIERS POLITICAL ACTION COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-31",
+    "last_date": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-18",
+    "last_date": "2023-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029348",
+    "name": "AMERICAN FOREST & PAPER ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FOREST & PAPER ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-26",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00029348/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-07-21",
+    "last_date": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-20",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 134535.6,
+  "support_total": 676404.92,
+  "support_n_committees": 7,
+  "top_support": [
+   {
+    "committee_id": "C00608943",
+    "name": "CLEARPATH ACTION FUND, INC.",
+    "amount": 236276.03,
+    "n_expenditures": 12,
+    "first_available_at": "2024-03-21",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00608943/?cycle=2024"
+   },
+   {
+    "committee_id": "C00803593",
+    "name": "BUILDING AMERICA'S ECONOMY",
+    "amount": 187500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-11-23",
+    "last_available_at": "2025-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00803593/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 152850.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00881607",
+    "name": "RIGHT REASON PAC",
+    "amount": 49056.1,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-12-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00881607/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 45617.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 4830.28,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00873679",
+    "name": "TOGETHER FOR PROGRESS 2024",
+    "amount": 275.51,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00873679/?cycle=2024"
+   }
+  ],
+  "oppose_total": 192987.96,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00878652",
+    "name": "MWSA INC.",
+    "amount": 163775.44,
+    "n_expenditures": 8,
+    "first_available_at": "2024-07-08",
+    "last_available_at": "2024-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00878652/?cycle=2024"
+   },
+   {
+    "committee_id": "C00662221",
+    "name": "HOUSE FREEDOM ACTION",
+    "amount": 29212.52,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00662221/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

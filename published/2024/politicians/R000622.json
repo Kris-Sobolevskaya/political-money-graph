@@ -1,0 +1,336 @@
+{
+ "schema_version": 1,
+ "bioguide": "R000622",
+ "name": "Josh Riley",
+ "chamber": "house",
+ "state": "NY",
+ "district": "19",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H8NY22177",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H8NY22177/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00793760",
+   "name": "JOSH RILEY FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00793760/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 9848776.11,
+   "disbursements": 9797483.03,
+   "cash_on_hand_end": 68319.61,
+   "debts_owed": 4000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8164381.39,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 632191.06,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 9282.06,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 987409.09,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 55512.51,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 624425.0,
+  "fec_reported_total": 641473.12,
+  "n_committees": 169,
+  "top": [
+   {
+    "committee_id": "C00573261",
+    "name": "END CITIZENS UNITED",
+    "committee_type": "Q",
+    "connected_organization": "LET AMERICA VOTE PAC",
+    "amount": 13300.0,
+    "n_transactions": 5,
+    "first_date": "2023-09-21",
+    "last_date": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00573261/?cycle=2024"
+   },
+   {
+    "committee_id": "C00679191",
+    "name": "ZINC COLLECTIVE PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 13200.0,
+    "n_transactions": 4,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00679191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-05",
+    "last_date": "2024-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-11",
+    "last_date": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-25",
+    "last_date": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-01",
+    "last_date": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-06",
+    "last_date": "2024-07-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-25",
+    "last_date": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00271338",
+    "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "HOYER",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-01",
+    "last_date": "2024-05-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 28722.54,
+  "support_total": 5393663.85,
+  "support_n_committees": 12,
+  "top_support": [
+   {
+    "committee_id": "C00871368",
+    "name": "PROJECT 218",
+    "amount": 2889510.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00871368/?cycle=2024"
+   },
+   {
+    "committee_id": "C00859355",
+    "name": "BATTLEGROUND NEW YORK",
+    "amount": 1090403.28,
+    "n_expenditures": 24,
+    "first_available_at": "2024-08-25",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00859355/?cycle=2024"
+   },
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 801130.4,
+    "n_expenditures": 16,
+    "first_available_at": "2024-09-07",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00887141",
+    "name": "NY COMMON GROUND",
+    "amount": 411443.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00887141/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 106714.62,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00871988",
+    "name": "VOICE FOR NEW YORK",
+    "amount": 76371.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00871988/?cycle=2024"
+   },
+   {
+    "committee_id": "C00647966",
+    "name": "RURAL FREEDOM NETWORK",
+    "amount": 9034.5,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00647966/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489799",
+    "name": "PLANNED PARENTHOOD VOTES",
+    "amount": 7244.43,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00489799/?cycle=2024"
+   },
+   {
+    "committee_id": "C00688655",
+    "name": "EVERYTOWN FOR GUN SAFETY VICTORY FUND (EVERYTOWN VICTORY FUND)",
+    "amount": 760.86,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00688655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00760132",
+    "name": "NYIC POLITICAL ACTION FUND",
+    "amount": 667.5,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00760132/?cycle=2024"
+   }
+  ],
+  "oppose_total": 3228999.03,
+  "oppose_n_committees": 5,
+  "top_oppose": [
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 1845948.12,
+    "n_expenditures": 20,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00519363",
+    "name": "NATIONAL HORIZON",
+    "amount": 1000000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00519363/?cycle=2024"
+   },
+   {
+    "committee_id": "C00737411",
+    "name": "THE GOVERNING MAJORITY FUND",
+    "amount": 223050.91,
+    "n_expenditures": 11,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00737411/?cycle=2024"
+   },
+   {
+    "committee_id": "C00819508",
+    "name": "SAVE AMERICAN FREEDOM",
+    "amount": 125000.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00819508/?cycle=2024"
+   },
+   {
+    "committee_id": "C00637041",
+    "name": "FUND FOR A WORKING CONGRESS",
+    "amount": 35000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00637041/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

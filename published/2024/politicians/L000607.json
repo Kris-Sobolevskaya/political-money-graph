@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "bioguide": "L000607",
+ "name": "Sam T. Liccardo",
+ "chamber": "house",
+ "state": "CA",
+ "district": "16",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4CA16197",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4CA16197/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00858688",
+   "name": "LICCARDO FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00858688/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 6226443.41,
+   "disbursements": 6136051.31,
+   "cash_on_hand_end": 90392.1,
+   "debts_owed": 199854.49
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5887218.18,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 212449.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 33000.0,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 93776.23,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 211060.0,
+  "fec_reported_total": 212449.0,
+  "n_committees": 68,
+  "top": [
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-14",
+    "last_date": "2024-08-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00196725",
+    "name": "HEWLETT PACKARD ENTERPRISE COMPANY PAC",
+    "committee_type": "Q",
+    "connected_organization": "HEWLETT PACKARD ENTERPRISE COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-20",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00196725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365536",
+    "name": "CHC BOLD PAC",
+    "committee_type": "Q",
+    "connected_organization": "ELECT DIVERSE DEMOCRATS PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-22",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
+   },
+   {
+    "committee_id": "C00357608",
+    "name": "CALIFORNIA WATER SERVICE GROUP POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-05",
+    "last_date": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00357608/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-10-02",
+    "last_date": "2024-12-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-23",
+    "last_date": "2024-12-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_date": "2024-07-23",
+    "last_date": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-10",
+    "last_date": "2024-07-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN ASSOCIATION FOR JUSTICE (AAJ)",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-27",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-22",
+    "last_date": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 355235.17,
+  "support_total": 1846087.89,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00865725",
+    "name": "NEIGHBORS FOR RESULTS",
+    "amount": 1230598.66,
+    "n_expenditures": 18,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00865725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365536",
+    "name": "CHC BOLD PAC",
+    "amount": 271062.23,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
+   },
+   {
+    "committee_id": "C00859660",
+    "name": "NEW DEMOCRAT MAJORITY",
+    "amount": 200000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-10-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00859660/?cycle=2024"
+   },
+   {
+    "committee_id": "C00854299",
+    "name": "BOLD AMERICA",
+    "amount": 140000.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00854299/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865352",
+    "name": "NEW LEADERS 2024",
+    "amount": 4427.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00865352/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

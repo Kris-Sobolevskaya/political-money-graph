@@ -1,0 +1,290 @@
+{
+ "schema_version": 1,
+ "bioguide": "L000602",
+ "name": "Summer L. Lee",
+ "chamber": "house",
+ "state": "PA",
+ "district": "12",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2PA18200",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2PA18200/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00791780",
+   "name": "SUMMER LEE FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00791780/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2959031.02,
+   "disbursements": 1971818.87,
+   "cash_on_hand_end": 1011579.11,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2498511.25,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 330384.99,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 127659.75,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2475.03,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 333221.0,
+  "fec_reported_total": 330384.99,
+  "n_committees": 93,
+  "top": [
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "committee_type": "Q",
+    "connected_organization": "UNITED STEELWORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-30",
+    "last_date": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-27",
+    "last_date": "2024-09-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-21",
+    "last_date": "2023-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-30",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-17",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00341396",
+    "name": "MOVEON.ORG POLITICAL ACTION",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-22",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00341396/?cycle=2024"
+   },
+   {
+    "committee_id": "C00344234",
+    "name": "PAC TO THE FUTURE",
+    "committee_type": "Q",
+    "connected_organization": "PELOSI",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-07",
+    "last_date": "2023-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00344234/?cycle=2024"
+   },
+   {
+    "committee_id": "C00606962",
+    "name": "WORKING FAMILIES PARTY PAC",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-23",
+    "last_date": "2023-12-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00606962/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000885",
+    "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+    "amount": 7000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-11",
+    "last_date": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 1125.0,
+  "support_total": 757083.31,
+  "support_n_committees": 10,
+  "top_support": [
+   {
+    "committee_id": "C00606962",
+    "name": "WORKING FAMILIES PARTY PAC",
+    "amount": 352280.0,
+    "n_expenditures": 7,
+    "first_available_at": "2024-04-01",
+    "last_available_at": "2024-04-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00606962/?cycle=2024"
+   },
+   {
+    "committee_id": "C00453704",
+    "name": "EMGAGE FEDERAL POLITICAL ACTION COMMITTEE",
+    "amount": 100000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-03-30",
+    "last_available_at": "2024-03-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00453704/?cycle=2024"
+   },
+   {
+    "committee_id": "C00873877",
+    "name": "SOLIDARITY VICTORY PAC",
+    "amount": 87031.25,
+    "n_expenditures": 9,
+    "first_available_at": "2024-04-25",
+    "last_available_at": "2025-04-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00873877/?cycle=2024"
+   },
+   {
+    "committee_id": "C00630665",
+    "name": "JUSTICE DEMOCRATS PAC",
+    "amount": 80000.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-04-09",
+    "last_available_at": "2024-04-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00630665/?cycle=2024"
+   },
+   {
+    "committee_id": "C00490375",
+    "name": "NATIONAL NURSES UNITED FOR PATIENT PROTECTION",
+    "amount": 67648.94,
+    "n_expenditures": 5,
+    "first_available_at": "2024-03-22",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00490375/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692202",
+    "name": "COURAGE TO CHANGE",
+    "amount": 45000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00692202/?cycle=2024"
+   },
+   {
+    "committee_id": "C00738674",
+    "name": "REPRODUCTIVE FREEDOM FOR ALL FREEDOM FUND",
+    "amount": 17321.93,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00738674/?cycle=2024"
+   },
+   {
+    "committee_id": "C00761064",
+    "name": "API PA VOTES",
+    "amount": 4880.19,
+    "n_expenditures": 19,
+    "first_available_at": "2024-09-30",
+    "last_available_at": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00761064/?cycle=2024"
+   },
+   {
+    "committee_id": "C00866780",
+    "name": "PA UNITED FEDERAL ACTION COMMITTEE",
+    "amount": 2900.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00866780/?cycle=2024"
+   },
+   {
+    "committee_id": "C00742205",
+    "name": "SURJ PAC",
+    "amount": 21.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00742205/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

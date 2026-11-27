@@ -1,0 +1,336 @@
+{
+ "schema_version": 1,
+ "bioguide": "V000129",
+ "name": "David G. Valadao",
+ "chamber": "house",
+ "state": "CA",
+ "district": "22",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2CA20094",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2CA20094/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00499392",
+   "name": "VALADAO FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00499392/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4912595.46,
+   "disbursements": 4915498.5,
+   "cash_on_hand_end": 45535.53,
+   "debts_owed": 13724.87
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1515905.22,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 2214944.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 25628.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 1123956.41,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 32161.83,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 2263340.0,
+  "fec_reported_total": 2240572.0,
+  "n_committees": 571,
+  "top": [
+   {
+    "committee_id": "C00816108",
+    "name": "HISPANIC LEADERSHIP TRUST PARTNERSHIP",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 15000.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-30",
+    "last_date": "2023-12-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00816108/?cycle=2024"
+   },
+   {
+    "committee_id": "C00019653",
+    "name": "EDISON INTERNATIONAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "EDISON INTERNATIONAL",
+    "amount": 12500.0,
+    "n_transactions": 8,
+    "first_date": "2023-10-20",
+    "last_date": "2024-12-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00019653/?cycle=2024"
+   },
+   {
+    "committee_id": "C00082040",
+    "name": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA PAC (US CHAMBER PAC)",
+    "committee_type": "Q",
+    "connected_organization": "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA",
+    "amount": 12500.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-28",
+    "last_date": "2024-12-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00082040/?cycle=2024"
+   },
+   {
+    "committee_id": "C00244533",
+    "name": "FRIANT WATER PAC - FEDERAL",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 12000.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-02",
+    "last_date": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00244533/?cycle=2024"
+   },
+   {
+    "committee_id": "C00080135",
+    "name": "BLUE DIAMOND GROWERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "BLUE DIAMOND GROWERS",
+    "amount": 11500.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-23",
+    "last_date": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00080135/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000422",
+    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MEDICAL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-21",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-21",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001388",
+    "name": "DAIRY FARMERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE; AKA DFA-PAC",
+    "committee_type": "Q",
+    "connected_organization": "DAIRY FARMERS OF AMERICA, INC.",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-02-09",
+    "last_date": "2024-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00001388/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002238",
+    "name": "NATIONAL COUNCIL OF FARMER COOPERATIVES CO-OP/PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL COUNCIL OF FARMER COOPERATIVES",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-29",
+    "last_date": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00002238/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-16",
+    "last_date": "2023-11-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 16150.0,
+  "support_total": 3085054.74,
+  "support_n_committees": 12,
+  "top_support": [
+   {
+    "committee_id": "C00835959",
+    "name": "FAIRSHAKE",
+    "amount": 1306862.6,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00835959/?cycle=2024"
+   },
+   {
+    "committee_id": "C00488742",
+    "name": "NATIONAL ASSOCIATION OF REALTORS CONGRESSIONAL FUND",
+    "amount": 1263328.6,
+    "n_expenditures": 12,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00488742/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540203",
+    "name": "DEFENDING MAIN STREET SUPERPAC INC.",
+    "amount": 300000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00540203/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 78475.44,
+    "n_expenditures": 5,
+    "first_available_at": "2024-02-02",
+    "last_available_at": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00608943",
+    "name": "CLEARPATH ACTION FUND, INC.",
+    "amount": 66913.57,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-16",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00608943/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 26344.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "amount": 25599.84,
+    "n_expenditures": 1,
+    "first_available_at": "2024-02-28",
+    "last_available_at": "2024-02-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523241",
+    "name": "SPECIAL OPERATIONS FOR AMERICA",
+    "amount": 11667.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00523241/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865352",
+    "name": "NEW LEADERS 2024",
+    "amount": 3023.65,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00865352/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 2147.47,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 6794804.4,
+  "oppose_n_committees": 5,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 4854978.58,
+    "n_expenditures": 57,
+    "first_available_at": "2024-02-15",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 1528477.68,
+    "n_expenditures": 13,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692319",
+    "name": "VPP",
+    "amount": 314152.54,
+    "n_expenditures": 13,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00692319/?cycle=2024"
+   },
+   {
+    "committee_id": "C00758011",
+    "name": "VOTAR ES PODER PAC",
+    "amount": 58936.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00758011/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "amount": 38259.6,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

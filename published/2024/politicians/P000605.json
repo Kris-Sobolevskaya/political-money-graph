@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "bioguide": "P000605",
+ "name": "Scott Perry",
+ "chamber": "house",
+ "state": "PA",
+ "district": "10",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2PA04135",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2PA04135/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00510164",
+   "name": "PATRIOTS FOR PERRY",
+   "fec_url": "https://www.fec.gov/data/committee/C00510164/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 4528660.87,
+   "disbursements": 4619860.38,
+   "cash_on_hand_end": 81918.98,
+   "debts_owed": 17533.04
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3601588.21,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 548400.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 5000.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 368590.04,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5082.62,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 535912.0,
+  "fec_reported_total": 553400.0,
+  "n_committees": 170,
+  "top": [
+   {
+    "committee_id": "C00552851",
+    "name": "FREEDOM CAUCUS FUND",
+    "committee_type": "V",
+    "connected_organization": "NONE",
+    "amount": 23343.0,
+    "n_transactions": 15,
+    "first_date": "2023-03-22",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00552851/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "committee_type": "Q",
+    "connected_organization": "CLUB FOR GROWTH",
+    "amount": 22098.0,
+    "n_transactions": 52,
+    "first_date": "2023-11-28",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-21",
+    "last_date": "2024-06-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-20",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "committee_type": "Q",
+    "connected_organization": "MCCARTHY VICTORY FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2023-03-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-24",
+    "last_date": "2023-03-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00520841",
+    "name": "FIGHTIN' NINTH POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "GRIFFITH",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-29",
+    "last_date": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00520841/?cycle=2024"
+   },
+   {
+    "committee_id": "C00563726",
+    "name": "MR. SOUTHERN MISSOURIAN IN THE HOUSE PAC",
+    "committee_type": "Q",
+    "connected_organization": "SMITH VICTORY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-24",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00563726/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570945",
+    "name": "E-PAC",
+    "committee_type": "Q",
+    "connected_organization": "STEFANIK",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-28",
+    "last_date": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00570945/?cycle=2024"
+   },
+   {
+    "committee_id": "C00634519",
+    "name": "DEFEND FREEDOM POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "DAVIDSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-18",
+    "last_date": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00634519/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 899455.67,
+  "support_n_committees": 12,
+  "top_support": [
+   {
+    "committee_id": "C00662221",
+    "name": "HOUSE FREEDOM ACTION",
+    "amount": 439620.2,
+    "n_expenditures": 18,
+    "first_available_at": "2024-09-05",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00662221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00552851",
+    "name": "FREEDOM CAUCUS FUND",
+    "amount": 205119.9,
+    "n_expenditures": 97,
+    "first_available_at": "2023-04-12",
+    "last_available_at": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00552851/?cycle=2024"
+   },
+   {
+    "committee_id": "C00657866",
+    "name": "PROTECT FREEDOM POLITICAL ACTION COMMITTEE",
+    "amount": 113500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00657866/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844613",
+    "name": "WIN IT BACK PAC",
+    "amount": 50287.41,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00844613/?cycle=2024"
+   },
+   {
+    "committee_id": "C00825885",
+    "name": "PATRIOTS FOR A BRIGHTER AMERICA",
+    "amount": 25457.34,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00825885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00817122",
+    "name": "GOA VICTORY FUND",
+    "amount": 22882.39,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00817122/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "amount": 13063.09,
+    "n_expenditures": 9,
+    "first_available_at": "2023-12-08",
+    "last_available_at": "2024-09-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570226",
+    "name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
+    "amount": 12500.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00570226/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 9575.73,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540898",
+    "name": "TEA PARTY PATRIOTS CITIZENS FUND",
+    "amount": 4413.11,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-04",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00540898/?cycle=2024"
+   }
+  ],
+  "oppose_total": 5600720.64,
+  "oppose_n_committees": 12,
+  "top_oppose": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 2463681.26,
+    "n_expenditures": 13,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "amount": 1493990.92,
+    "n_expenditures": 15,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 615879.46,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   },
+   {
+    "committee_id": "C00808998",
+    "name": "DEMOCRACYFIRST PAC",
+    "amount": 314154.07,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00808998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00864363",
+    "name": "PRO-CHOICE MAJORITY 2024",
+    "amount": 200000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00864363/?cycle=2024"
+   },
+   {
+    "committee_id": "C00786830",
+    "name": "WELCOMEPAC",
+    "amount": 150922.99,
+    "n_expenditures": 32,
+    "first_available_at": "2023-11-18",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00786830/?cycle=2024"
+   },
+   {
+    "committee_id": "C00483883",
+    "name": "RETIRED AMERICANS PAC",
+    "amount": 114305.35,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00483883/?cycle=2024"
+   },
+   {
+    "committee_id": "C00740225",
+    "name": "NRDC ACTION VOTES",
+    "amount": 99000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00740225/?cycle=2024"
+   },
+   {
+    "committee_id": "C00882381",
+    "name": "PEOPLE POWER PENNSYLVANIA",
+    "amount": 97500.0,
+    "n_expenditures": 1,
+    "first_available_at": "2025-03-19",
+    "last_available_at": "2025-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00882381/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 25570.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

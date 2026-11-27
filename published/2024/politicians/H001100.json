@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001100",
+ "name": "Jeff Hurd",
+ "chamber": "house",
+ "state": "CO",
+ "district": "3",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4CO03357",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4CO03357/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00848333",
+   "name": "JEFF HURD FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00848333/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2769793.8,
+   "disbursements": 2760658.3,
+   "cash_on_hand_end": 9135.5,
+   "debts_owed": 80002.82
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2238644.26,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 486400.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10375.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 2182.56,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 32191.98,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 510902.0,
+  "fec_reported_total": 496775.0,
+  "n_committees": 173,
+  "top": [
+   {
+    "committee_id": "C00028787",
+    "name": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION POLITICAL ACTION COMMITTEE (NCBA-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL CATTLEMEN'S BEEF ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-13",
+    "last_date": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00028787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-09",
+    "last_date": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00165159",
+    "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
+    "committee_type": "Q",
+    "connected_organization": "NONE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-29",
+    "last_date": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00165159/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "committee_type": "Q",
+    "connected_organization": "KOCH, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-23",
+    "last_date": "2024-07-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-08",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00483487",
+    "name": "BRINGING REPUBLICAN EXCELLENCE TO TOWN PAC",
+    "committee_type": "Q",
+    "connected_organization": "GUTHRIE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-28",
+    "last_date": "2024-09-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00483487/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "committee_type": "W",
+    "connected_organization": "PROTECT THE HOUSE 2024",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-28",
+    "last_date": "2024-11-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "committee_type": "Q",
+    "connected_organization": "EMMER VICTORY COMMITTEE",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-09",
+    "last_date": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "committee_type": "Q",
+    "connected_organization": "JOHNSON",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-20",
+    "last_date": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00082917",
+    "name": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "ASSOCIATED GENERAL CONTRACTORS OF AMERICA",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-18",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00082917/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 1323803.83,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 1103919.62,
+    "n_expenditures": 76,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-10-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00853770",
+    "name": "A STRONG INNOVATION ECONOMY REQUIRES STRONG IP PROTECTION",
+    "amount": 150000.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-06-13",
+    "last_available_at": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00853770/?cycle=2024"
+   },
+   {
+    "committee_id": "C00849877",
+    "name": "UNIFY COLORADO",
+    "amount": 58000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00849877/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 10428.84,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891457",
+    "name": "FRIENDS OF CD3",
+    "amount": 1455.37,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00891457/?cycle=2024"
+   }
+  ],
+  "oppose_total": 98635.8,
+  "oppose_n_committees": 3,
+  "top_oppose": [
+   {
+    "committee_id": "C00532630",
+    "name": "OUR AMERICAN CENTURY",
+    "amount": 48000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-19",
+    "last_available_at": "2024-05-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00532630/?cycle=2024"
+   },
+   {
+    "committee_id": "C00836783",
+    "name": "REAL LEADERSHIP FOR COLORADO",
+    "amount": 32467.72,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00836783/?cycle=2024"
+   },
+   {
+    "committee_id": "C00872150",
+    "name": "ROCKY MOUNTAIN VALUES PAC",
+    "amount": 18168.08,
+    "n_expenditures": 3,
+    "first_available_at": "2024-05-31",
+    "last_available_at": "2024-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00872150/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

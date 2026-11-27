@@ -1,0 +1,300 @@
+{
+ "schema_version": 1,
+ "bioguide": "W000830",
+ "name": "George Whitesides",
+ "chamber": "house",
+ "state": "CA",
+ "district": "27",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4CA27111",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4CA27111/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00834028",
+   "name": "GEORGE WHITESIDES FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00834028/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 10614137.63,
+   "disbursements": 10287404.27,
+   "cash_on_hand_end": 326733.36,
+   "debts_owed": 1310000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 7546688.54,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 692133.41,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 10190.36,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 1583627.5,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 575881.71,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 205616.11,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 738274.0,
+  "fec_reported_total": 702323.77,
+  "n_committees": 194,
+  "top": [
+   {
+    "committee_id": "C00842369",
+    "name": "WHITESIDES VICTORY FUND",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 52923.0,
+    "n_transactions": 2,
+    "first_date": "2024-10-30",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00842369/?cycle=2024"
+   },
+   {
+    "committee_id": "C00422774",
+    "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "SCHIFF LEADS PAC",
+    "amount": 16950.0,
+    "n_transactions": 5,
+    "first_date": "2024-02-14",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00271338",
+    "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+    "committee_type": "Q",
+    "connected_organization": "HOYER",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-01",
+    "last_date": "2024-11-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00617803",
+    "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+    "committee_type": "Q",
+    "connected_organization": "JEFFRIES",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-13",
+    "last_date": "2024-11-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00617803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00633248",
+    "name": "314 ACTION FUND",
+    "committee_type": "W",
+    "connected_organization": "314 ACTION VICTORY FUND",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-29",
+    "last_date": "2024-11-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00633248/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-21",
+    "last_date": "2024-02-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002469",
+    "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-08",
+    "last_date": "2024-04-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL EDUCATION ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-13",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "committee_type": "Q",
+    "connected_organization": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-12",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-27",
+    "last_date": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 19446.67,
+  "support_total": 3735673.23,
+  "support_n_committees": 9,
+  "top_support": [
+   {
+    "committee_id": "C00495028",
+    "name": "HMP",
+    "amount": 2399681.28,
+    "n_expenditures": 11,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "amount": 1260885.26,
+    "n_expenditures": 19,
+    "first_available_at": "2024-09-05",
+    "last_available_at": "2025-03-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "amount": 52231.41,
+    "n_expenditures": 16,
+    "first_available_at": "2024-09-24",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00756569",
+    "name": "WORKER POWER PAC",
+    "amount": 11294.19,
+    "n_expenditures": 2,
+    "first_available_at": "2025-05-05",
+    "last_available_at": "2025-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00756569/?cycle=2024"
+   },
+   {
+    "committee_id": "C00688655",
+    "name": "EVERYTOWN FOR GUN SAFETY VICTORY FUND (EVERYTOWN VICTORY FUND)",
+    "amount": 7504.83,
+    "n_expenditures": 21,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00688655/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835041",
+    "name": "FORWARD BLUE",
+    "amount": 2992.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00835041/?cycle=2024"
+   },
+   {
+    "committee_id": "C00754242",
+    "name": "THEY SEE BLUE",
+    "amount": 931.12,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00754242/?cycle=2024"
+   },
+   {
+    "committee_id": "C00508440",
+    "name": "HUMAN RIGHTS CAMPAIGN EQUALITY VOTES PAC",
+    "amount": 121.74,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00508440/?cycle=2024"
+   },
+   {
+    "committee_id": "C00678839",
+    "name": "INDIVISIBLE ACTION",
+    "amount": 31.4,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00678839/?cycle=2024"
+   }
+  ],
+  "oppose_total": 2434845.27,
+  "oppose_n_committees": 2,
+  "top_oppose": [
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "amount": 2285224.99,
+    "n_expenditures": 12,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "amount": 149620.28,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

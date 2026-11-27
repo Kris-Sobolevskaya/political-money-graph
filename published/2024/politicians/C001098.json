@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "bioguide": "C001098",
+ "name": "Ted Cruz",
+ "chamber": "senate",
+ "state": "TX",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S2TX00312",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S2TX00312/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00492785",
+   "name": "TED CRUZ FOR SENATE",
+   "fec_url": "https://www.fec.gov/data/committee/C00492785/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 74050030.94,
+   "disbursements": 75643604.41,
+   "cash_on_hand_end": 1786707.2,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 67435723.31,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1262520.07,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 5500.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 5182873.59,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 163413.97,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 445039.0,
+  "fec_reported_total": 1268020.07,
+  "n_committees": 271,
+  "top": [
+   {
+    "committee_id": "C00448696",
+    "name": "SENATE CONSERVATIVES FUND",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 71547.0,
+    "n_transactions": 17,
+    "first_date": "2023-02-06",
+    "last_date": "2024-05-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027466",
+    "name": "NRSC",
+    "committee_type": "Y",
+    "connected_organization": "YOUNG VICTORY COMMITTEE",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
+   },
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "REPUBLICAN JEWISH COALITION",
+    "amount": 40098.0,
+    "n_transactions": 122,
+    "first_date": "2023-05-05",
+    "last_date": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "committee_type": "Q",
+    "connected_organization": "CLUB FOR GROWTH",
+    "amount": 35748.0,
+    "n_transactions": 146,
+    "first_date": "2023-11-17",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   },
+   {
+    "committee_id": "C00437525",
+    "name": "TEXAS SPINE AND JOINT LTD PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00437525/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 12300.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-29",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-31",
+    "last_date": "2024-08-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002881",
+    "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-10",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00002881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003764",
+    "name": "NATIONAL RESTAURANT ASSOCIATION PAC (RESTAURANT PAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RESTAURANT ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-07-27",
+    "last_date": "2024-03-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00003764/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-17",
+    "last_date": "2023-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 4674.57,
+  "support_total": 8581414.9,
+  "support_n_committees": 17,
+  "top_support": [
+   {
+    "committee_id": "C00796045",
+    "name": "TRUTH AND COURAGE PAC",
+    "amount": 3864738.34,
+    "n_expenditures": 32,
+    "first_available_at": "2024-01-06",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00796045/?cycle=2024"
+   },
+   {
+    "committee_id": "C00877787",
+    "name": "SAVE OUR COUNTRY",
+    "amount": 1700000.0,
+    "n_expenditures": 8,
+    "first_available_at": "2024-05-08",
+    "last_available_at": "2024-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00877787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00448696",
+    "name": "SENATE CONSERVATIVES FUND",
+    "amount": 927647.77,
+    "n_expenditures": 213,
+    "first_available_at": "2023-03-02",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
+   },
+   {
+    "committee_id": "C00747121",
+    "name": "RED SENATE",
+    "amount": 766420.57,
+    "n_expenditures": 216,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00747121/?cycle=2024"
+   },
+   {
+    "committee_id": "C00817122",
+    "name": "GOA VICTORY FUND",
+    "amount": 631334.88,
+    "n_expenditures": 6,
+    "first_available_at": "2024-07-25",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00817122/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 229629.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00524181",
+    "name": "SENATE CONSERVATIVES ACTION",
+    "amount": 133494.89,
+    "n_expenditures": 21,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00524181/?cycle=2024"
+   },
+   {
+    "committee_id": "C00883322",
+    "name": "THE L & C COALITION",
+    "amount": 110880.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00883322/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 66842.53,
+    "n_expenditures": 17,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "amount": 41539.03,
+    "n_expenditures": 16,
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   }
+  ],
+  "oppose_total": 2744762.67,
+  "oppose_n_committees": 14,
+  "top_oppose": [
+   {
+    "committee_id": "C00865444",
+    "name": "WINSENATE",
+    "amount": 1373567.89,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00865444/?cycle=2024"
+   },
+   {
+    "committee_id": "C00879221",
+    "name": "CRUSH MAGA PAC",
+    "amount": 340000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00879221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00740225",
+    "name": "NRDC ACTION VOTES",
+    "amount": 325000.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00740225/?cycle=2024"
+   },
+   {
+    "committee_id": "C00757419",
+    "name": "SD PAC",
+    "amount": 315000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00757419/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891135",
+    "name": "SAVE WESTERN CULTURE",
+    "amount": 150011.42,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00891135/?cycle=2024"
+   },
+   {
+    "committee_id": "C00824334",
+    "name": "DEMOCRATIC ELECTION FUND",
+    "amount": 77195.01,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00824334/?cycle=2024"
+   },
+   {
+    "committee_id": "C00868679",
+    "name": "AMERICANS FOR CONTRACEPTION VICTORY FUND",
+    "amount": 60000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-12",
+    "last_available_at": "2024-10-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00868679/?cycle=2024"
+   },
+   {
+    "committee_id": "C00781039",
+    "name": "DEMOCRATIC MAJORITY, INC.",
+    "amount": 55758.98,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-16",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00781039/?cycle=2024"
+   },
+   {
+    "committee_id": "C00816868",
+    "name": "DEMOCRATIC VOTERS PAC",
+    "amount": 29081.2,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00816868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00819631",
+    "name": "DEMOCRATS UNITED",
+    "amount": 7973.64,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-18",
+    "last_available_at": "2024-08-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00819631/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

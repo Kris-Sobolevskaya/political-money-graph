@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001232",
+ "name": "Tim Sheehy",
+ "chamber": "senate",
+ "state": "MT",
+ "district": null,
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "S4MT00183",
+  "office": "S",
+  "fec_url": "https://www.fec.gov/data/candidate/S4MT00183/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00844159",
+   "name": "TIM SHEEHY FOR MONTANA",
+   "fec_url": "https://www.fec.gov/data/committee/C00844159/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 30015786.32,
+   "disbursements": 28626778.38,
+   "cash_on_hand_end": 1389007.94,
+   "debts_owed": 1700000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 21776098.8,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1317450.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 63108.77,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 2602762.39,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 3277559.69,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 978806.67,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1207233.0,
+  "fec_reported_total": 1380558.77,
+  "n_committees": 236,
+  "top": [
+   {
+    "committee_id": "C00027466",
+    "name": "NRSC",
+    "committee_type": "Y",
+    "connected_organization": "YOUNG VICTORY COMMITTEE",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-16",
+    "last_date": "2023-11-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
+   },
+   {
+    "committee_id": "C00448696",
+    "name": "SENATE CONSERVATIVES FUND",
+    "committee_type": "W",
+    "connected_organization": "NONE",
+    "amount": 27712.0,
+    "n_transactions": 6,
+    "first_date": "2024-05-08",
+    "last_date": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 23000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-29",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "committee_type": "Q",
+    "connected_organization": "REPUBLICAN JEWISH COALITION",
+    "amount": 19343.0,
+    "n_transactions": 60,
+    "first_date": "2024-01-17",
+    "last_date": "2024-11-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432260",
+    "name": "CLUB FOR GROWTH PAC",
+    "committee_type": "Q",
+    "connected_organization": "CLUB FOR GROWTH",
+    "amount": 17210.0,
+    "n_transactions": 49,
+    "first_date": "2024-05-21",
+    "last_date": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
+   },
+   {
+    "committee_id": "C00368696",
+    "name": "RESPONSIBILITY AND FREEDOM WORK PAC (RFWPAC)",
+    "committee_type": "Q",
+    "connected_organization": "WICKER VICTORY COMMITTEE",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00368696/?cycle=2024"
+   },
+   {
+    "committee_id": "C00332296",
+    "name": "SUSAN B. ANTHONY LIST. INC. CANDIDATE FUND (DBA SUSAN B. ANTHONY PRO-LIFE AMERICA CANDIDATE FUND)",
+    "committee_type": "Q",
+    "connected_organization": "SUSAN B. ANTHONY LIST, INC. (DBA SUSAN B. ANTHONY PRO-LIFE AMERICA)",
+    "amount": 11370.0,
+    "n_transactions": 35,
+    "first_date": "2024-02-06",
+    "last_date": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00332296/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-24",
+    "last_date": "2024-06-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-11-21",
+    "last_date": "2024-11-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-12-02",
+    "last_date": "2024-12-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 585311.2,
+  "support_total": 18126107.29,
+  "support_n_committees": 24,
+  "top_support": [
+   {
+    "committee_id": "C00693838",
+    "name": "MORE JOBS, LESS GOVERNMENT",
+    "amount": 6776353.86,
+    "n_expenditures": 56,
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2024-11-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00693838/?cycle=2024"
+   },
+   {
+    "committee_id": "C00687103",
+    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+    "amount": 5786756.62,
+    "n_expenditures": 130,
+    "first_available_at": "2023-12-08",
+    "last_available_at": "2024-10-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00687103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00811166",
+    "name": "THE SENTINEL ACTION FUND",
+    "amount": 2017518.7,
+    "n_expenditures": 52,
+    "first_available_at": "2024-06-14",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00811166/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1134587.14,
+    "n_expenditures": 13,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   },
+   {
+    "committee_id": "C00448696",
+    "name": "SENATE CONSERVATIVES FUND",
+    "amount": 418106.52,
+    "n_expenditures": 125,
+    "first_available_at": "2024-06-14",
+    "last_available_at": "2024-11-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
+   },
+   {
+    "committee_id": "C00881482",
+    "name": "1889 PAC",
+    "amount": 295286.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-07-07",
+    "last_available_at": "2024-08-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00881482/?cycle=2024"
+   },
+   {
+    "committee_id": "C00817122",
+    "name": "GOA VICTORY FUND",
+    "amount": 293868.69,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-22",
+    "last_available_at": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00817122/?cycle=2024"
+   },
+   {
+    "committee_id": "C00760124",
+    "name": "NATIONAL VICTORY ACTION FUND",
+    "amount": 250000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00760124/?cycle=2024"
+   },
+   {
+    "committee_id": "C00877787",
+    "name": "SAVE OUR COUNTRY",
+    "amount": 250000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-15",
+    "last_available_at": "2024-06-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00877787/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571703",
+    "name": "SLF PAC",
+    "amount": 230094.39,
+    "n_expenditures": 10,
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-08-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00571703/?cycle=2024"
+   }
+  ],
+  "oppose_total": 64243656.85,
+  "oppose_n_committees": 16,
+  "top_oppose": [
+   {
+    "committee_id": "C00849729",
+    "name": "LAST BEST PLACE PAC",
+    "amount": 32027579.78,
+    "n_expenditures": 91,
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00849729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865444",
+    "name": "WINSENATE",
+    "amount": 23414081.77,
+    "n_expenditures": 33,
+    "first_available_at": "2024-07-27",
+    "last_available_at": "2024-11-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00865444/?cycle=2024"
+   },
+   {
+    "committee_id": "C00042366",
+    "name": "DSCC",
+    "amount": 5551996.26,
+    "n_expenditures": 38,
+    "first_available_at": "2024-08-09",
+    "last_available_at": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00042366/?cycle=2024"
+   },
+   {
+    "committee_id": "C00573261",
+    "name": "END CITIZENS UNITED",
+    "amount": 500000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-06-27",
+    "last_available_at": "2024-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00573261/?cycle=2024"
+   },
+   {
+    "committee_id": "C00483883",
+    "name": "RETIRED AMERICANS PAC",
+    "amount": 490116.64,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00483883/?cycle=2024"
+   },
+   {
+    "committee_id": "C00493262",
+    "name": "MONTANA HUNTERS AND ANGLERS LEADERSHIP FUND",
+    "amount": 480957.5,
+    "n_expenditures": 4,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00493262/?cycle=2024"
+   },
+   {
+    "committee_id": "C00734657",
+    "name": "TRUTH AND JUSTICE FUND COMPANY",
+    "amount": 445826.49,
+    "n_expenditures": 5,
+    "first_available_at": "2024-08-27",
+    "last_available_at": "2024-10-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00734657/?cycle=2024"
+   },
+   {
+    "committee_id": "C00418897",
+    "name": "VOTEVETS",
+    "amount": 414904.59,
+    "n_expenditures": 5,
+    "first_available_at": "2024-04-13",
+    "last_available_at": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00418897/?cycle=2024"
+   },
+   {
+    "committee_id": "C00738674",
+    "name": "REPRODUCTIVE FREEDOM FOR ALL FREEDOM FUND",
+    "amount": 337356.88,
+    "n_expenditures": 4,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00738674/?cycle=2024"
+   },
+   {
+    "committee_id": "C00707844",
+    "name": "EDF ACTION VOTES",
+    "amount": 246055.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-08-23",
+    "last_available_at": "2024-08-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

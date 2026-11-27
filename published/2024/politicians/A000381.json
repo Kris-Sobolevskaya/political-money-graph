@@ -1,0 +1,273 @@
+{
+ "schema_version": 1,
+ "bioguide": "A000381",
+ "name": "Yassamin Ansari",
+ "chamber": "house",
+ "state": "AZ",
+ "district": "3",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4AZ03109",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4AZ03109/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00836767",
+   "name": "YASSAMIN ANSARI FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00836767/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2876682.29,
+   "disbursements": 2866271.58,
+   "cash_on_hand_end": 10410.71,
+   "debts_owed": 375000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1976336.45,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 286511.22,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 480209.11,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 3055.83,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 130569.68,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 282263.0,
+  "fec_reported_total": 286511.22,
+  "n_committees": 73,
+  "top": [
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "committee_type": "Q",
+    "connected_organization": "UNITED BROTHERHOOD OF CARPENTERS AND JOINERS OF AMERICA",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-12",
+    "last_date": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001636",
+    "name": "SMART TD PAC",
+    "committee_type": "Q",
+    "connected_organization": "SMART TD",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-09",
+    "last_date": "2024-08-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00001636/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "COMMUNICATIONS WORKERS OF AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-26",
+    "last_date": "2024-10-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "committee_type": "Q",
+    "connected_organization": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-11",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "committee_type": "Q",
+    "connected_organization": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-28",
+    "last_date": "2024-07-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00015933",
+    "name": "PINNACLE WEST CAPITAL CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "PINNACLE WEST CAPITAL CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-08",
+    "last_date": "2024-09-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00015933/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 965 PEF",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-12",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00382028",
+    "name": "IRANIAN AMERICAN POLITICAL ACTION COMMITTEE - PUBLIC AFFAIRS ALLIANCE OF IRANIAN AMERICANS",
+    "committee_type": "Q",
+    "connected_organization": "PUBLIC AFFAIRS ALLIANCE OF IRANIAN AMERICANS",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-03",
+    "last_date": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00382028/?cycle=2024"
+   },
+   {
+    "committee_id": "C00193433",
+    "name": "EMILYS LIST",
+    "committee_type": "Q",
+    "connected_organization": "WOMEN VOTE",
+    "amount": 5488.0,
+    "n_transactions": 11,
+    "first_date": "2024-09-10",
+    "last_date": "2024-09-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00193433/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 2597770.68,
+  "support_n_committees": 5,
+  "top_support": [
+   {
+    "committee_id": "C00848440",
+    "name": "PROTECT PROGRESS",
+    "amount": 1367647.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-07-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00848440/?cycle=2024"
+   },
+   {
+    "committee_id": "C00804823",
+    "name": "MAINSTREAM DEMOCRATS PAC",
+    "amount": 521446.65,
+    "n_expenditures": 3,
+    "first_available_at": "2024-07-24",
+    "last_available_at": "2024-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00804823/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710848",
+    "name": "DMFI PAC",
+    "amount": 465631.5,
+    "n_expenditures": 7,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-10-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00710848/?cycle=2024"
+   },
+   {
+    "committee_id": "C00732172",
+    "name": "SAVE AMERICA FUND",
+    "amount": 231735.78,
+    "n_expenditures": 6,
+    "first_available_at": "2024-06-16",
+    "last_available_at": "2024-07-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00732172/?cycle=2024"
+   },
+   {
+    "committee_id": "C00826800",
+    "name": "PROFESSIONAL FIREFIGHTERS FOR ARIZONA",
+    "amount": 11309.75,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-14",
+    "last_available_at": "2024-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00826800/?cycle=2024"
+   }
+  ],
+  "oppose_total": 117062.14,
+  "oppose_n_committees": 3,
+  "top_oppose": [
+   {
+    "committee_id": "C00746107",
+    "name": "PROGRESSNOW AZ - FEDERAL",
+    "amount": 49250.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-06-25",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00746107/?cycle=2024"
+   },
+   {
+    "committee_id": "C00606962",
+    "name": "WORKING FAMILIES PARTY PAC",
+    "amount": 37812.14,
+    "n_expenditures": 1,
+    "first_available_at": "2024-07-01",
+    "last_available_at": "2024-07-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00606962/?cycle=2024"
+   },
+   {
+    "committee_id": "C00744185",
+    "name": "NUESTRO PAC",
+    "amount": 30000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-27",
+    "last_available_at": "2024-07-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00744185/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

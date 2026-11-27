@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "S001220",
+ "name": "Dale W. Strong",
+ "chamber": "house",
+ "state": "AL",
+ "district": "5",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H2AL05102",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H2AL05102/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00774281",
+   "name": "DALE STRONG FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00774281/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1301231.26,
+   "disbursements": 691299.16,
+   "cash_on_hand_end": 628977.42,
+   "debts_owed": 240000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 654265.43,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 575750.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 66363.69,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4852.14,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 565725.0,
+  "fec_reported_total": 575750.0,
+  "n_committees": 155,
+  "top": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-22",
+    "last_date": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077305",
+    "name": "ALABAMA POWER CO EMPLOYEES FEDERAL POLITICAL ACTION CMTE (APC EMPLOYEES FEDERAL PAC)",
+    "committee_type": "Q",
+    "connected_organization": "ALABAMA POWER COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-10",
+    "last_date": "2023-07-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00077305/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NORTHROP GRUMMAN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-16",
+    "last_date": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00094573",
+    "name": "ELECT - THE PAC OF THE ALABAMA FARMERS FEDERATION",
+    "committee_type": "Q",
+    "connected_organization": "ALABAMA FARMERS FEDERATION *",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-24",
+    "last_date": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00094573/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "committee_type": "Q",
+    "connected_organization": "HONEYWELL INTERNATIONAL INC.",
+    "amount": 10000.0,
+    "n_transactions": 9,
+    "first_date": "2023-04-18",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00097568",
+    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "RTX CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 9,
+    "first_date": "2023-03-09",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00097568/?cycle=2024"
+   },
+   {
+    "committee_id": "C00100321",
+    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+    "committee_type": "Q",
+    "connected_organization": "L3HARRIS TECHNOLOGIES, INC.",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-03-30",
+    "last_date": "2023-12-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00100321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00116020",
+    "name": "VULCAN MATERIALS COMPANY POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "VULCAN MATERIALS COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-09",
+    "last_date": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00116020/?cycle=2024"
+   },
+   {
+    "committee_id": "C00142711",
+    "name": "THE BOEING COMPANY PAC",
+    "committee_type": "Q",
+    "connected_organization": "THE BOEING COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 10,
+    "first_date": "2023-04-28",
+    "last_date": "2024-06-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00142711/?cycle=2024"
+   },
+   {
+    "committee_id": "C00160630",
+    "name": "DRUMMOND COMPANY, INC. POLITICAL ACTION COMMITTEE (DPAC)",
+    "committee_type": "Q",
+    "connected_organization": "DRUMMOND COMPANY, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2024-06-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00160630/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

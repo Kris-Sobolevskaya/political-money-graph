@@ -1,0 +1,199 @@
+{
+ "schema_version": 1,
+ "bioguide": "M001234",
+ "name": "Kelly Morrison",
+ "chamber": "house",
+ "state": "MN",
+ "district": "3",
+ "party": "Democrat",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H4MN03118",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H4MN03118/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00856062",
+   "name": "MORRISON FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00856062/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 2263653.66,
+   "disbursements": 2238265.11,
+   "cash_on_hand_end": 25388.55,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1926943.45,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 284600.01,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 21600.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 23933.88,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 6576.32,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 273554.0,
+  "fec_reported_total": 284600.01,
+  "n_committees": 68,
+  "top": [
+   {
+    "committee_id": "C00000422",
+    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN MEDICAL ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-29",
+    "last_date": "2024-08-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-24",
+    "last_date": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00255752",
+    "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-12",
+    "last_date": "2024-08-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00255752/?cycle=2024"
+   },
+   {
+    "committee_id": "C00364158",
+    "name": "AMERICAN COLLEGE OF OB-GYNS PAC (OB-GYN PAC)",
+    "committee_type": "Q",
+    "connected_organization": "THE AMERICAN COLLEGE OF OB-GYNS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-11",
+    "last_date": "2024-03-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00364158/?cycle=2024"
+   },
+   {
+    "committee_id": "C00416131",
+    "name": "MIDWEST VALUES PAC",
+    "committee_type": "Q",
+    "connected_organization": "AFS PAC",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-03",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00416131/?cycle=2024"
+   },
+   {
+    "committee_id": "C00431874",
+    "name": "FOLLOW THE NORTH STAR FUND",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00431874/?cycle=2024"
+   },
+   {
+    "committee_id": "C00685297",
+    "name": "ELECT DEMOCRATIC WOMEN",
+    "committee_type": "Q",
+    "connected_organization": "PRO-CHOICE WOMEN",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-12",
+    "last_date": "2024-11-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692111",
+    "name": "VELVET HAMMER PAC",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-27",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00692111/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-24",
+    "last_date": "2024-08-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00633248",
+    "name": "314 ACTION FUND",
+    "committee_type": "W",
+    "connected_organization": "314 ACTION VICTORY FUND",
+    "amount": 7000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-28",
+    "last_date": "2024-09-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00633248/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 1310.8,
+  "support_total": 0,
+  "support_n_committees": 0,
+  "top_support": [],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

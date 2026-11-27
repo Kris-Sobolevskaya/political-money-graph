@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "bioguide": "S000929",
+ "name": "Victoria Spartz",
+ "chamber": "house",
+ "state": "IN",
+ "district": "5",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0IN05326",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0IN05326/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00737767",
+   "name": "VICTORIA SPARTZ FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00737767/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 1982203.38,
+   "disbursements": 3300531.66,
+   "cash_on_hand_end": 258050.18,
+   "debts_owed": 700000.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 999237.28,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 196150.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 3300.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 701500.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 59015.51,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 23000.59,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 190324.0,
+  "fec_reported_total": 199450.0,
+  "n_committees": 64,
+  "top": [
+   {
+    "committee_id": "C00077321",
+    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-29",
+    "last_date": "2024-10-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "SCALISE LEADERSHIP FUND",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-20",
+    "last_date": "2024-04-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00563429",
+    "name": "MAKING A SENSIBLE SHIFT IN ELECTIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "THOMAS H MASSIE",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-06",
+    "last_date": "2024-05-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00563429/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692327",
+    "name": "LETS GET TO WORK PAC",
+    "committee_type": "Q",
+    "connected_organization": "SCOTT",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-25",
+    "last_date": "2024-03-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00692327/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": null,
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-20",
+    "last_date": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00497594",
+    "name": "DEFENDING AMERICA'S VALUES EVERYWHERE PAC",
+    "committee_type": "Q",
+    "connected_organization": "SCHWEIKERT VICTORY COMMITTEE",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00497594/?cycle=2024"
+   },
+   {
+    "committee_id": "C00769695",
+    "name": "FREEDOM FORCE PAC",
+    "committee_type": "N",
+    "connected_organization": "SALAZAR",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00769695/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-20",
+    "last_date": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00142851",
+    "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 150 POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 150",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-09",
+    "last_date": "2024-04-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00142851/?cycle=2024"
+   },
+   {
+    "committee_id": "C00327189",
+    "name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
+    "committee_type": "W",
+    "connected_organization": "MCMORRIS RODGERS WIN THE FUTURE FUND",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00327189/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 161488.43,
+  "support_total": 10000.0,
+  "support_n_committees": 1,
+  "top_support": [
+   {
+    "committee_id": "C00657866",
+    "name": "PROTECT FREEDOM POLITICAL ACTION COMMITTEE",
+    "amount": 10000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00657866/?cycle=2024"
+   }
+  ],
+  "oppose_total": 75000.0,
+  "oppose_n_committees": 1,
+  "top_oppose": [
+   {
+    "committee_id": "C00872838",
+    "name": "PRINCIPLED LEADERS PAC",
+    "amount": 75000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-03",
+    "last_available_at": "2024-05-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00872838/?cycle=2024"
+   }
+  ]
+ },
+ "other_campaigns": []
+}

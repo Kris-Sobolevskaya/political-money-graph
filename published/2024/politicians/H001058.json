@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "bioguide": "H001058",
+ "name": "Bill Huizenga",
+ "chamber": "house",
+ "state": "MI",
+ "district": "4",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H0MI02094",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H0MI02094/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00459297",
+   "name": "HUIZENGA FOR CONGRESS",
+   "fec_url": "https://www.fec.gov/data/committee/C00459297/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 3128825.74,
+   "disbursements": 3121254.39,
+   "cash_on_hand_end": 109039.96,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1270050.63,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 1577377.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 276446.98,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4951.13,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 1561897.0,
+  "fec_reported_total": 1577377.0,
+  "n_committees": 304,
+  "top": [
+   {
+    "committee_id": "C00782631",
+    "name": "WESTERN MICHIGAN VICTORY FUND",
+    "committee_type": "N",
+    "connected_organization": "NONE",
+    "amount": 21300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00782631/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039552",
+    "name": "KELLANOVA POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "KELLANOVA",
+    "amount": 15000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-22",
+    "last_date": "2024-11-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00039552/?cycle=2024"
+   },
+   {
+    "committee_id": "C00313700",
+    "name": "TRANSUNION POLITICAL ACTION COMMITTEE (TU PAC)",
+    "committee_type": "Q",
+    "connected_organization": "TRANSUNION",
+    "amount": 15000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-14",
+    "last_date": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00313700/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034785",
+    "name": "ACPAC ACA INTERNATIONAL POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "ACA INTERNATIONAL",
+    "amount": 11500.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-15",
+    "last_date": "2024-12-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00034785/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-12",
+    "last_date": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-01",
+    "last_date": "2024-07-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "committee_type": "Q",
+    "connected_organization": "AMERICAN BANKERS ASSOCIATION (ABA)",
+    "amount": 10000.0,
+    "n_transactions": 7,
+    "first_date": "2023-03-01",
+    "last_date": "2024-09-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "committee_type": "Q",
+    "connected_organization": "MORTGAGE BANKERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-29",
+    "last_date": "2023-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "committee_type": "Q",
+    "connected_organization": "AMERICA'S CREDIT UNIONS",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-13",
+    "last_date": "2023-06-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008474",
+    "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
+    "committee_type": "Q",
+    "connected_organization": "CITIGROUP INC.",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-24",
+    "last_date": "2024-04-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00008474/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 122378.5,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00836221",
+    "name": "DEFEND AMERICAN JOBS",
+    "amount": 107352.9,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00836221/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "amount": 13667.5,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-07-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00053553",
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
+    "amount": 1358.1,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00053553/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}

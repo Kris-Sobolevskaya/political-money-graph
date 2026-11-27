@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "bioguide": "R000609",
+ "name": "John H. Rutherford",
+ "chamber": "house",
+ "state": "FL",
+ "district": "5",
+ "party": "Republican",
+ "cycle": 2024,
+ "campaign": {
+  "candidate_id": "H6FL04105",
+  "office": "H",
+  "fec_url": "https://www.fec.gov/data/candidate/H6FL04105/?cycle=2024",
+  "coverage_end_date": "2024-12-31",
+  "principal_committee": {
+   "id": "C00615294",
+   "name": "CITIZENS FOR JOHN RUTHERFORD",
+   "fec_url": "https://www.fec.gov/data/committee/C00615294/?cycle=2024"
+  },
+  "totals": {
+   "receipts": 897299.59,
+   "disbursements": 965252.11,
+   "cash_on_hand_end": 177669.65,
+   "debts_owed": 0.0
+  },
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 241077.12,
+    "fec_fields": [
+     "TTL_INDIV_CONTRIB"
+    ]
+   },
+   {
+    "key": "committees",
+    "amount": 588800.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "party",
+    "amount": 0.0,
+    "fec_fields": [
+     "POL_PTY_CONTRIB"
+    ]
+   },
+   {
+    "key": "candidate",
+    "amount": 0.0,
+    "fec_fields": [
+     "CAND_CONTRIB",
+     "CAND_LOANS"
+    ]
+   },
+   {
+    "key": "own_committees",
+    "amount": 66132.45,
+    "fec_fields": [
+     "TRANS_FROM_AUTH"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1290.02,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true
+ },
+ "committee_contributions": {
+  "itemized_total": 593500.0,
+  "fec_reported_total": 588800.0,
+  "n_committees": 169,
+  "top": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL ASSOCIATION OF REALTORS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-24",
+    "last_date": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-29",
+    "last_date": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075341",
+    "name": "MOTOROLA SOLUTIONS, INC. POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "MOTOROLA SOLUTIONS, INC.",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-29",
+    "last_date": "2024-02-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00075341/?cycle=2024"
+   },
+   {
+    "committee_id": "C00078451",
+    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL DYNAMICS CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 9,
+    "first_date": "2023-02-22",
+    "last_date": "2024-10-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00078451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00079681",
+    "name": "NATIONAL PROPANE GAS ASSOCIATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NATIONAL PROPANE GAS ASSOCIATION",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-25",
+    "last_date": "2024-01-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00079681/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "committee_type": "Q",
+    "connected_organization": "NORTHROP GRUMMAN CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-01-30",
+    "last_date": "2024-05-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00097568",
+    "name": "EMPLOYEES OF RTX CORPORATION POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "RTX CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-03-22",
+    "last_date": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00097568/?cycle=2024"
+   },
+   {
+    "committee_id": "C00142711",
+    "name": "THE BOEING COMPANY PAC",
+    "committee_type": "Q",
+    "connected_organization": "THE BOEING COMPANY",
+    "amount": 10000.0,
+    "n_transactions": 8,
+    "first_date": "2023-01-31",
+    "last_date": "2024-02-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00142711/?cycle=2024"
+   },
+   {
+    "committee_id": "C00163832",
+    "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+    "committee_type": "Q",
+    "connected_organization": "CSX CORPORATION",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-07-28",
+    "last_date": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00163832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00215285",
+    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
+    "committee_type": "Q",
+    "connected_organization": "GENERAL ATOMICS",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-15",
+    "last_date": "2024-03-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00215285/?cycle=2024"
+   }
+  ]
+ },
+ "outside_spending": {
+  "excluded_unreconciled_total": 0,
+  "support_total": 90807.63,
+  "support_n_committees": 3,
+  "top_support": [
+   {
+    "committee_id": "C00773390",
+    "name": "SUPPORT AMERICA'S POLICE PAC",
+    "amount": 52598.05,
+    "n_expenditures": 172,
+    "first_available_at": "2023-02-02",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00773390/?cycle=2024"
+   },
+   {
+    "committee_id": "C00809467",
+    "name": "AMERICAN POLICE AND TROOPERS COALITION PAC",
+    "amount": 22812.21,
+    "n_expenditures": 239,
+    "first_available_at": "2023-03-30",
+    "last_available_at": "2024-08-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00809467/?cycle=2024"
+   },
+   {
+    "committee_id": "C00774323",
+    "name": "POLICE AND TROOPER SUPPORT PAC",
+    "amount": 15397.37,
+    "n_expenditures": 51,
+    "first_available_at": "2024-06-27",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00774323/?cycle=2024"
+   }
+  ],
+  "oppose_total": 0,
+  "oppose_n_committees": 0,
+  "top_oppose": []
+ },
+ "other_campaigns": []
+}
