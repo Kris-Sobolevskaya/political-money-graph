@@ -286,4 +286,6 @@ def write(parquet_dir, cycle, out_dir, unresolved=()):
 
 
 def _dump(path, value):
-    path.write_text(json.dumps(value, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    # newline="\n" keeps the bytes identical on Windows and Linux.
+    path.write_text(json.dumps(value, indent=1, ensure_ascii=False) + "\n", encoding="utf-8",
+                    newline="\n")
