@@ -2,6 +2,8 @@
 
 Working title. Check the name and domain for availability before committing.
 
+Current state and the changes made for the first version (no dbt, no separate API or search server) are in [docs/STATUS.md](docs/STATUS.md).
+
 An open-source, auto-updating public site that shows how U.S. federal politicians connect to donors, PACs, super PACs, and lobbyists, built only from public government filings.
 
 Status of facts: source details below come from prior knowledge and have not been checked live. Items marked **VERIFY** must be confirmed before they are relied on (Section 17 lists them all).

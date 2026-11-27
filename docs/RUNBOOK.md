@@ -20,6 +20,7 @@ uv run python -m pipeline.run all
 | `filings` | Fetches FEC receipt dates through the API (needs `FEC_API_KEY`; slow). | Yes (cached) |
 | `registries` | Downloads the GLEIF company-ID golden copy (0.5 GB, about 5 GB unzipped for a few minutes) and the IRS exempt-organization files (0.3 GB), and stages name lists to `raw/parquet/registry_*.parquet`. About 8 minutes in the 2026-11-11 run. Run it again to refresh them. | Yes |
 | `resolve` | Employer table per cycle (fetches the SEC company list, and the registries if missing), then donor clusters for each `--state` you list (repeat `--state`; all 60 states and territories took about 6 minutes for 2024). States with fewer than 100 donor records are left unmerged. | Yes |
+| `publish` | Writes the website's JSON files to `published/<cycle>/` (committed; see [published-data.md](published-data.md)). Run after `build` and `check`. | Yes |
 | `clean` | Deletes downloaded zips and CSVs; keeps Parquet outputs and the filings cache. | Yes |
 
 ## Before you run
