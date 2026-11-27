@@ -1,4 +1,4 @@
-.PHONY: setup test refresh check clean
+.PHONY: setup test refresh check publish clean
 
 setup:
 	uv sync
@@ -13,6 +13,9 @@ refresh:
 
 check:
 	uv run python -m pipeline.run check
+
+publish:
+	uv run python -m pipeline.run publish --cycle 2024
 
 clean:
 	uv run python -m pipeline.run clean

@@ -12,6 +12,7 @@ import duckdb
 
 from pipeline import checks, config, core, edges, transfers
 from pipeline.extract import fec, filings, legislators, registries
+from pipeline.publish import politicians
 from pipeline.resolution import donors, employers
 
 RAW = config.ROOT / "raw"
@@ -21,6 +22,7 @@ PARQUET = RAW / "parquet"
 REGISTRIES_RAW = RAW / "registries"
 GLEIF_PARQUET = PARQUET / "registry_gleif.parquet"
 IRS_PARQUET = PARQUET / "registry_irs.parquet"
+PUBLISHED = config.ROOT / "published"
 DEFAULT_CYCLES = (2020, 2022, 2024, 2026)
 
 
@@ -138,6 +140,15 @@ def resolve(cycles, states):
             log(f"donor clusters written for {cycle} {state}")
 
 
+def publish(cycles):
+    """Write the website's per-member JSON files to published/ (see docs/published-data.md)."""
+    _, unresolved = core.build(PARQUET)
+    for cycle in cycles:
+        meta = politicians.write(PARQUET, cycle, PUBLISHED, unresolved)
+        log(f"published {meta['n_members']} members for {cycle} "
+            f"({meta['n_with_campaign']} with a {cycle} campaign summary)")
+
+
 def clean():
     """Delete downloaded zips and CSVs (Parquet outputs and the filings cache are kept)."""
     for pattern in ("*.zip", "*.csv", "*.part"):
@@ -153,14 +164,17 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument(
         "step", choices=[
-            "fetch", "stage", "build", "check", "filings", "registries", "resolve", "clean", "all",
+            "fetch", "stage", "build", "check", "filings", "registries", "resolve", "publish",
+            "clean", "all",
         ]
     )
     parser.add_argument("--state", action="append", help="repeatable; required for resolve")
     parser.add_argument("--cycle", type=int, action="append", help="repeatable; default 2020-2026")
     args = parser.parse_args(argv)
     cycles = tuple(args.cycle or DEFAULT_CYCLES)
-    steps = {"fetch": fetch, "stage": stage, "build": build, "filings": filing_dates}
+    steps = {
+        "fetch": fetch, "stage": stage, "build": build, "filings": filing_dates, "publish": publish,
+    }
     if args.step == "all":
         for name in ("fetch", "stage", "filings", "build"):
             steps[name](cycles)
