@@ -10,15 +10,19 @@ import duckdb
 # FEC's pas2 file is a strict subset of oth (same SUB_ID values), so oth is the single source of
 # transfers; pas2 only supplies the recipient candidate ID. Only the paying committee's outgoing
 # records count; the recipient's matching incoming records (18K, 18G) are not summed.
+# Rows are kept per filing so each carries the filing's FEC receipt date (available_at).
 TRANSFER_SQL = """
 COPY (
     SELECT o.CMTE_ID AS src_committee_id, o.OTHER_ID AS dst_committee_id,
            p.CAND_ID AS dst_candidate_id, o.TRANSACTION_TP AS subtype,
+           o.FILE_NUM AS file_num, f.receipt_date AS available_at,
+           f.most_recent AS filing_is_latest_version,
            sum(try_cast(o.TRANSACTION_AMT AS DOUBLE)) AS amount, count(*) AS n_transactions,
            min(try_strptime(o.TRANSACTION_DT, '%m%d%Y')) AS first_event_date,
            max(try_strptime(o.TRANSACTION_DT, '%m%d%Y')) AS last_event_date
     FROM read_parquet('{oth}') o
     LEFT JOIN read_parquet('{pas2}') p USING (SUB_ID)
+    LEFT JOIN read_parquet('{filings}') f ON f.file_number = try_cast(o.FILE_NUM AS BIGINT)
     WHERE o.TRANSACTION_TP IN ('24K', '24G') AND o.MEMO_CD IS NULL
     GROUP BY ALL
 ) TO '{out}' (FORMAT parquet, COMPRESSION zstd)
@@ -70,12 +74,14 @@ COPY (
 """
 
 
-def committee_transfer_edges(oth_parquet, pas2_parquet, out_path):
-    """Write outgoing transfers (types 24K and 24G), with the recipient candidate ID when known."""
+def committee_transfer_edges(oth_parquet, pas2_parquet, filings_parquet, out_path):
+    """Write outgoing transfers (types 24K and 24G) per filing, with the recipient candidate ID
+    when known and the filing's receipt date."""
     duckdb.connect().execute(
         TRANSFER_SQL.format(
             oth=Path(oth_parquet).as_posix(),
             pas2=Path(pas2_parquet).as_posix(),
+            filings=Path(filings_parquet).as_posix(),
             out=Path(out_path).as_posix(),
         )
     )

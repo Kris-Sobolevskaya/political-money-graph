@@ -12,7 +12,7 @@ import duckdb
 
 from pipeline import checks, config, core, edges, transfers
 from pipeline.extract import fec, filings, legislators, registries
-from pipeline.publish import politicians
+from pipeline.publish import committees, politicians
 from pipeline.resolution import donors, employers
 
 RAW = config.ROOT / "raw"
@@ -63,6 +63,7 @@ def build(cycles):
         transfers.committee_transfer_edges(
             PARQUET / f"fec_oth_{cycle}.parquet",
             PARQUET / f"fec_pas2_{cycle}.parquet",
+            PARQUET / f"filings_{cycle}.parquet",
             PARQUET / f"edges_committee_transfers_{cycle}.parquet",
         )
         transfers.independent_expenditures(
@@ -144,9 +145,11 @@ def publish(cycles):
     """Write the website's per-member JSON files to published/ (see docs/published-data.md)."""
     _, unresolved = core.build(PARQUET)
     for cycle in cycles:
-        meta = politicians.write(PARQUET, cycle, PUBLISHED, unresolved)
+        records, meta = politicians.write(PARQUET, cycle, PUBLISHED, unresolved)
+        n_committees = committees.write(PARQUET, cycle, PUBLISHED, records)
         log(f"published {meta['n_members']} members for {cycle} "
-            f"({meta['n_with_campaign']} with a {cycle} campaign summary)")
+            f"({meta['n_with_campaign']} with a {cycle} campaign summary) "
+            f"and {n_committees} committees")
 
 
 def clean():
