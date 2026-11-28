@@ -2,7 +2,7 @@ import json
 
 import duckdb
 
-from pipeline.publish import politicians
+from pipeline.publish import committees, politicians
 
 
 def _table(con, path, sql):
@@ -29,12 +29,19 @@ def _fixture(p):
         t(bioguide, is_current, cand_id, cycle, office, principal_committee_id)""")
     _table(con, p / "core_committee.parquet", """
         SELECT * FROM (VALUES
-          ('CA1', 'ANN FOR SENATE', 'S', NULL),
-          ('C1', 'WIDGET WORKERS PAC', 'Q', 'WIDGET WORKERS UNION'),
-          ('C2', 'STATE PARTY', 'Y', NULL),
-          ('C3', 'FRIENDS OF ANN', 'O', NULL),
-          ('C4', 'AGAINST ANN', 'O', NULL))
-        t(committee_id, name, committee_type, connected_org_name)""")
+          ('CA1', 'ANN FOR SENATE', 'S', 'P', NULL, NULL),
+          ('C1', 'WIDGET WORKERS PAC', 'Q', 'U', 'L', 'WIDGET WORKERS UNION'),
+          ('C2', 'STATE PARTY', 'Y', 'U', NULL, 'NONE'),
+          ('C3', 'FRIENDS OF ANN', 'O', 'U', NULL, NULL),
+          ('C4', 'AGAINST ANN', 'O', 'U', NULL, NULL),
+          ('C5', 'JOKE PAC', 'O', 'U', NULL, NULL),
+          ('C6', 'WIDGET LOCAL 7 PAC', 'Q', 'U', 'L', 'WIDGET WORKERS LOCAL 7'))
+        t(committee_id, name, committee_type, designation, org_type, connected_org_name)""")
+    _table(con, p / "fec_webk_2024.parquet", """
+        SELECT * FROM (VALUES
+          ('C1', '500', '300', '50', '100', '450', '400', '0', '50', '0', '12/31/2024'))
+        t(CMTE_ID, TTL_RECEIPTS, INDV_CONTRIB, OTHER_POL_CMTE_CONTRIB, TRANS_FROM_AFF, TTL_DISB,
+          CONTRIB_TO_OTHER_CMTE, IND_EXP, COH_COP, DEBTS_OWED_BY, CVG_END_DT)""")
     _table(con, p / "fec_webl_2024.parquet", """
         SELECT * FROM (VALUES
           ('S1', '1000', '600', '100', '50', '20', '30', '100', '800', '200', '0', '12/31/2024'),
@@ -45,14 +52,18 @@ def _fixture(p):
           CAND_CONTRIB, CAND_LOANS, TRANS_FROM_AUTH, TTL_DISB, COH_COP, DEBTS_OWED_BY,
           CVG_END_DT)""")
     _table(con, p / "edges_committee_transfers_2024.parquet", """
-        SELECT src AS src_committee_id, cand AS dst_candidate_id, sub AS subtype, amt AS amount,
-               n AS n_transactions, d1::DATE AS first_event_date, d2::DATE AS last_event_date
+        SELECT src AS src_committee_id, dst AS dst_committee_id, cand AS dst_candidate_id,
+               sub AS subtype, amt AS amount, n AS n_transactions,
+               d1::DATE AS first_event_date, d2::DATE AS last_event_date,
+               av::TIMESTAMP AS available_at
         FROM (VALUES
-          ('C1', 'S1', '24K', 100.0, 2, '2024-01-02', '2024-03-04'),
-          ('C2', 'S1', '24K', 300.0, 1, '2024-05-06', '2024-05-06'),
-          ('C1', 'S1', '24G', 999.0, 1, '2024-05-06', '2024-05-06'),
-          ('C1', 'H9', '24K', 50.0, 1, '2024-05-06', '2024-05-06'))
-        t(src, cand, sub, amt, n, d1, d2)""")
+          ('C1', 'CA1', 'S1', '24K', 60.0, 1, '2024-01-02', '2024-01-02', '2024-04-15'),
+          ('C1', 'CA1', 'S1', '24K', 40.0, 1, '2024-03-04', '2024-03-04', '2024-07-15'),
+          ('C2', 'CA1', 'S1', '24K', 300.0, 1, '2024-05-06', '2024-05-06', '2024-07-15'),
+          ('C1', 'C2', NULL, '24G', 999.0, 1, '2024-05-06', '2024-05-06', '2024-07-15'),
+          ('C6', 'C1', NULL, '24G', 80.0, 1, '2024-02-01', '2024-02-01', '2024-04-15'),
+          ('C1', 'CH9', 'H9', '24K', 50.0, 1, '2024-05-06', '2024-05-06', '2024-07-15'))
+        t(src, dst, cand, sub, amt, n, d1, d2, av)""")
     _table(con, p / "independent_expenditures_2024.parquet", """
         SELECT cand AS candidate_id, so AS support_oppose, sp AS spender_committee_id,
                q AS quality_flag, amt AS amount, d::TIMESTAMP AS available_at,
@@ -88,6 +99,9 @@ def test_member_records_show_the_arithmetic_and_keep_gaps_visible(tmp_path):
         400, 150, 2)
     assert [g["committee_id"] for g in gifts["top"]] == ["C2", "C1"]  # 24G transfers excluded
     assert gifts["top"][1]["connected_organization"] == "WIDGET WORKERS UNION"
+    # Both dates: when the gifts were made and when their filings reached the FEC.
+    assert (gifts["top"][1]["first_date"], gifts["top"][1]["first_available_at"],
+            gifts["top"][1]["last_available_at"]) == ("2024-01-02", "2024-04-15", "2024-07-15")
 
     outside = ann["outside_spending"]
     assert (outside["support_total"], outside["oppose_total"]) == (500, 200)  # superseded dropped
@@ -107,10 +121,13 @@ def test_member_records_show_the_arithmetic_and_keep_gaps_visible(tmp_path):
 def test_write_is_repeatable_and_holds_no_donor_level_fields(tmp_path):
     _fixture(tmp_path)
     out = tmp_path / "published"
-    politicians.write(tmp_path, 2024, out)
-    first = {f: f.read_bytes() for f in out.rglob("*.json")}
-    politicians.write(tmp_path, 2024, out)
-    assert {f: f.read_bytes() for f in out.rglob("*.json")} == first
+    runs = []
+    for _ in range(2):
+        records, _meta = politicians.write(tmp_path, 2024, out)
+        committees.write(tmp_path, 2024, out, records)
+        runs.append({f: f.read_bytes() for f in out.rglob("*.json")})
+    first = runs[0]
+    assert runs[1] == first
     assert len(list((out / "2024" / "politicians").glob("*.json"))) == 3
 
     index = json.loads((out / "2024" / "index.json").read_text(encoding="utf-8"))
@@ -118,3 +135,45 @@ def test_write_is_repeatable_and_holds_no_donor_level_fields(tmp_path):
     text = " ".join(b.decode("utf-8") for b in first.values()).lower()
     for field in ("contributor", "employer", "occupation", "zip_code", "address"):
         assert field not in text
+
+
+def test_committee_overviews_show_registration_money_and_links_to_members(tmp_path):
+    _fixture(tmp_path)
+    pols, _ = politicians.build(tmp_path, 2024)
+    cmtes, index = committees.build(tmp_path, 2024, pols)
+    by_id = {c["committee_id"]: c for c in cmtes}
+
+    # Only committees that gave to or spent on a sitting member's main campaign; C6 only paid
+    # another PAC, and the gift to H9 is not a sitting member's.
+    assert sorted(by_id) == ["C1", "C2", "C3", "C4", "C5"]
+
+    pac = by_id["C1"]
+    assert pac["registration"] == {
+        "committee_type": {"code": "Q", "label": "PAC - qualified"},
+        "designation": {"code": "U", "label": "Unauthorized"},
+        "organization_type": {"code": "L", "label": "Labor organization"},
+        "connected_organization": "WIDGET WORKERS UNION",
+    }
+    parts = {p["key"]: p["amount"] for p in pac["finances"]["receipts_breakdown"]}
+    assert parts == {"individuals": 300, "other_committees": 50, "affiliated_committees": 100,
+                     "other": 50}
+    assert sum(parts.values()) == pac["finances"]["receipts"]
+    assert pac["funded_by_committees"]["top"][0]["committee_id"] == "C6"
+    assert pac["funded_by_committees"]["top"][0]["kind"] == "transfer_from_affiliate"
+
+    [ann] = pac["gave_to_members"]["members"]
+    assert (ann["bioguide"], ann["amount"], ann["n_transactions"]) == ("A", 100, 2)
+    assert (ann["first_available_at"], ann["last_available_at"]) == ("2024-04-15", "2024-07-15")
+    # The member page and the committee page agree on the same gift.
+    member_side = next(g for g in pols[0]["committee_contributions"]["top"]
+                       if g["committee_id"] == "C1")
+    assert member_side["amount"] == ann["amount"]
+
+    assert by_id["C2"]["finances"] is None  # no PAC summary row: shown as a gap, not zero
+    assert by_id["C2"]["registration"]["connected_organization"] is None  # filed as NONE
+    outside = by_id["C3"]["outside_spending_on_members"]
+    assert (outside["support_total"], outside["support"][0]["bioguide"]) == (500, "A")
+    joke = by_id["C5"]["outside_spending_on_members"]
+    assert (joke["excluded_unreconciled_total"], joke["support"]) == (1e9, [])
+
+    assert {r["committee_id"]: r["n_members_funded"] for r in index}["C1"] == 1

@@ -182,3 +182,12 @@ Rebuilt `employers_2024.parquet` with the alias file (37 reviewed rows), the SEC
 - Alias rows come from the Wikidata evaluation above; each CIK was confirmed against the SEC submissions API on 2026-11-11 and labeled same company or subsidiary. A subsidiary link means the CIK is the parent filer, not the employer itself.
 - Output sizes: `registry_gleif.parquet` 11.9 MB, `registry_irs.parquet` 53.0 MB, `employers_2024.parquet` 31.2 MB. Every query reads these whole files locally; no per-query cost.
 - The registries step took about 8 minutes (0.5 GB GLEIF download, 5 GB unzipped briefly then deleted, 0.3 GB IRS download).
+
+## Committee overviews and transfer filing dates, 2024 cycle (run 2026-11-28)
+
+- Transfer edges now keep one row per filing with its FEC receipt date. Every one of the 1,392,068 non-memo 24K and 24G rows in `oth` matched a filing in `filings_2024` by file number. The rebuilt edges hold 306,591 rows (186,985 before, at the coarser grain) with the same total, $5,291,138,780, and all four `check` comparisons still pass.
+- Rows from filings later amended (`filing_is_latest_version` false): 148 of 289,908 24K rows, $444,576 of $1,664,686,991 (0.03%). They are counted, as before; deduplicating amended transfer reports is not done.
+- Published committees: 4,411 (gave directly to, or spent on, a sitting member's main 2024 campaign); 101,422 committee-to-member gift links. Files total 34.9 MB as written and about 5.7 MB compressed; the largest is 107 KB.
+- The committee files and the member files agree exactly: gifts $387,110,404 and outside spending $995,804,181.03 from either side.
+- 443 published committees have no row in the PAC and party summary file (`webk`); 427 of them are candidate committees (House 371, Senate 56), which that file does not cover.
+- 79 of 3,968 committees with a summary row gave sitting members more than 105% of their FEC "contributions to other committees" figure; 46 of them report zero there. Together they gave $4,277,700 (1.1% of the $387 million). Not investigated further.

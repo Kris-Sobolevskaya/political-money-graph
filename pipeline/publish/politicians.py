@@ -12,7 +12,7 @@ from pathlib import Path
 
 import duckdb
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 TOP_N = 10
 FEC = "https://www.fec.gov/data"
 
@@ -52,7 +52,8 @@ COMMITTEE_GIFTS_SQL = """
 SELECT t.dst_candidate_id AS cand_id, t.src_committee_id AS committee_id, m.name,
        m.committee_type, m.connected_org_name, sum(t.amount)::DOUBLE AS amount,
        sum(t.n_transactions) AS n_transactions,
-       min(t.first_event_date) AS first_date, max(t.last_event_date) AS last_date
+       min(t.first_event_date) AS first_date, max(t.last_event_date) AS last_date,
+       min(t.available_at) AS first_available_at, max(t.available_at) AS last_available_at
 FROM read_parquet('{p}/edges_committee_transfers_{cycle}.parquet') t
 LEFT JOIN read_parquet('{p}/core_committee.parquet') m ON m.committee_id = t.src_committee_id
 WHERE t.subtype = '24K' AND t.dst_candidate_id IS NOT NULL
@@ -86,6 +87,17 @@ def _date(value):
     if isinstance(value, datetime.date):
         return value.isoformat()
     return datetime.datetime.strptime(value, "%m/%d/%Y").date().isoformat()
+
+
+def _connected_org(value):
+    """The FEC connected-organization field as filed, or None for the filers' placeholders.
+
+    In 2024, 835 linked committees wrote NONE and one wrote "."; both mean no organization.
+    """
+    text = (value or "").strip()
+    if text.upper() == "NONE" or not any(ch.isalpha() for ch in text):
+        return None
+    return text
 
 
 def _rows(con, sql):
@@ -136,11 +148,13 @@ def _gift(row, cycle):
         "committee_id": row["committee_id"],
         "name": row["name"],
         "committee_type": row["committee_type"],
-        "connected_organization": row["connected_org_name"],
+        "connected_organization": _connected_org(row["connected_org_name"]),
         "amount": round(row["amount"], 2),
         "n_transactions": int(row["n_transactions"]),
         "first_date": _date(row["first_date"]),
         "last_date": _date(row["last_date"]),
+        "first_available_at": _date(row["first_available_at"]),
+        "last_available_at": _date(row["last_available_at"]),
         "fec_url": _committee_url(row["committee_id"], cycle),
     }
 
@@ -274,7 +288,10 @@ def _index_entry(r):
 
 
 def write(parquet_dir, cycle, out_dir, unresolved=()):
-    """Write <out>/<cycle>/politicians/<bioguide>.json, index.json and meta.json."""
+    """Write <out>/<cycle>/politicians/<bioguide>.json, index.json and meta.json.
+
+    Returns (politicians, meta) so the committee files can be built from the same records.
+    """
     politicians, meta = build(parquet_dir, cycle, unresolved)
     base = Path(out_dir) / str(cycle)
     (base / "politicians").mkdir(parents=True, exist_ok=True)
@@ -282,7 +299,7 @@ def write(parquet_dir, cycle, out_dir, unresolved=()):
         _dump(base / "politicians" / f"{r['bioguide']}.json", r)
     _dump(base / "index.json", [_index_entry(r) for r in politicians])
     _dump(base / "meta.json", meta)
-    return meta
+    return politicians, meta
 
 
 def _dump(path, value):
