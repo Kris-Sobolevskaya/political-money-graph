@@ -1,6 +1,8 @@
 # Who Funds Congress: Full Plan
 
-Name decided 2026-11-28: Who Funds Congress. Preferred domain `whofundscongress.org`, not yet registered (`.com` is taken). Earlier working title: Open Influence Graph.
+Name decided 2026-11-28: Who Funds Congress. Domain: `whofundscongress.us` (chosen 2026-11-28, unregistered when checked that day; not yet bought). Earlier working title: Open Influence Graph.
+
+Policy-issue links, data agents and the network view: [docs/next-features.md](docs/next-features.md). Agent rules: [AGENTS.md](AGENTS.md).
 
 Current state and the changes made for the first version (no dbt, no separate API or search server) are in [docs/STATUS.md](docs/STATUS.md).
 
@@ -479,7 +481,7 @@ Keep scans targeted: tests use fixtures or a single cycle, not full history.
 | Search alternative | Algolia for Open Source: 200k records free, needs approval above that; the plan's ~1M names exceeds it | $0 if approved |
 | Public mirrors | Hugging Face Datasets (best-effort), Zenodo (yearly DOI snapshots), AWS Open Data sponsorship (apply, about 2 weeks) | $0 |
 | Pipeline | GitHub Actions (free for public repos) | $0 within limits |
-| Domain | `whofundscongress.org` | About $10–15 per year |
+| Domain | `whofundscongress.us` (.us requires a US connection: citizen, resident or US organization) | About $10–15 per year |
 
 Estimated total: roughly a coffee-per-month range to start. Measure actual database size and traffic after the first full load before upgrading plans. Set cost alerts on every paid service.
 
@@ -615,7 +617,7 @@ Near zero. Optional small spends: domain, a few dollars per month of hosting, an
 | Hosting costs rise with traffic | CDN caching, static pages, cost alerts |
 
 ### Decisions needed
-1. Register `whofundscongress.org` (name decided 2026-11-28).
+1. Register `whofundscongress.us` (name and domain chosen 2026-11-28).
 2. Derived-data license: CC0 assumed; confirm (code license is settled as Apache-2.0).
 3. Dollar floor for stored donor edges (set after measuring data size).
 4. Whether Phase 6 (votes and timeline) is in the first public launch or follows it.

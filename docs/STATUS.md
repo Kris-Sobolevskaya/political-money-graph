@@ -20,6 +20,8 @@ Last checked 2026-11-27. The first version covers the 2024 cycle: search plus on
 3. Test the member page with about five people (voters, students, a journalist).
 4. Deploy.
 
+After the first version: policy-issue links, data agents and the network view, designed in [next-features.md](next-features.md). The network view needs no new data; the policy links need the lobbying disclosure data, which waits for approval.
+
 ## Known gaps
 
 - 83 sitting members have no 2024 campaign summary, mostly senators not on the 2024 ballot and members elected after 2024. The FEC file used (`webl`) lists current campaigns only. The FEC all-candidates file (`weball`) would cover their 2024-cycle fundraising; it is not added yet.
@@ -28,7 +30,7 @@ Last checked 2026-11-27. The first version covers the 2024 cycle: search plus on
 
 ## Decisions still open (PLAN.md section 17)
 
-1. Register the domain. The name, Who Funds Congress, was decided on 2026-11-28; `whofundscongress.org` is the preferred domain and was unregistered when checked that day.
+1. Register `whofundscongress.us`. Name and domain chosen on 2026-11-28; the domain was unregistered when checked that day.
 2. Derived-data licence (CC0 assumed).
 3. Dollar floor for stored donor edges.
 4. Who does the legal review before launch.

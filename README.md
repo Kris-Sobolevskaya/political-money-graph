@@ -4,6 +4,8 @@ An open-source, auto-updating site that shows how U.S. federal politicians conne
 
 Formerly called Open Influence Graph; the repo keeps its original name, `political-money-graph`.
 
+Domain: whofundscongress.us (not live yet). Rules for contributors and AI agents: [AGENTS.md](AGENTS.md). Planned next: [docs/next-features.md](docs/next-features.md).
+
 Status: the 2024 data build and the website's data files are done; the website is being designed. See [docs/STATUS.md](docs/STATUS.md) for where things stand and [PLAN.md](PLAN.md) for the full design and roadmap.
 
 ## Refresh the data
