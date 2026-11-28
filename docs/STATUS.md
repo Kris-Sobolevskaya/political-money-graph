@@ -1,6 +1,6 @@
 # Status
 
-Last checked 2026-11-27. The first version covers the 2024 cycle: search plus one page per sitting member (PLAN.md milestones M1 and M2), with the pages served from `published/`.
+Last checked 2026-11-28. The first version covers the 2024 cycle: search, one page per sitting member and one per committee that funded them (PLAN.md milestones M1 and M2), plus the data for a network view, with the pages served from `published/`.
 
 ## Done
 
@@ -10,17 +10,17 @@ Last checked 2026-11-27. The first version covers the 2024 cycle: search plus on
 | 2024 money | Individual contributions, committee transfers, independent expenditures | `pipeline/edges.py`, `pipeline/transfers.py` |
 | Checks against FEC totals, 2024 | All four pass: itemized individual contributions exceed the FEC total for 0 of 403 candidates; independent expenditures ratio 1.008; committee transfers within 5% for 225 of 266 committees; 0 of 49,512,827 contribution rows lack a filing date | `uv run python -m pipeline.run check --cycle 2024` |
 | Donor and employer matching | Built for 2024; not used on the site yet | docs/measurements.md |
-| Website data | 539 member files, index and meta for 2024 | `published/2024/`, docs/published-data.md |
+| Website data | 539 member files, index and meta for 2024; 4,411 committee (PAC) overviews with every committee-to-member link, which also feed the network view | `published/2024/`, docs/published-data.md, docs/measurements.md |
 | UI spec | Pages, states, components and rules for design | docs/ui-spec.md |
 
 ## Next, for the first version
 
-1. Design the screens in docs/ui-spec.md section 8.
+1. Design the screens in docs/ui-spec.md section 8, now including the committee page and the network view.
 2. Build the website in `web/` (Next.js, pages built ahead of time from `published/`).
 3. Test the member page with about five people (voters, students, a journalist).
 4. Deploy.
 
-After the first version: policy-issue links, data agents and the network view, designed in [next-features.md](next-features.md). The network view needs no new data; the policy links need the lobbying disclosure data, which waits for approval.
+After the first version: policy-issue links, funders' stated goals and data agents, designed in [next-features.md](next-features.md). The policy links need the lobbying disclosure data; its API refused a script request on 2026-11-28, so access (a free key, or confirming its terms) comes first.
 
 ## Known gaps
 

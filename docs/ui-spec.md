@@ -29,6 +29,9 @@ This site's twist, which every screen should make visible:
 | Home `/` | Get a reader to a member in one step | Search box, "Browse all members" link, three example questions, freshness line |
 | Browse `/members` | Find by state or chamber | List of 539 members with filters: chamber, state, party; sort by name or total raised |
 | Member `/members/[bioguide]` | Answer "where did their 2024 campaign money come from?" | See section 3 |
+| Committee `/committees/[committee_id]` | Answer "who is this PAC, who funds it, and who does it fund?" | See section 3b |
+| Committees `/committees` | Find a PAC by name or sponsor | List of 4,411 committees from `committees/index.json`: name, type, sponsor, total given to members; sort by amount or name |
+| Network `/members/[bioguide]/network` | See a member's funders and who else they fund | See section 3c |
 | About this data `/about` | Explain scope, rules and limits | What FEC figures cover and do not, counting rules, the FEC notice on reuse of donor details, unmatched members, download links |
 | 404 | Same style | Link back to search |
 
@@ -43,6 +46,20 @@ This site's twist, which every screen should make visible:
 7. Other campaigns this person had in 2024 (for example a House campaign before winning a Senate seat): short list with links.
 8. Footer note: sources, last update, link to About this data.
 
+## 3b. Committee (PAC) page, top to bottom
+
+1. Header: committee name, link to its FEC page.
+2. Who they are, in the FEC's words, from the committee's own registration: committee type (for example "PAC - qualified" or "Independent expenditure-only (Super PACs)"), designation (for example "Leadership PAC" or "Lobbyist/Registrant PAC"), organization type (corporation, labor organization, trade association and so on) and connected organization (the sponsor). One plain-language line under each term explains it. Later layers (what the sponsor lobbies on, a nonprofit's stated mission) go in this block; see next-features.md.
+3. Money in and out: receipts, disbursements, contributions to candidates and committees, outside spending, cash on hand, debts. "Covers activity through {coverage_end_date}."
+4. Where its money came from: the same bar plus table as the member page, with four rows: individuals, other committees, affiliated committees, other. Individual donors are not listed.
+5. Committees that paid it: top 10, with "contribution" or "transfer from an affiliate".
+6. Members of Congress it gave to: every sitting member, sortable by amount or name, with dates and a link to each member page. Link to the network view.
+7. Outside spending on members: support and oppose columns, as on the member page.
+
+## 3c. Network view
+
+Starts from one member, with the committees that gave directly and the groups that spent for or against them around it (about 15 nodes). Selecting a committee adds the other members it gave to. Link width is the amount; node shape and a text label show the type. No party colours; party is a text label. A table of the same links sits beside or below the drawing and is the default on phones and for screen readers. Every link opens the committee page and its FEC source. Data: the member file's top committees and each committee file's `gave_to_members` (docs/published-data.md).
+
 ## 4. States to design
 
 | State | When | How many (2024 data) |
@@ -54,6 +71,11 @@ This site's twist, which every screen should make visible:
 | "Other" above 5% of receipts | Show the "How this is calculated" toggle open by default | 27 |
 | Search with no results | Typo or former member | n/a |
 | Loading and error | Site is static, so only search needs these | n/a |
+| Committee with no FEC summary row | `finances` is null; mostly members' own campaign committees giving to colleagues | 443 of 4,411 committees |
+| Committee with outside spending only | No direct gifts to members | 378 |
+| Committee with no committee funders | `funded_by_committees` empty | 2,472 |
+| Committee with unreconciled outside spending | Show the excluded amount note | 59 |
+| Committee that gave to many members | Long member list; paginate or collapse | up to 415 members |
 
 ## 5. Content that stresses the layout
 
@@ -61,6 +83,8 @@ This site's twist, which every screen should make visible:
 - Member names: up to 30 characters.
 - Money: raised ranges from about $65 thousand to $74 million per member; outside spending on one member reaches about $152 million. Use compact figures in summaries ($2.3M) and full figures in tables ($2,261,035).
 - Number of committees giving to one member: median about 200, highest 695. Only the top 10 are listed; the count is shown.
+
+Committee names reach 178 characters, and connected organizations are free text as filed (some are just a sponsor's surname for leadership PACs).
 
 ## 6. Components
 
@@ -94,6 +118,8 @@ This site's twist, which every screen should make visible:
 2. Member page, "No 2024 summary" state, phone
 3. Home with search open, phone
 4. Browse list with filters, desktop
+5. Committee page, desktop and phone
+6. Network view with its table, desktop
 
 ## 9. Open questions
 

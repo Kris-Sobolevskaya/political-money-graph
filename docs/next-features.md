@@ -1,6 +1,14 @@
 # Next features: policy issues, data agents, network view
 
-Design note, 2026-11-28. Nothing here is built yet. It extends PLAN.md sections 19 (donors to companies) and 20 (statements and votes) and the `/explore` page in section 10, rather than replacing them. Items marked "needs approval" add a data source or a long job and wait for the owner's go-ahead (AGENTS.md).
+Design note, 2026-11-28.
+
+## Decisions (2026-11-28)
+
+- Funders' goals are made as visible as the sources allow, and the site links a funder's policy interests to how the member it funded later voted on related bills, as captioned context ("Shown for context. It does not show cause."). The first version's rule in docs/ui-spec.md section 7 (no money next to votes) holds until the vote data and its review rules exist.
+- No hosted AI model. Data agents are backend maintenance jobs that run with the pipeline. Where a task needs a language model, it uses an open-weight model run locally. Coding agents working on the repo follow AGENTS.md.
+- PAC overviews and the data behind the network view are built (section 3). Lobbying data is not loaded yet (section 1, "Data needed").
+
+Items below that are not marked built are designs. It extends PLAN.md sections 19 (donors to companies) and 20 (statements and votes) and the `/explore` page in section 10, rather than replacing them. Items marked "needs approval" add a data source or a long job and wait for the owner's go-ahead (AGENTS.md).
 
 ## 1. Linking policy issues to funding
 
@@ -39,10 +47,26 @@ Lobbying filings are quarterly. Each figure carries the filing period and the da
 | Congress.gov API, bills of the 118th Congress | Bill policy areas, sponsors | Not measured. Free key from api.data.gov |
 | House and Senate roll-call votes | Votes, later step | Not measured |
 
+### Funders' goals
+
+What each funder says it is and wants, from its own filings, shown on its PAC page:
+
+| Layer | Source | State |
+|---|---|---|
+| What it registered as: committee type, designation (for example leadership PAC, lobbyist PAC), organization type (corporation, labor organization, trade association and so on), connected organization | FEC committee master file | Built |
+| What its sponsor lobbies on: issue codes, bills named, spend per quarter | Senate lobbying disclosures | Needs access (see below) |
+| A nonprofit sponsor's category | IRS exempt-organization file, already downloaded; its category code (NTEE) is in the raw file but not staged yet | Small change, no download |
+| A nonprofit sponsor's stated mission | IRS Form 990 filings | New source; needs approval |
+
+The site quotes these in the funder's own or the government's words and adds no description of its own.
+
+### Access problem found on 2026-11-28
+
+The lobbying disclosure API (lda.senate.gov and lda.gov) answered a plain script request with "Access Denied" from its content network (HTTP 403), before any data. The API documentation says a free key raises the limit; registering for one, or confirming the API's terms for automated access, is the next step. Not tried: sending a browser-like client name, which would sidestep the site's choice.
+
 ### Open questions
 
-1. The UI spec (docs/ui-spec.md section 7) says money is never placed next to a vote, while PLAN.md section 19 allows it as captioned context. Which rule holds for the issue pages?
-2. Is the lobbying issue code the right policy lens for the first version, or should bills' policy areas lead?
+1. Is the lobbying issue code the right policy lens for the first version, or should bills' policy areas lead?
 
 ## 2. Data agents
 
@@ -61,7 +85,7 @@ The "more nuanced" interpretation comes from reviewed records with evidence: bet
 
 ### How they run
 
-At first on demand, from a coding agent session using the specs. A scheduled run on GitHub Actions comes later and needs a model API key stored as a repository secret and a monthly spending cap. PLAN.md section 20 prefers an open-weight model run locally to keep costs at zero. Every record stores the model used, so the choice can change later.
+As backend jobs next to the pipeline (`pipeline.run <agent>`), on demand at first and on the monthly refresh later (docs/RUNBOOK.md). Most need no language model: the check investigator, the match proposer's registry lookups and the neutrality auditor's word and coverage checks are rules and queries. Where a language model is needed (statement proposals, methodology drafts), it is an open-weight model run locally (PLAN.md section 20). No hosted model and no API key. Every record stores what proposed it.
 
 ### Rollout
 
@@ -72,8 +96,8 @@ At first on demand, from a coding agent session using the specs. A scheduled run
 
 ### Open questions
 
-3. Hosted model (cost per run, better quality) or local open-weight model (free, slower)?
-4. Who besides the owner can be a second reviewer?
+2. Who besides the owner can be a second reviewer?
+3. Which local model and hardware, once a task needs one.
 
 ## 3. Network view
 
@@ -92,10 +116,9 @@ Start from one member. Around them: the committees that gave directly (24K trans
 
 ### Build
 
-- The publish step writes a neighbour file per member and per committee (`published/2024/network/`), with the same two dates and source links as the member files. This is a new published file, so docs/published-data.md and the schema version change with it.
-- Drawing library: PLAN.md names Cytoscape.js. Adding it to `web/` needs the owner's approval (AGENTS.md).
+- Built: the publish step writes a committee file for every committee linked to a sitting member (`published/2024/committees/`, docs/published-data.md). Member files hold a member's top committees; committee files hold every member a committee gave to or spent on, with both dates and source links. These two file kinds are the network's links, so no separate network file is needed.
+- To build in `web/`: the view itself, with Cytoscape.js (approved 2026-11-28).
 
 ### Open questions
 
-5. Include outside-spending groups in the first version, or direct committee gifts only?
-6. Size of the per-committee files is not measured yet; measure before choosing whether committees get their own files.
+4. Include outside-spending groups in the first version, or direct committee gifts only?
