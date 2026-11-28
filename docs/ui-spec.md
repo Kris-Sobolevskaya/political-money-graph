@@ -97,7 +97,7 @@ This site's twist, which every screen should make visible:
 
 ## 9. Open questions
 
-1. Project name and domain (PLAN.md section 17).
+1. The site name is Who Funds Congress (decided 2026-11-28). A tagline is still open; "Show the math" was a shortlisted name and could serve.
 2. Should the 83 members without a 2024 summary show their 2024-cycle fundraising from the FEC's all-candidates file (`weball`)? It is a small download, not yet added; see STATUS.md.
 3. Should the page show the 2026 cycle once it is loaded, with a cycle switch?
 

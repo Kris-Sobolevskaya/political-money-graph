@@ -28,7 +28,7 @@ Last checked 2026-11-27. The first version covers the 2024 cycle: search plus on
 
 ## Decisions still open (PLAN.md section 17)
 
-1. Project name and domain.
+1. Register the domain. The name, Who Funds Congress, was decided on 2026-11-28; `whofundscongress.org` is the preferred domain and was unregistered when checked that day.
 2. Derived-data licence (CC0 assumed).
 3. Dollar floor for stored donor edges.
 4. Who does the legal review before launch.

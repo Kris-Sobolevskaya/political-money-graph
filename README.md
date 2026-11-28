@@ -1,6 +1,8 @@
-# Open Influence Graph
+# Who Funds Congress
 
-Working title. An open-source, auto-updating site that shows how U.S. federal politicians connect to donors, PACs, companies, and lobbyists, using only public government filings. Every number links to the filing it came from.
+An open-source, auto-updating site that shows how U.S. federal politicians connect to donors, PACs, companies, and lobbyists, using only public government filings. Every number links to the filing it came from.
+
+Formerly called Open Influence Graph; the repo keeps its original name, `political-money-graph`.
 
 Status: the 2024 data build and the website's data files are done; the website is being designed. See [docs/STATUS.md](docs/STATUS.md) for where things stand and [PLAN.md](PLAN.md) for the full design and roadmap.
 
