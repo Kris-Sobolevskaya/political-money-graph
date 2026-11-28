@@ -1,0 +1,384 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00296640",
+ "name": "REPUBLICAN MAJORITY FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00296640/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "COTTON VICTORY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1367900.87,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 139020.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 298500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 930380.87,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1285670.78,
+  "contributions_to_candidates_and_committees": 553500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 110046.21,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1224874.0,
+  "n_committees": 62,
+  "top": [
+   {
+    "committee_id": "C00774703",
+    "name": "COTTON MAJORITY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 529362.0,
+    "n_transactions": 6,
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2025-01-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00774703/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571018",
+    "name": "COTTON VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 320121.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2025-01-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00571018/?cycle=2024"
+   },
+   {
+    "committee_id": "C00774703",
+    "name": "COTTON MAJORITY COMMITTEE",
+    "kind": "contribution",
+    "amount": 80891.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00774703/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00078451",
+    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-06-16",
+    "last_available_at": "2024-02-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00078451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00089136",
+    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-15",
+    "last_available_at": "2024-07-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00089136/?cycle=2024"
+   },
+   {
+    "committee_id": "C00100321",
+    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00100321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00169821",
+    "name": "TYSON FOODS INC POLITICAL ACTION COMMITTEE (TYPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00169821/?cycle=2024"
+   },
+   {
+    "committee_id": "C00211318",
+    "name": "DELOITTE POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00211318/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 167500.0,
+  "n_members": 23,
+  "members": [
+   {
+    "bioguide": "B001243",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-19",
+    "last_date": "2023-06-28",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   },
+   {
+    "bioguide": "B001299",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-08",
+    "last_date": "2024-02-15",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-03-12"
+   },
+   {
+    "bioguide": "B001321",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-28",
+    "last_date": "2024-05-28",
+    "first_available_at": "2024-06-07",
+    "last_available_at": "2024-06-07"
+   },
+   {
+    "bioguide": "C001053",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-14",
+    "last_date": "2024-05-14",
+    "first_available_at": "2024-06-07",
+    "last_available_at": "2024-06-07"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-24",
+    "last_date": "2024-03-07",
+    "first_available_at": "2024-02-16",
+    "last_available_at": "2024-04-10"
+   },
+   {
+    "bioguide": "H001072",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-16",
+    "last_date": "2024-02-16",
+    "first_available_at": "2024-03-12",
+    "last_available_at": "2024-03-12"
+   },
+   {
+    "bioguide": "H001089",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-07",
+    "last_date": "2024-03-07",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-04-10"
+   },
+   {
+    "bioguide": "H001101",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-10",
+    "last_date": "2024-04-10",
+    "first_available_at": "2024-05-06",
+    "last_available_at": "2024-05-06"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-28",
+    "last_date": "2023-06-28",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-23",
+    "last_date": "2023-05-19",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   },
+   {
+    "bioguide": "W000809",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-07",
+    "last_date": "2023-11-07",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-19",
+    "last_date": "2023-05-19",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   },
+   {
+    "bioguide": "C000059",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-22",
+    "last_date": "2024-04-22",
+    "first_available_at": "2024-05-06",
+    "last_available_at": "2024-05-06"
+   },
+   {
+    "bioguide": "F000446",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-11",
+    "last_date": "2024-01-11",
+    "first_available_at": "2024-02-16",
+    "last_available_at": "2024-02-16"
+   },
+   {
+    "bioguide": "F000466",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-21",
+    "last_date": "2024-06-21",
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-07-17"
+   },
+   {
+    "bioguide": "J000312",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-20",
+    "last_date": "2023-12-20",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   },
+   {
+    "bioguide": "K000392",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-10",
+    "last_date": "2024-04-10",
+    "first_available_at": "2024-05-06",
+    "last_available_at": "2024-05-06"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-24",
+    "last_date": "2024-09-24",
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-08"
+   },
+   {
+    "bioguide": "M001215",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-13",
+    "last_date": "2024-05-13",
+    "first_available_at": "2024-06-07",
+    "last_available_at": "2024-06-07"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-04-10"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-21",
+    "last_date": "2023-09-21",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   },
+   {
+    "bioguide": "S001217",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-06",
+    "last_date": "2023-10-06",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   },
+   {
+    "bioguide": "E000300",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-07",
+    "last_date": "2023-12-07",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "D000530",
  "name": "Christopher R. Deluzio",
  "chamber": "house",
@@ -83,17 +83,21 @@
     "n_transactions": 205,
     "first_date": "2023-11-02",
     "last_date": "2024-11-06",
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
    },
    {
     "committee_id": "C00863639",
     "name": "DEMOCRACY SUMMER 2024",
     "committee_type": "N",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 20000.0,
     "n_transactions": 1,
     "first_date": "2024-03-21",
     "last_date": "2024-03-21",
+    "first_available_at": "2024-04-06",
+    "last_available_at": "2024-04-06",
     "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 3,
     "first_date": "2023-03-28",
     "last_date": "2024-10-16",
+    "first_available_at": "2023-11-19",
+    "last_available_at": "2024-10-24",
     "fec_url": "https://www.fec.gov/data/committee/C00685552/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 5,
     "first_date": "2023-07-21",
     "last_date": "2024-09-16",
+    "first_available_at": "2023-08-17",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 2,
     "first_date": "2023-04-10",
     "last_date": "2024-06-24",
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2023-05-01",
     "last_date": "2024-05-20",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2024-06-27",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 3,
     "first_date": "2023-06-23",
     "last_date": "2024-08-12",
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2024-10-04",
     "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 3,
     "first_date": "2023-03-02",
     "last_date": "2024-03-13",
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2024-04-19",
     "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 3,
     "first_date": "2023-02-27",
     "last_date": "2023-11-21",
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2023-12-18",
     "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2023-03-30",
     "last_date": "2023-03-30",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20",
     "fec_url": "https://www.fec.gov/data/committee/C00003632/?cycle=2024"
    }
   ]

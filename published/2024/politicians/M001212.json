@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "M001212",
  "name": "Barry Moore",
  "chamber": "house",
@@ -78,11 +78,13 @@
     "committee_id": "C00552851",
     "name": "FREEDOM CAUCUS FUND",
     "committee_type": "V",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 18410.0,
     "n_transactions": 6,
     "first_date": "2023-03-22",
     "last_date": "2023-12-27",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-01-31",
     "fec_url": "https://www.fec.gov/data/committee/C00552851/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 3,
     "first_date": "2024-01-23",
     "last_date": "2024-07-12",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2025-01-27",
     "fec_url": "https://www.fec.gov/data/committee/C00211037/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 2,
     "first_date": "2023-11-02",
     "last_date": "2024-07-01",
+    "first_available_at": "2024-01-10",
+    "last_available_at": "2024-10-03",
     "fec_url": "https://www.fec.gov/data/committee/C00023028/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 4,
     "first_date": "2023-06-20",
     "last_date": "2023-07-13",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2023-08-18",
     "fec_url": "https://www.fec.gov/data/committee/C00077305/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 3,
     "first_date": "2023-06-27",
     "last_date": "2024-06-10",
+    "first_available_at": "2023-07-21",
+    "last_available_at": "2024-07-10",
     "fec_url": "https://www.fec.gov/data/committee/C00160630/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2023-05-04",
     "last_date": "2023-09-28",
+    "first_available_at": "2023-06-14",
+    "last_available_at": "2023-10-12",
     "fec_url": "https://www.fec.gov/data/committee/C00432252/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2023-07-26",
     "last_date": "2023-07-26",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
     "fec_url": "https://www.fec.gov/data/committee/C00457242/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 3,
     "first_date": "2023-08-25",
     "last_date": "2024-08-22",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-10-15",
     "fec_url": "https://www.fec.gov/data/committee/C00502807/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 2,
     "first_date": "2024-04-11",
     "last_date": "2024-04-11",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
     "fec_url": "https://www.fec.gov/data/committee/C00682617/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 5,
     "first_date": "2023-09-21",
     "last_date": "2024-08-19",
+    "first_available_at": "2024-09-16",
+    "last_available_at": "2024-12-17",
     "fec_url": "https://www.fec.gov/data/committee/C00300426/?cycle=2024"
    }
   ]

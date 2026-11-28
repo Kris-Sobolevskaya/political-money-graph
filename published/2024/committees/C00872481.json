@@ -1,0 +1,184 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00872481",
+ "name": "PEACH STATE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00872481/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "JACK"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 94401.96,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 10000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 28401.33,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 56000.63,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 62037.6,
+  "contributions_to_candidates_and_committees": 26100.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 32364.36,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 83899.0,
+  "n_committees": 8,
+  "top": [
+   {
+    "committee_id": "C00872499",
+    "name": "TEAM BRIAN JACK",
+    "kind": "transfer_from_affiliate",
+    "amount": 60899.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00872499/?cycle=2024"
+   },
+   {
+    "committee_id": "C00064766",
+    "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-03",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00064766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-21",
+    "last_available_at": "2025-01-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034157",
+    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-03-10",
+    "last_available_at": "2025-03-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00034157/?cycle=2024"
+   },
+   {
+    "committee_id": "C00394957",
+    "name": "SCALISE FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00394957/?cycle=2024"
+   },
+   {
+    "committee_id": "C00140061",
+    "name": "NATIONAL EMERGENCY MEDICINE POLITICAL ACTION COMMITTEE / AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-16",
+    "last_available_at": "2025-01-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00140061/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 9900.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "B001327",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-12",
+    "last_date": "2024-11-12",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "O000086",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-17",
+    "last_date": "2024-06-17",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00542027",
+ "name": "BIG SKY OPPORTUNITY PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00542027/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "MONTANA RED"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1507447.45,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 125505.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1139000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 192235.58,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 50706.87,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1293161.39,
+  "contributions_to_candidates_and_committees": 473000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 558416.7,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1341733.0,
+  "n_committees": 187,
+  "top": [
+   {
+    "committee_id": "C00571596",
+    "name": "DAINES SENATE MAJORITY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 98890.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00571596/?cycle=2024"
+   },
+   {
+    "committee_id": "C00874487",
+    "name": "SENATE PATH TO VICTORY 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 93343.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00874487/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-23",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-15",
+    "last_available_at": "2025-03-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-18",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-08-19",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008474",
+    "name": "CITIGROUP INC. PAC - FEDERAL (CITI PAC - FEDERAL)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00008474/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-16",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 105000.0,
+  "n_members": 14,
+  "members": [
+   {
+    "bioguide": "B001299",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-06",
+    "last_date": "2023-06-12",
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2023-07-20"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-25",
+    "last_date": "2023-10-25",
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2023-11-20"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-17",
+    "last_date": "2024-09-15",
+    "first_available_at": "2023-09-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "J000311",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-22",
+    "last_date": "2023-12-22",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "S001217",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-25",
+    "last_date": "2023-10-25",
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2023-11-20"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-31",
+    "last_date": "2023-12-15",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "Z000018",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2023-06-30",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2023-07-20"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-31",
+    "last_date": "2023-01-31",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   },
+   {
+    "bioguide": "D000634",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-25",
+    "last_date": "2024-06-25",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "J000312",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-26",
+    "last_date": "2023-04-26",
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2023-05-19"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 5000.0,
+    "n_transactions": 5,
+    "first_date": "2024-03-22",
+    "last_date": "2024-06-30",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-28",
+    "last_date": "2023-06-28",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2023-07-20"
+   },
+   {
+    "bioguide": "B001243",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-03",
+    "last_date": "2023-02-03",
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2023-03-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

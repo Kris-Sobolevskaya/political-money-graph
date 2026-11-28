@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00671479",
+ "name": "AMERICAN CRAFT SPIRITS ASSOCIATION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00671479/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "AMERICAN CRAFT SPIRITS ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 16991.4,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 14991.4,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 12785.76,
+  "contributions_to_candidates_and_committees": 5000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 9142.71,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 3000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "B001261",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-07-30",
+    "last_available_at": "2025-07-30"
+   },
+   {
+    "bioguide": "B001278",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-12",
+    "last_date": "2023-04-12",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "N000189",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-22",
+    "last_date": "2024-07-22",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "P000620",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-18",
+    "last_date": "2023-07-18",
+    "first_available_at": "2024-06-14",
+    "last_available_at": "2024-06-14"
+   },
+   {
+    "bioguide": "T000478",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-12",
+    "last_date": "2024-11-12",
+    "first_available_at": "2025-07-30",
+    "last_available_at": "2025-07-30"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

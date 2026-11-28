@@ -1,0 +1,97 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00387894",
+ "name": "GCI COMMUNICATION CORP. PAC (GCI PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00387894/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "GCI COMMUNICATION CORP."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 38237.57,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 37766.54,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 471.03,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 45017.27,
+  "contributions_to_candidates_and_committees": 44500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 21926.27,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 3500.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "B001323",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-19",
+    "last_date": "2024-12-19",
+    "first_available_at": "2025-01-21",
+    "last_available_at": "2025-01-21"
+   },
+   {
+    "bioguide": "P000034",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-14",
+    "last_date": "2024-03-14",
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-04-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

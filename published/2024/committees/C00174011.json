@@ -1,0 +1,178 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00174011",
+ "name": "RETAIL, WHOLESALE & DEPARTMENT STORE UNION COMMITTEE ON POLITICAL EDUCATION (RWDSU COPE)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00174011/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "L",
+   "label": "Labor organization"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 81512.63,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 78512.63,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 80500.0,
+  "contributions_to_candidates_and_committees": 80500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 62346.31,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 50500.0,
+  "n_members": 11,
+  "members": [
+   {
+    "bioguide": "N000002",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-06",
+    "last_date": "2023-10-30",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29"
+   },
+   {
+    "bioguide": "S001201",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-05",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "J000294",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-17",
+    "last_date": "2023-09-08",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29"
+   },
+   {
+    "bioguide": "K000394",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-02",
+    "last_date": "2024-04-02",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "M001137",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-19",
+    "last_date": "2023-12-19",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29"
+   },
+   {
+    "bioguide": "T000486",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "K000402",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-25",
+    "last_date": "2024-04-25",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "M001237",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-28",
+    "last_date": "2024-08-28",
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "R000622",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-15",
+    "last_date": "2024-10-15",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "G000555",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-22",
+    "last_date": "2024-04-22",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "W000788",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-16",
+    "last_date": "2024-05-16",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

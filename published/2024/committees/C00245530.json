@@ -1,0 +1,160 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00245530",
+ "name": "AMERICAN SOCIETY OF HEALTH SYSTEM PHARMACIST - PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00245530/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "AMERICAN SOCIETY OF HELATH SYSTEM PHARMACISTS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 57219.43,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 57219.43,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 56100.0,
+  "contributions_to_candidates_and_committees": 56000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 132404.17,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 28500.0,
+  "n_members": 9,
+  "members": [
+   {
+    "bioguide": "D000197",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-15",
+    "last_date": "2024-09-15",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "S001172",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-14",
+    "last_date": "2024-04-15",
+    "first_available_at": "2023-05-17",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "M001163",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-12",
+    "last_date": "2023-11-30",
+    "first_available_at": "2023-08-16",
+    "last_available_at": "2023-12-18"
+   },
+   {
+    "bioguide": "C001066",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-31",
+    "last_date": "2024-10-31",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "C001103",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-15",
+    "last_date": "2024-02-15",
+    "first_available_at": "2024-03-13",
+    "last_available_at": "2024-03-13"
+   },
+   {
+    "bioguide": "H001086",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-15",
+    "last_date": "2024-04-15",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "M001210",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-29",
+    "last_date": "2024-02-29",
+    "first_available_at": "2024-03-13",
+    "last_available_at": "2024-03-13"
+   },
+   {
+    "bioguide": "S001190",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-18",
+    "last_available_at": "2023-07-18"
+   },
+   {
+    "bioguide": "K000385",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-15",
+    "last_date": "2023-11-15",
+    "first_available_at": "2023-12-18",
+    "last_available_at": "2023-12-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00489856",
+ "name": "ESAFUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00489856/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 11751817.37,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 9750000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2001817.37,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": -0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 10336922.05,
+  "contributions_to_candidates_and_committees": 3750000.0,
+  "independent_expenditures": 6044420.93,
+  "cash_on_hand_end": 1443874.85,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 2001817.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00571588",
+    "name": "RESTORATION OF AMERICA PAC",
+    "kind": "contribution",
+    "amount": 2000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00571588/?cycle=2024"
+   },
+   {
+    "committee_id": "C00574533",
+    "name": "FUTURE45",
+    "kind": "contribution",
+    "amount": 1817.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-17",
+    "last_available_at": "2023-03-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00574533/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 528032.88,
+  "oppose_total": 2438757.82,
+  "support": [
+   {
+    "bioguide": "F000463",
+    "amount": 528032.88,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-11-04"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "G000574",
+    "amount": 2438757.82,
+    "n_expenditures": 9,
+    "first_available_at": "2024-10-02",
+    "last_available_at": "2024-11-04"
+   }
+  ]
+ }
+}

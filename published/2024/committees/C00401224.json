@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00401224",
+ "name": "ACTBLUE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00401224/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "BLUE TO THE FUTURE 2024"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 3821173165.2,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3758627950.83,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 19273.56,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 62525940.81,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 3789960310.57,
+  "contributions_to_candidates_and_committees": 3623914658.65,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 99932430.99,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 32719.0,
+  "n_committees": 15,
+  "top": [
+   {
+    "committee_id": "C00868307",
+    "name": "PROTECT DEMOCRACY NOW",
+    "kind": "contribution",
+    "amount": 14132.0,
+    "n_transactions": 146,
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00868307/?cycle=2024"
+   },
+   {
+    "committee_id": "C00872556",
+    "name": "BLUE TO THE FUTURE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 6560.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00872556/?cycle=2024"
+   },
+   {
+    "committee_id": "C00858969",
+    "name": "EVAN LOW FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 6445.0,
+    "n_transactions": 24,
+    "first_available_at": "2025-04-28",
+    "last_available_at": "2025-04-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00858969/?cycle=2024"
+   },
+   {
+    "committee_id": "C00416743",
+    "name": "VICTORY NOW PAC",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-06-17",
+    "last_available_at": "2024-06-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00416743/?cycle=2024"
+   },
+   {
+    "committee_id": "C00419630",
+    "name": "YARMUTH FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00419630/?cycle=2024"
+   },
+   {
+    "committee_id": "C00648253",
+    "name": "JOE NEGUSE FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 833.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-11-17",
+    "last_available_at": "2023-11-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00648253/?cycle=2024"
+   },
+   {
+    "committee_id": "C00845149",
+    "name": "FOCHT FOR TENNESSEE",
+    "kind": "contribution",
+    "amount": 702.0,
+    "n_transactions": 7,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-09-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00845149/?cycle=2024"
+   },
+   {
+    "committee_id": "C00424713",
+    "name": "COMMITTEE TO ELECT ALAN GRAYSON",
+    "kind": "contribution",
+    "amount": 505.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00424713/?cycle=2024"
+   },
+   {
+    "committee_id": "C00857342",
+    "name": "ELIZABETH ANDERSON FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 372.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00857342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00848101",
+    "name": "AUSTIN FOR NEW YORK",
+    "kind": "contribution",
+    "amount": 150.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-05",
+    "last_available_at": "2024-01-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00848101/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": -917.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000622",
+    "amount": -917.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-04",
+    "last_date": "2023-01-04",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

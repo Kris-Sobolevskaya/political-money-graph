@@ -1,0 +1,162 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00638122",
+ "name": "AMERICAN NETWORK OF COMMUNITY OPTIONS AND RESOURCES DISABILITY CHAMPIONS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00638122/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "ANCOR"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 71695.31,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 60930.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 8500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2265.31,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 61292.58,
+  "contributions_to_candidates_and_committees": 58000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 41052.45,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 7500.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00344663",
+    "name": "RESCARE, INC. DBA BRIGHTSPRING HEALTH SERVICES LEGACY FUND (BRIGHTSPRING LEGACY FUND)",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-09-15",
+    "last_available_at": "2025-01-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00344663/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 9500.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "F000450",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-11",
+    "last_date": "2024-05-14",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "D000624",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-12",
+    "last_date": "2024-04-12",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "C001133",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-05",
+    "last_date": "2024-09-05",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "D000197",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-04",
+    "last_date": "2024-10-04",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "G000558",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-11",
+    "last_date": "2023-12-11",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-11",
+    "last_date": "2024-09-11",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "S000185",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-12",
+    "last_date": "2024-05-12",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "T000469",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-19",
+    "last_date": "2024-03-19",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

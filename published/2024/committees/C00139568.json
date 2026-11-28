@@ -1,0 +1,88 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00139568",
+ "name": "ILLINOIS BANKERS ASSOCIATION PAC (ILLINOIS BANKERS PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00139568/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "ILLINOIS BANKERS ASSOCIATION PAC (ILLINOIS BANKERS PAC)"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 49678.88,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 48178.88,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1500.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 42701.08,
+  "contributions_to_candidates_and_committees": 1500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 9818.37,
+  "debts_owed": 5547.14
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 1500.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000617",
+    "amount": 1500.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-28",
+    "last_date": "2024-10-24",
+    "first_available_at": "2025-07-31",
+    "last_available_at": "2025-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00121582",
+ "name": "CALIFORNIA FRESH FRUIT ASSOCIATION POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00121582/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "CALIFORNIA FRESH FRUIT ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 34840.77,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 34840.77,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 37932.35,
+  "contributions_to_candidates_and_committees": 32300.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 11868.76,
+  "debts_owed": 600.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 23200.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "C001059",
+    "amount": 6600.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-27",
+    "last_date": "2023-11-27",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 6600.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-27",
+    "last_date": "2023-10-19",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "F000480",
+    "amount": 4500.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-01",
+    "last_date": "2024-10-10",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "S001150",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-11",
+    "last_date": "2024-08-05",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-09-18"
+   },
+   {
+    "bioguide": "S001189",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2023-07-27"
+   },
+   {
+    "bioguide": "P000613",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-10",
+    "last_date": "2024-10-10",
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

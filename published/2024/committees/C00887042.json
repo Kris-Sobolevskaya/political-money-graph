@@ -1,0 +1,94 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00887042",
+ "name": "WORKERS EN ACCION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00887042/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 217929.5,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 63462.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 150000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4467.5,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 195110.0,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 13188.05,
+  "cash_on_hand_end": 22819.5,
+  "debts_owed": 4593.65
+ },
+ "funded_by_committees": {
+  "total": 50000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00854299",
+    "name": "BOLD AMERICA",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00854299/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 23914.59,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "V000136",
+    "amount": 23914.59,
+    "n_expenditures": 24,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-11-05"
+   }
+  ],
+  "oppose": []
+ }
+}

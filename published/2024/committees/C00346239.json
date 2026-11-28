@@ -1,0 +1,90 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00346239",
+ "name": "ARAB AMERICAN POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00346239/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 18838.7,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 18013.7,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 825.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 26889.06,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 10750.3,
+  "cash_on_hand_end": 21129.32,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 2675.94,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "D000624",
+    "amount": 1337.97,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "T000481",
+    "amount": 1337.97,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21"
+   }
+  ],
+  "oppose": []
+ }
+}

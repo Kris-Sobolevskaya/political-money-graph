@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00235762",
+ "name": "NATIONAL AUTOMATIC MERCHANDISING ASSOCIATION POLITICAL ACTION COMMITTEE (NAMA-PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00235762/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 18523.24,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 18523.24,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 10248.43,
+  "contributions_to_candidates_and_committees": 9500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 8387.62,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 7000.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "B001295",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-16",
+    "last_date": "2024-09-16",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "C001112",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-06",
+    "last_date": "2024-09-06",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "C001130",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-06",
+    "last_date": "2024-09-06",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-16",
+    "last_date": "2024-09-16",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "M001212",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "M001224",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-06",
+    "last_date": "2024-09-06",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "S001199",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-17",
+    "last_date": "2024-09-17",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

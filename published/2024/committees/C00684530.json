@@ -1,0 +1,101 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00684530",
+ "name": "PLANNED PARENTHOOD OF MINNESOTA POLITICAL ACTION FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00684530/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1523877.93,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 422152.5,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1100215.26,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1510.17,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1522457.39,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 614505.09,
+  "cash_on_hand_end": 12545.3,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 500000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00489799",
+    "name": "PLANNED PARENTHOOD VOTES",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00489799/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 71409.66,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "C001119",
+    "amount": 57857.85,
+    "n_expenditures": 12,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "M001143",
+    "amount": 13551.81,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-30"
+   }
+  ],
+  "oppose": []
+ }
+}

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "D000230",
  "name": "Donald G. Davis",
  "chamber": "house",
@@ -78,11 +78,13 @@
     "committee_id": "C00863639",
     "name": "DEMOCRACY SUMMER 2024",
     "committee_type": "N",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 20000.0,
     "n_transactions": 1,
     "first_date": "2024-03-21",
     "last_date": "2024-03-21",
+    "first_available_at": "2024-04-06",
+    "last_available_at": "2024-04-06",
     "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2023-06-01",
     "last_date": "2024-05-09",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2024-06-27",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 6,
     "first_date": "2023-05-04",
     "last_date": "2024-08-15",
+    "first_available_at": "2023-06-09",
+    "last_available_at": "2024-10-01",
     "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 3,
     "first_date": "2023-06-07",
     "last_date": "2023-10-13",
+    "first_available_at": "2023-08-10",
+    "last_available_at": "2023-11-13",
     "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 4,
     "first_date": "2023-03-09",
     "last_date": "2024-02-09",
+    "first_available_at": "2023-04-12",
+    "last_available_at": "2024-03-18",
     "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2023-06-26",
     "last_date": "2024-10-17",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2025-01-31",
     "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2023-09-20",
     "last_date": "2023-12-19",
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2024-02-02",
     "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 4,
     "first_date": "2023-03-14",
     "last_date": "2024-07-17",
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2024-08-20",
     "fec_url": "https://www.fec.gov/data/committee/C00012880/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 3,
     "first_date": "2023-03-30",
     "last_date": "2024-07-01",
+    "first_available_at": "2023-04-05",
+    "last_available_at": "2024-10-03",
     "fec_url": "https://www.fec.gov/data/committee/C00023028/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2023-09-13",
     "last_date": "2024-07-10",
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2024-08-20",
     "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
    }
   ]

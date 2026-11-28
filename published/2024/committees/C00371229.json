@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00371229",
+ "name": "UNAKA COMPANY POLITICAL ACTION COMMITTEE, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00371229/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 60000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 60000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 40912.52,
+  "contributions_to_candidates_and_committees": 40800.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 92688.65,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 16500.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "B001243",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-23",
+    "last_date": "2023-02-23",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "B001299",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-13",
+    "last_date": "2024-05-13",
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-07-23"
+   },
+   {
+    "bioguide": "F000478",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-08",
+    "last_date": "2024-03-08",
+    "first_available_at": "2024-04-13",
+    "last_available_at": "2024-04-13"
+   },
+   {
+    "bioguide": "H001086",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-23",
+    "last_date": "2023-02-23",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "K000392",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-23",
+    "last_date": "2023-02-23",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00872879",
+ "name": "STAND UP PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00872879/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2319891.27,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 228591.27,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2091300.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 2246759.98,
+  "contributions_to_candidates_and_committees": 20750.0,
+  "independent_expenditures": 72740.0,
+  "cash_on_hand_end": 73131.29,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 8300.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "S001201",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-27",
+    "last_date": "2024-08-27",
+    "first_available_at": "2025-07-31",
+    "last_available_at": "2025-07-31"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-30",
+    "last_date": "2024-08-30",
+    "first_available_at": "2025-07-31",
+    "last_available_at": "2025-07-31"
+   },
+   {
+    "bioguide": "R000622",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-04",
+    "last_date": "2024-09-04",
+    "first_available_at": "2025-07-31",
+    "last_available_at": "2025-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 72740.0,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "V000134",
+    "amount": 72740.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-02",
+    "last_available_at": "2024-11-02"
+   }
+  ]
+ }
+}

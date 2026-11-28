@@ -1,0 +1,274 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00851998",
+ "name": "PENNSYLVANIA HONOR",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00851998/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "MCCORMICK"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 716283.29,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 37500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 20000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 658783.29,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 593231.32,
+  "contributions_to_candidates_and_committees": 359700.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 123051.97,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 636730.0,
+  "n_committees": 7,
+  "top": [
+   {
+    "committee_id": "C00852012",
+    "name": "TEAM MCCORMICK",
+    "kind": "transfer_from_affiliate",
+    "amount": 502338.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00852012/?cycle=2024"
+   },
+   {
+    "committee_id": "C00852012",
+    "name": "TEAM MCCORMICK",
+    "kind": "contribution",
+    "amount": 96970.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00852012/?cycle=2024"
+   },
+   {
+    "committee_id": "C00887356",
+    "name": "REPUBLICANS FOR A PRO-CRYPTO SENATE MAJORITY",
+    "kind": "transfer_from_affiliate",
+    "amount": 17422.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00887356/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035519",
+    "name": "BIPARTISAN VOLUNTARY PUBLIC AFFAIRS COMMITTEE OF THE PNC FINANCIAL SERVICES GROUP, INC. (PNC PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-19",
+    "last_available_at": "2024-06-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00035519/?cycle=2024"
+   },
+   {
+    "committee_id": "C00130773",
+    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00130773/?cycle=2024"
+   },
+   {
+    "committee_id": "C00142711",
+    "name": "THE BOEING COMPANY PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00142711/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012914",
+    "name": "AMERICAN LAND TITLE ASSOCIATION TITLE INDUSTRY PAC (TIPAC)",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00012914/?cycle=2024"
+   },
+   {
+    "committee_id": "C00542365",
+    "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00542365/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 54700.0,
+  "n_members": 13,
+  "members": [
+   {
+    "bioguide": "F000466",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-05",
+    "last_date": "2024-04-22",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "K000397",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-28",
+    "last_date": "2024-10-28",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-04",
+    "last_date": "2024-06-04",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-29",
+    "last_date": "2024-10-29",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "E000300",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-23",
+    "last_date": "2024-09-23",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "J000302",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-15",
+    "last_date": "2024-04-15",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "K000376",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-15",
+    "last_date": "2024-04-15",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "M001204",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-15",
+    "last_date": "2024-04-15",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "M001230",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-15",
+    "last_date": "2024-04-15",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "R000610",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-15",
+    "last_date": "2024-04-15",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "S001199",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-15",
+    "last_date": "2024-04-15",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "T000467",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-15",
+    "last_date": "2024-04-15",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00580415",
+ "name": "NEW YORK RENEWAL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00580415/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "PROTECT THE HOUSE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-09-19",
+  "receipts": 40643.11,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 30636.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10007.11,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 65575.67,
+  "contributions_to_candidates_and_committees": 33000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 4750.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "L000599",
+    "amount": 2250.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-14",
+    "last_date": "2024-04-01",
+    "first_available_at": "2024-01-15",
+    "last_available_at": "2024-06-13"
+   },
+   {
+    "bioguide": "G000597",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-11",
+    "last_date": "2024-03-11",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-04-10"
+   },
+   {
+    "bioguide": "T000478",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-01",
+    "last_date": "2023-06-01",
+    "first_available_at": "2023-07-10",
+    "last_available_at": "2023-07-10"
+   },
+   {
+    "bioguide": "L000600",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-27",
+    "last_date": "2023-09-27",
+    "first_available_at": "2024-01-15",
+    "last_available_at": "2024-01-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

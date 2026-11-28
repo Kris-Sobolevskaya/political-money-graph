@@ -1,0 +1,125 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00886614",
+ "name": "YOUR COMMUNITY PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00886614/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 21363428.8,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 20682864.69,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 675000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5564.11,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 21227937.41,
+  "contributions_to_candidates_and_committees": 10000.0,
+  "independent_expenditures": 19033256.97,
+  "cash_on_hand_end": 135491.39,
+  "debts_owed": 44476.18
+ },
+ "funded_by_committees": {
+  "total": 450000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00490847",
+    "name": "WORKING FOR WORKING AMERICANS - FEDERAL",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00490847/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2026-02-11",
+    "last_available_at": "2026-02-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 2658590.04,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "V000135",
+    "amount": 963988.46,
+    "n_expenditures": 11,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "N000193",
+    "amount": 902205.62,
+    "n_expenditures": 22,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-10-09"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 601832.96,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "B001298",
+    "amount": 190563.0,
+    "n_expenditures": 9,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   }
+  ]
+ }
+}

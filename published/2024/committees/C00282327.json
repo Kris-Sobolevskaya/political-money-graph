@@ -1,0 +1,172 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00282327",
+ "name": "WOMEN WINNING FEDERAL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00282327/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "WOMEN WINNING"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 27856.44,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 27500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 356.44,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 31560.0,
+  "contributions_to_candidates_and_committees": 31500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 12413.28,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 22500.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00431874",
+    "name": "FOLLOW THE NORTH STAR FUND",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00431874/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692111",
+    "name": "VELVET HAMMER PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00692111/?cycle=2024"
+   },
+   {
+    "committee_id": "C00680934",
+    "name": "ILHAN FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00680934/?cycle=2024"
+   },
+   {
+    "committee_id": "C00405050",
+    "name": "BRINGING EVERYONE TOGETHER THROUGH ADVOCACY",
+    "kind": "contribution",
+    "amount": 3500.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00405050/?cycle=2024"
+   },
+   {
+    "committee_id": "C00640714",
+    "name": "DEAN PHILLIPS FOR CONGRESS",
+    "kind": "contribution",
+    "amount": -5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-15",
+    "last_available_at": "2024-01-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00640714/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 22500.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "C001119",
+    "amount": 7000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-09",
+    "last_date": "2024-08-05",
+    "first_available_at": "2024-01-26",
+    "last_available_at": "2024-10-09"
+   },
+   {
+    "bioguide": "K000367",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-01",
+    "last_date": "2024-08-05",
+    "first_available_at": "2024-01-26",
+    "last_available_at": "2024-10-09"
+   },
+   {
+    "bioguide": "O000173",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-11",
+    "last_date": "2024-01-11",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-04-10"
+   },
+   {
+    "bioguide": "M001234",
+    "amount": 3000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-28",
+    "last_date": "2024-09-18",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-10-09"
+   },
+   {
+    "bioguide": "M001143",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-25",
+    "last_date": "2023-10-25",
+    "first_available_at": "2024-01-26",
+    "last_available_at": "2024-01-26"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "G000604",
  "name": "Maggie Goodlander",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 18,
     "first_date": "2024-06-25",
     "last_date": "2024-09-26",
+    "first_available_at": "2024-07-18",
+    "last_available_at": "2024-10-15",
     "fec_url": "https://www.fec.gov/data/committee/C00193433/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 3,
     "first_date": "2024-09-13",
     "last_date": "2024-10-24",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00540062/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 5,
     "first_date": "2024-09-18",
     "last_date": "2024-10-29",
+    "first_available_at": "2025-05-12",
+    "last_available_at": "2025-05-12",
     "fec_url": "https://www.fec.gov/data/committee/C00033779/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2024-09-09",
     "last_date": "2024-09-24",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00344234/?cycle=2024"
    },
    {
@@ -127,17 +135,21 @@
     "n_transactions": 2,
     "first_date": "2024-09-25",
     "last_date": "2024-09-25",
+    "first_available_at": "2025-04-21",
+    "last_available_at": "2025-04-21",
     "fec_url": "https://www.fec.gov/data/committee/C00409730/?cycle=2024"
    },
    {
     "committee_id": "C00418897",
     "name": "VOTEVETS",
     "committee_type": "W",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 2,
     "first_date": "2024-05-28",
     "last_date": "2024-09-11",
+    "first_available_at": "2024-06-18",
+    "last_available_at": "2024-10-16",
     "fec_url": "https://www.fec.gov/data/committee/C00418897/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2024-09-10",
     "last_date": "2024-10-15",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-24",
     "fec_url": "https://www.fec.gov/data/committee/C00431874/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2024-09-19",
     "last_date": "2024-10-09",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2025-01-09",
     "fec_url": "https://www.fec.gov/data/committee/C00458570/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 2,
     "first_date": "2024-06-26",
     "last_date": "2024-06-26",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00492983/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2024-10-16",
     "last_date": "2024-10-16",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
     "fec_url": "https://www.fec.gov/data/committee/C00629311/?cycle=2024"
    }
   ]

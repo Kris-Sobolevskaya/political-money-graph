@@ -1,0 +1,222 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00780411",
+ "name": "TEAM BLUE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00780411/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 178736.91,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 24363.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 152500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1873.91,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 255067.2,
+  "contributions_to_candidates_and_committees": 77000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 17549.43,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 147500.0,
+  "n_committees": 20,
+  "top": [
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-01-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00038604",
+    "name": "AMERICAN FINANCIAL SERVICES ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2025-05-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00038604/?cycle=2024"
+   },
+   {
+    "committee_id": "C00158881",
+    "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00158881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00274431",
+    "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-04-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00274431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00359539",
+    "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00359539/?cycle=2024"
+   },
+   {
+    "committee_id": "C00383976",
+    "name": "FRIENDS OF COMMUNITY ONCOLOGY PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00383976/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432252",
+    "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-02-15",
+    "last_available_at": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00432252/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109017",
+    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00109017/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "D000096",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-02",
+    "last_date": "2024-03-02",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20"
+   },
+   {
+    "bioguide": "F000454",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-02",
+    "last_date": "2024-03-02",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20"
+   },
+   {
+    "bioguide": "F000468",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-02",
+    "last_date": "2024-03-02",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20"
+   },
+   {
+    "bioguide": "G000585",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-02",
+    "last_date": "2024-03-02",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20"
+   },
+   {
+    "bioguide": "S001216",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-26",
+    "last_date": "2023-01-26",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

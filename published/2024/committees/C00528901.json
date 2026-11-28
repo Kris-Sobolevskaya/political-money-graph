@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00528901",
+ "name": "HOMETOWN FREEDOM ACTION NETWORK",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00528901/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 250269.73,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 50000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 200269.73,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 177342.39,
+  "contributions_to_candidates_and_committees": 12000.0,
+  "independent_expenditures": 45961.64,
+  "cash_on_hand_end": 76418.45,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 74793.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00731273",
+    "name": "RURAL AMERICA PAC",
+    "kind": "contribution",
+    "amount": 67528.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00731273/?cycle=2024"
+   },
+   {
+    "committee_id": "C00604496",
+    "name": "AMERICANS UNITED FOR VALUES",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-27",
+    "last_available_at": "2024-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00604496/?cycle=2024"
+   },
+   {
+    "committee_id": "C00854745",
+    "name": "BOWIE CONCERNED CITIZENS",
+    "kind": "contribution",
+    "amount": 2250.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00854745/?cycle=2024"
+   },
+   {
+    "committee_id": "C00607119",
+    "name": "THE PALMETTO PAC",
+    "kind": "contribution",
+    "amount": 15.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00607119/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 10732.47,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "C001114",
+    "amount": 10732.47,
+    "n_expenditures": 7,
+    "first_available_at": "2024-04-13",
+    "last_available_at": "2024-04-24"
+   }
+  ]
+ }
+}

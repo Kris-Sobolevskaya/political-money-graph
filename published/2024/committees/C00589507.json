@@ -1,0 +1,161 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00589507",
+ "name": "AAPI VICTORY FUND, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00589507/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2942885.26,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 60404.76,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2882480.5,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 3027877.77,
+  "contributions_to_candidates_and_committees": 5000.0,
+  "independent_expenditures": 156948.77,
+  "cash_on_hand_end": 73865.62,
+  "debts_owed": 58617.63
+ },
+ "funded_by_committees": {
+  "total": 835000.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00693382",
+    "name": "DEMOCRACY PAC",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00693382/?cycle=2024"
+   },
+   {
+    "committee_id": "C00786624",
+    "name": "DEMOCRACY PAC II",
+    "kind": "contribution",
+    "amount": 300000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00786624/?cycle=2024"
+   },
+   {
+    "committee_id": "C00562777",
+    "name": "LATINO VICTORY FUND",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00562777/?cycle=2024"
+   },
+   {
+    "committee_id": "C00538835",
+    "name": "COMMON GROUND PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00538835/?cycle=2024"
+   },
+   {
+    "committee_id": "C00686832",
+    "name": "WAY TO LEAD PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2025-02-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00686832/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2500.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "M001241",
+    "amount": 1250.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-09",
+    "last_date": "2024-10-09",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "T000491",
+    "amount": 1250.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-09",
+    "last_date": "2024-10-09",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 75000.0,
+  "oppose_total": 10500.0,
+  "support": [
+   {
+    "bioguide": "M001241",
+    "amount": 75000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-02-15",
+    "last_available_at": "2024-02-27"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "S001217",
+    "amount": 10500.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-09-19"
+   }
+  ]
+ }
+}

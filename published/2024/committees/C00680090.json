@@ -1,0 +1,127 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00680090",
+ "name": "NATIONAL WASTE & RECYCLING ASSOCIATION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00680090/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "NATIONAL WASTE & RECYCLING ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 51785.06,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 27400.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 15000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 9385.06,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 17014.97,
+  "contributions_to_candidates_and_committees": 17000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 63047.94,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 15000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00119008",
+    "name": "WASTE MANAGEMENT EMPLOYEES BETTER GOVERNMENT FUND",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-02",
+    "last_available_at": "2024-02-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00119008/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428391",
+    "name": "REPUBLIC SERVICES INC. EMPLOYEES FOR BETTER GOVT. PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00428391/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 6000.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "C001103",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-10",
+    "last_date": "2024-10-10",
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "E000246",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-04",
+    "last_date": "2023-10-04",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29"
+   },
+   {
+    "bioguide": "M001212",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-07",
+    "last_date": "2023-02-07",
+    "first_available_at": "2023-07-21",
+    "last_available_at": "2023-07-21"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

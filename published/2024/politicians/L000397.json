@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "L000397",
  "name": "Zoe Lofgren",
  "chamber": "house",
@@ -83,17 +83,21 @@
     "n_transactions": 5,
     "first_date": "2023-02-21",
     "last_date": "2024-11-26",
+    "first_available_at": "2023-07-30",
+    "last_available_at": "2025-01-28",
     "fec_url": "https://www.fec.gov/data/committee/C00785899/?cycle=2024"
    },
    {
     "committee_id": "C00772848",
     "name": "NO VOTE LEFT BEHIND PAC",
     "committee_type": "V",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 12500.0,
     "n_transactions": 5,
     "first_date": "2023-03-31",
     "last_date": "2024-12-13",
+    "first_available_at": "2023-07-30",
+    "last_available_at": "2025-02-07",
     "fec_url": "https://www.fec.gov/data/committee/C00772848/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 2,
     "first_date": "2023-09-21",
     "last_date": "2024-02-21",
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2024-03-19",
     "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2023-06-08",
     "last_date": "2024-08-05",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2024-09-11",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 2,
     "first_date": "2023-03-09",
     "last_date": "2024-01-23",
+    "first_available_at": "2023-04-12",
+    "last_available_at": "2024-02-19",
     "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 4,
     "first_date": "2023-03-27",
     "last_date": "2024-06-21",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-08-15",
     "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 4,
     "first_date": "2023-03-15",
     "last_date": "2024-05-24",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-06-18",
     "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
    },
    {
@@ -160,17 +174,21 @@
     "n_transactions": 2,
     "first_date": "2023-02-27",
     "last_date": "2024-01-30",
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-07-23",
     "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
    },
    {
     "committee_id": "C00107235",
     "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 3,
     "first_date": "2023-02-22",
     "last_date": "2024-02-28",
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2024-03-20",
     "fec_url": "https://www.fec.gov/data/committee/C00107235/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2023-06-01",
     "last_date": "2023-06-01",
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2023-07-13",
     "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
    }
   ]

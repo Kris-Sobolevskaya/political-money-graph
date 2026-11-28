@@ -1,0 +1,126 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00609776",
+ "name": "KINGS COUNTY REPUBLICAN CENTRAL COMMITTEE (FEDERAL)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00609776/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "X",
+   "label": "Party - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "THE VALADAO VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 66946.53,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 18259.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 10000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 29881.52,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 8806.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 73696.1,
+  "contributions_to_candidates_and_committees": 5000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 18109.65,
+  "debts_owed": 5628.0
+ },
+ "funded_by_committees": {
+  "total": 36129.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00715102",
+    "name": "THE VALADAO VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 29279.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00715102/?cycle=2024"
+   },
+   {
+    "committee_id": "C00349746",
+    "name": "CALIFORNIA DAIRIES, INC. FEDERAL POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-17",
+    "last_available_at": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00349746/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844688",
+    "name": "GARCIA FOR WA",
+    "kind": "contribution",
+    "amount": 1250.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00844688/?cycle=2024"
+   },
+   {
+    "committee_id": "C00334383",
+    "name": "REPUBLICAN PARTY OF FRESNO COUNTY",
+    "kind": "transfer_from_affiliate",
+    "amount": 600.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00334383/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 5000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "V000129",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-21",
+    "last_date": "2023-09-21",
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2023-10-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

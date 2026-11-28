@@ -1,0 +1,122 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00524181",
+ "name": "SENATE CONSERVATIVES ACTION",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00524181/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2338825.88,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1857880.98,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 250000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 230944.9,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 2088449.05,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 1086612.37,
+  "cash_on_hand_end": 674922.01,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 250000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00448696",
+    "name": "SENATE CONSERVATIVES FUND",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 611929.38,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "C001098",
+    "amount": 133494.89,
+    "n_expenditures": 21,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "H001089",
+    "amount": 126494.89,
+    "n_expenditures": 20,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 119646.54,
+    "n_expenditures": 20,
+    "first_available_at": "2024-07-18",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 119646.53,
+    "n_expenditures": 20,
+    "first_available_at": "2024-05-31",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "S001217",
+    "amount": 112646.53,
+    "n_expenditures": 19,
+    "first_available_at": "2024-08-14",
+    "last_available_at": "2024-10-30"
+   }
+  ],
+  "oppose": []
+ }
+}

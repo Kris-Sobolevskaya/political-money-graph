@@ -1,0 +1,154 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00657866",
+ "name": "PROTECT FREEDOM POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00657866/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 19599051.34,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 19220533.96,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 315519.87,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 62997.51,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 19162026.04,
+  "contributions_to_candidates_and_committees": 1100000.0,
+  "independent_expenditures": 9160728.55,
+  "cash_on_hand_end": 450414.28,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 302500.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00487470",
+    "name": "CLUB FOR GROWTH ACTION",
+    "kind": "contribution",
+    "amount": 300000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-18",
+    "last_available_at": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00487470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00633610",
+    "name": "RALPH NORMAN FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-13",
+    "last_available_at": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00633610/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 762071.31,
+  "oppose_total": 81830.0,
+  "support": [
+   {
+    "bioguide": "M001184",
+    "amount": 558571.31,
+    "n_expenditures": 6,
+    "first_available_at": "2024-04-25",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 113500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-17"
+   },
+   {
+    "bioguide": "B001321",
+    "amount": 35000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "C001132",
+    "amount": 25000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "H001096",
+    "amount": 10000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "R000614",
+    "amount": 10000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "S000929",
+    "amount": 10000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "F000482",
+    "amount": 81830.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-23",
+    "last_available_at": "2024-05-23"
+   }
+  ]
+ }
+}

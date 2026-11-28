@@ -1,0 +1,143 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00749572",
+ "name": "DEFENSE OF FREEDOM PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00749572/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 294602.67,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 291281.55,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 1200.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2121.12,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 424759.44,
+  "contributions_to_candidates_and_committees": 15500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": -11269.75,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 2479.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00634519",
+    "name": "DEFEND FREEDOM POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 3995.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-03-26",
+    "last_available_at": "2024-03-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00634519/?cycle=2024"
+   },
+   {
+    "committee_id": "C00770347",
+    "name": "CATALINA FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 1200.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-17",
+    "last_available_at": "2024-12-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00770347/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": -2716.0,
+    "n_transactions": 227,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 7500.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "R000603",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-18",
+    "last_date": "2023-07-18",
+    "first_available_at": "2024-03-28",
+    "last_available_at": "2024-03-28"
+   },
+   {
+    "bioguide": "L000596",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-28",
+    "last_date": "2024-10-28",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "D000032",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-28",
+    "last_date": "2024-10-28",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "H001101",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-21",
+    "last_date": "2023-12-21",
+    "first_available_at": "2024-03-28",
+    "last_available_at": "2024-03-28"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

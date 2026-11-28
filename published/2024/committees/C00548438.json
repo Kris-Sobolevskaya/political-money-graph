@@ -1,0 +1,115 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00548438",
+ "name": "WISCONSIN MEDICAL SOCIETY POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00548438/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "WISCONSIN MEDICAL SOCIETY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 31575.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 31575.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 31575.0,
+  "contributions_to_candidates_and_committees": 31575.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 10400.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "B001230",
+    "amount": 7550.0,
+    "n_transactions": 6,
+    "first_date": "2024-04-16",
+    "last_date": "2024-10-29",
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "S001213",
+    "amount": 2700.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-11",
+    "last_date": "2024-06-11",
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-07-10"
+   },
+   {
+    "bioguide": "F000471",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-19",
+    "last_date": "2024-11-19",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "C001120",
+    "amount": 50.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-16",
+    "last_date": "2024-04-16",
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-07-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

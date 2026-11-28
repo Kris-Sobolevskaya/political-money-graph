@@ -1,0 +1,105 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00683458",
+ "name": "LIMITLESS HORIZONS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00683458/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "O'HALLERAN"
+ },
+ "finances": {
+  "coverage_end_date": "2023-12-31",
+  "receipts": 0.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 38392.0,
+  "contributions_to_candidates_and_committees": 13200.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": -5000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00015933",
+    "name": "PINNACLE WEST CAPITAL CORPORATION PAC",
+    "kind": "contribution",
+    "amount": -5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-30",
+    "last_available_at": "2023-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00015933/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 9900.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "S001150",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-18",
+    "last_date": "2023-05-25",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-25",
+    "last_date": "2023-05-25",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

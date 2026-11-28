@@ -1,0 +1,133 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00297853",
+ "name": "UNITED CATCHER BOATS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00297853/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "UNITED CATCHER BOATS PAC"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 18541.81,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 18541.18,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.63,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 14507.45,
+  "contributions_to_candidates_and_committees": 10316.45,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 13649.93,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 9516.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "C000127",
+    "amount": 4500.0,
+    "n_transactions": 3,
+    "first_date": "2023-02-09",
+    "last_date": "2024-11-20",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2025-02-04"
+   },
+   {
+    "bioguide": "D000617",
+    "amount": 2500.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-13",
+    "last_date": "2024-10-11",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2025-02-04"
+   },
+   {
+    "bioguide": "L000560",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-19",
+    "last_date": "2024-02-19",
+    "first_available_at": "2024-04-24",
+    "last_available_at": "2024-04-24"
+   },
+   {
+    "bioguide": "S001159",
+    "amount": 516.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-22",
+    "last_date": "2024-11-22",
+    "first_available_at": "2025-02-04",
+    "last_available_at": "2025-02-04"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-22",
+    "last_date": "2024-03-22",
+    "first_available_at": "2024-04-24",
+    "last_available_at": "2024-04-24"
+   },
+   {
+    "bioguide": "R000621",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-02-04",
+    "last_available_at": "2025-02-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

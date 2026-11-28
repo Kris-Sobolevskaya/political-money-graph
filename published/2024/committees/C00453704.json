@@ -1,0 +1,134 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00453704",
+ "name": "EMGAGE FEDERAL POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00453704/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 601837.25,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 14850.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 25000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 561987.25,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 637731.67,
+  "contributions_to_candidates_and_committees": 10500.0,
+  "independent_expenditures": 589087.96,
+  "cash_on_hand_end": 22676.68,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 25883.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00891325",
+    "name": "OAKLAND CORPS PAC",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00891325/?cycle=2024"
+   },
+   {
+    "committee_id": "C00776740",
+    "name": "WOMEN WIN WISCONSIN PAC",
+    "kind": "contribution",
+    "amount": 883.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00776740/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "T000481",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-04",
+    "last_date": "2023-05-04",
+    "first_available_at": "2023-08-09",
+    "last_available_at": "2023-08-09"
+   },
+   {
+    "bioguide": "L000602",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-11",
+    "last_date": "2024-04-11",
+    "first_available_at": "2024-09-23",
+    "last_available_at": "2024-09-23"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 100000.0,
+  "oppose_total": 100000.0,
+  "support": [
+   {
+    "bioguide": "L000602",
+    "amount": 100000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-03-30",
+    "last_available_at": "2024-03-30"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "L000606",
+    "amount": 100000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-06-11",
+    "last_available_at": "2024-06-11"
+   }
+  ]
+ }
+}

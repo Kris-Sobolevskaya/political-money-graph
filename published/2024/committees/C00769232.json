@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00769232",
+ "name": "JEFFERSON RISING",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00769232/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 18511970.98,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 18025223.24,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 450000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 36747.74,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 17549736.78,
+  "contributions_to_candidates_and_committees": 7133800.0,
+  "independent_expenditures": 5639747.74,
+  "cash_on_hand_end": 1346947.68,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 449999.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00814624",
+    "name": "ELECTION INTEGRITY PAC",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00814624/?cycle=2024"
+   },
+   {
+    "committee_id": "C00870592",
+    "name": "FIX WASHINGTON PAC",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2026-02-24",
+    "last_available_at": "2026-02-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00870592/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": -1.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 3606747.74,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "B001230",
+    "amount": 1129397.74,
+    "n_expenditures": 15,
+    "first_available_at": "2024-07-18",
+    "last_available_at": "2024-11-02"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 1113650.0,
+    "n_expenditures": 15,
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-11-02"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 810500.0,
+    "n_expenditures": 7,
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-11-02"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 541300.0,
+    "n_expenditures": 9,
+    "first_available_at": "2024-08-10",
+    "last_available_at": "2024-09-26"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 11900.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-08-15"
+   }
+  ]
+ }
+}

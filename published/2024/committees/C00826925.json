@@ -1,0 +1,96 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00826925",
+ "name": "MEDIAN WAYS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00826925/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-02-02",
+  "receipts": 17264.54,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 14790.37,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2474.17,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 145141.49,
+  "contributions_to_candidates_and_committees": 4500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 2474.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00858100",
+    "name": "PRO PAC",
+    "kind": "contribution",
+    "amount": 2474.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00858100/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B001230",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-21",
+    "last_date": "2023-06-21",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

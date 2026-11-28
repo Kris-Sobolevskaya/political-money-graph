@@ -1,0 +1,195 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00787002",
+ "name": "WONDER WOMEN PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00787002/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 537270.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 43270.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 494000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 231323.85,
+  "contributions_to_candidates_and_committees": 113700.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 345446.05,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 496000.0,
+  "n_committees": 78,
+  "top": [
+   {
+    "committee_id": "C00123612",
+    "name": "TEXTRON INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-17",
+    "last_available_at": "2024-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00123612/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-14",
+    "last_available_at": "2024-03-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-17",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00022343",
+    "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00022343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035451",
+    "name": "AIR LINE PILOTS ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00035451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035519",
+    "name": "BIPARTISAN VOLUNTARY PUBLIC AFFAIRS COMMITTEE OF THE PNC FINANCIAL SERVICES GROUP, INC. (PNC PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2024-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00035519/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040535",
+    "name": "AMERICAN EXPRESS COMPANY POLITICAL ACTION COMMITTEE (AXPPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-17",
+    "last_available_at": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00040535/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040998",
+    "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-18",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 7100.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "F000463",
+    "amount": 7100.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-16",
+    "last_date": "2024-03-04",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "B001243",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-05",
+    "last_date": "2024-03-12",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

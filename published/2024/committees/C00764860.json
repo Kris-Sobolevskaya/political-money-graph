@@ -1,0 +1,96 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00764860",
+ "name": "THE 1776 PROJECT PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00764860/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 7444292.2,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 140939.83,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 7302852.37,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 6805144.74,
+  "contributions_to_candidates_and_committees": 1000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 992008.93,
+  "debts_owed": 61027.98
+ },
+ "funded_by_committees": {
+  "total": -63567.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": -63567.0,
+    "n_transactions": 3392,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "H001096",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2023-06-30",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

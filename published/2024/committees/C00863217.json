@@ -1,0 +1,227 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00863217",
+ "name": "TEXAS VALUES PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00863217/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "BRANDON GILL VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 79627.45,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 30496.6,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 17500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 31630.85,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 72797.18,
+  "contributions_to_candidates_and_committees": 57600.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 6830.27,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 49129.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00866954",
+    "name": "BRANDON GILL VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 31629.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00866954/?cycle=2024"
+   },
+   {
+    "committee_id": "C00394957",
+    "name": "SCALISE FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-07",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00394957/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639229",
+    "name": "AMERICAN REVIVAL PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
+   },
+   {
+    "committee_id": "C00542365",
+    "name": "TOYOTA MOTOR NORTH AMERICA, INC POLITICAL ACTION COMMITTEE (TOYOTA/LEXUS PAC)",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00542365/?cycle=2024"
+   },
+   {
+    "committee_id": "C00719294",
+    "name": "AUGUST PFLUGER FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00719294/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 27300.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "B000825",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-16",
+    "last_date": "2024-01-16",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "C001053",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-17",
+    "last_date": "2024-06-17",
+    "first_available_at": "2024-07-20",
+    "last_available_at": "2024-07-20"
+   },
+   {
+    "bioguide": "D000626",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-24",
+    "last_date": "2024-01-24",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "G000603",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-05",
+    "last_date": "2024-03-05",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20"
+   },
+   {
+    "bioguide": "H001101",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-07",
+    "last_date": "2024-11-07",
+    "first_available_at": "2025-07-31",
+    "last_available_at": "2025-07-31"
+   },
+   {
+    "bioguide": "M001222",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-20",
+    "last_date": "2024-02-20",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20"
+   },
+   {
+    "bioguide": "L000596",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-24",
+    "last_date": "2024-01-24",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "B001323",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "B001327",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

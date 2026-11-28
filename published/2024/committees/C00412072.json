@@ -1,0 +1,146 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00412072",
+ "name": "ORANGE COUNTY YOUNG DEMOCRATS FEDERAL",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00412072/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 52559.23,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 41444.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 8650.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2465.23,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 52242.1,
+  "contributions_to_candidates_and_committees": 2400.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 28650.25,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 5000.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00831537",
+    "name": "DAVE MIN FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1750.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2023-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00831537/?cycle=2024"
+   },
+   {
+    "committee_id": "C00633982",
+    "name": "HARLEY ROUDA FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00633982/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831107",
+    "name": "KATIE PORTER FOR SENATE",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00831107/?cycle=2024"
+   },
+   {
+    "committee_id": "C00447185",
+    "name": "LAGUNA WOODS DEMOCRATIC CLUB",
+    "kind": "contribution",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-08-07",
+    "last_available_at": "2023-08-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00447185/?cycle=2024"
+   },
+   {
+    "committee_id": "C00408484",
+    "name": "DEMOCRATS OF NORTH ORANGE COUNTY",
+    "kind": "contribution",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-07",
+    "last_available_at": "2024-04-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00408484/?cycle=2024"
+   },
+   {
+    "committee_id": "C00832584",
+    "name": "JOANNA WEISS FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-09",
+    "last_available_at": "2024-12-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00832584/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 100.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "L000593",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-21",
+    "last_date": "2024-02-21",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

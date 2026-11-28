@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00762591",
+ "name": "SAVE AMERICA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00762591/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "MAKE AMERICA GREAT AGAIN PAC"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 99719702.79,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 129285.05,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 10000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 39293500.97,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 60286916.77,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 111551209.5,
+  "contributions_to_candidates_and_committees": 5000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 6432267.04,
+  "debts_owed": 1044649.06
+ },
+ "funded_by_committees": {
+  "total": 40812373.0,
+  "n_committees": 10,
+  "top": [
+   {
+    "committee_id": "C00770941",
+    "name": "TRUMP SAVE AMERICA JOINT FUNDRAISING COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 28483959.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00770941/?cycle=2024"
+   },
+   {
+    "committee_id": "C00867937",
+    "name": "TRUMP 47 COMMITTEE, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 9784472.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00867937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00580100",
+    "name": "MAKE AMERICA GREAT AGAIN PAC",
+    "kind": "transfer_from_affiliate",
+    "amount": 1510000.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00580100/?cycle=2024"
+   },
+   {
+    "committee_id": "C00618371",
+    "name": "TRUMP MAKE AMERICA GREAT AGAIN COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 1022982.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00618371/?cycle=2024"
+   },
+   {
+    "committee_id": "C00672733",
+    "name": "BULLDOG PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00672733/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": 3396.0,
+    "n_transactions": 3386,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   },
+   {
+    "committee_id": "C00641142",
+    "name": "AMERICANS FOR LEGISLATING EXCELLENCE PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00641142/?cycle=2024"
+   },
+   {
+    "committee_id": "C00657361",
+    "name": "MARTER FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-19",
+    "last_available_at": "2023-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00657361/?cycle=2024"
+   },
+   {
+    "committee_id": "C00730150",
+    "name": "NEHLS FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 470.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-03",
+    "last_available_at": "2024-01-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00730150/?cycle=2024"
+   },
+   {
+    "committee_id": "C00699926",
+    "name": "JENNIFER BARBOSA FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 94.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-01",
+    "last_available_at": "2024-01-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00699926/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 5000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B001299",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-30",
+    "last_date": "2023-06-30",
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2023-10-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

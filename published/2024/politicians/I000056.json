@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "I000056",
  "name": "Darrell Issa",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-22",
     "last_date": "2024-09-27",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-10-14",
     "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 3,
     "first_date": "2023-07-26",
     "last_date": "2024-05-24",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-06-18",
     "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 3,
     "first_date": "2023-03-24",
     "last_date": "2024-04-08",
+    "first_available_at": "2023-04-07",
+    "last_available_at": "2024-05-15",
     "fec_url": "https://www.fec.gov/data/committee/C00215285/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-11",
     "last_date": "2024-06-14",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 4,
     "first_date": "2023-02-23",
     "last_date": "2024-03-12",
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2024-04-20",
     "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 4,
     "first_date": "2023-02-27",
     "last_date": "2024-02-13",
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2024-03-20",
     "fec_url": "https://www.fec.gov/data/committee/C00369751/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2024-03-01",
     "last_date": "2024-03-01",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19",
     "fec_url": "https://www.fec.gov/data/committee/C00432856/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 3,
     "first_date": "2023-06-30",
     "last_date": "2024-09-26",
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2024-10-03",
     "fec_url": "https://www.fec.gov/data/committee/C00458158/?cycle=2024"
    },
    {
@@ -171,17 +187,21 @@
     "n_transactions": 3,
     "first_date": "2023-06-14",
     "last_date": "2024-09-17",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-10-10",
     "fec_url": "https://www.fec.gov/data/committee/C00653188/?cycle=2024"
    },
    {
     "committee_id": "C00741355",
     "name": "MAJORITY PAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 2,
     "first_date": "2024-02-21",
     "last_date": "2024-10-18",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-04",
     "fec_url": "https://www.fec.gov/data/committee/C00741355/?cycle=2024"
    }
   ]

@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00504233",
+ "name": "NAPA COUNTY DEMOCRATIC CENTRAL COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00504233/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 22987.89,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8587.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2193.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 12207.89,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 26954.95,
+  "contributions_to_candidates_and_committees": 2600.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 5996.31,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 3500.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00343681",
+    "name": "PECKHAM INDUSTRIES, INC. FEDERAL PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-09",
+    "last_available_at": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00343681/?cycle=2024"
+   },
+   {
+    "committee_id": "C00326363",
+    "name": "MIKE THOMPSON FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00326363/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1200.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "B001230",
+    "amount": 200.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 200.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "G000605",
+    "amount": 200.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "H001090",
+    "amount": 200.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 200.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 200.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

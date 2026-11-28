@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00161810",
+ "name": "DEMOCRATIC PARTY OF NEW MEXICO - FEDERAL",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00161810/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "DNC SERVICES CORPORATION/DEMOCRATIC NATIONAL COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 8303294.38,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 914180.94,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 403257.4,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 6109133.33,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 876722.71,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 8214816.31,
+  "contributions_to_candidates_and_committees": 114.26,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 492802.26,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 6415627.0,
+  "n_committees": 22,
+  "top": [
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3593000.0,
+    "n_transactions": 10,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 944120.0,
+    "n_transactions": 14,
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00603019",
+    "name": "HEINRICH VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 620400.0,
+    "n_transactions": 9,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00603019/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 367124.0,
+    "n_transactions": 26,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00704049",
+    "name": "TERESA FOR ALL",
+    "kind": "transfer_from_affiliate",
+    "amount": 250950.0,
+    "n_transactions": 9,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-04-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00704049/?cycle=2024"
+   },
+   {
+    "committee_id": "C00042366",
+    "name": "DSCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 156500.0,
+    "n_transactions": 14,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00042366/?cycle=2024"
+   },
+   {
+    "committee_id": "C00817411",
+    "name": "GABE VASQUEZ VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 127000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00817411/?cycle=2024"
+   },
+   {
+    "committee_id": "C00658476",
+    "name": "DEMOCRATIC GRASSROOTS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 95000.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-02-20",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00658476/?cycle=2024"
+   },
+   {
+    "committee_id": "C00789081",
+    "name": "FRIENDS OF STATE DEMOCRATIC PARTIES",
+    "kind": "transfer_from_affiliate",
+    "amount": 93319.0,
+    "n_transactions": 9,
+    "first_available_at": "2024-11-16",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00789081/?cycle=2024"
+   },
+   {
+    "committee_id": "C00443689",
+    "name": "PEOPLE FOR BEN",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00443689/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 114.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000606",
+    "amount": 114.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-06",
+    "last_date": "2024-06-06",
+    "first_available_at": "2024-07-20",
+    "last_available_at": "2024-07-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

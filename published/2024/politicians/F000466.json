@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "F000466",
  "name": "Brian K. Fitzpatrick",
  "chamber": "house",
@@ -78,22 +78,26 @@
     "committee_id": "C00693127",
     "name": "BUILDING BRIDGES PAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 11000.0,
     "n_transactions": 10,
     "first_date": "2023-03-06",
     "last_date": "2024-09-23",
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2024-10-15",
     "fec_url": "https://www.fec.gov/data/committee/C00693127/?cycle=2024"
    },
    {
     "committee_id": "C00774497",
     "name": "BIPARTISAN CLIMATE FUND",
     "committee_type": "V",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 11000.0,
     "n_transactions": 5,
     "first_date": "2023-09-15",
     "last_date": "2024-11-04",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00774497/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 3,
     "first_date": "2023-04-17",
     "last_date": "2024-09-25",
+    "first_available_at": "2023-05-10",
+    "last_available_at": "2024-10-16",
     "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2023-03-31",
     "last_date": "2024-09-23",
+    "first_available_at": "2024-04-23",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 4,
     "first_date": "2023-03-02",
     "last_date": "2024-09-03",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2025-02-03",
     "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2023-06-01",
     "last_date": "2024-10-17",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2025-01-10",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 5,
     "first_date": "2023-06-08",
     "last_date": "2024-05-02",
+    "first_available_at": "2023-07-18",
+    "last_available_at": "2024-06-20",
     "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 3,
     "first_date": "2023-07-26",
     "last_date": "2024-09-26",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 4,
     "first_date": "2023-06-29",
     "last_date": "2024-03-08",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-04-19",
     "fec_url": "https://www.fec.gov/data/committee/C00003855/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 6,
     "first_date": "2023-04-05",
     "last_date": "2024-10-02",
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2024-12-03",
     "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
    }
   ]

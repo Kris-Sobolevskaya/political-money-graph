@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "F000482",
  "name": "Julie Fedorchak",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 2,
     "first_date": "2024-04-03",
     "last_date": "2024-08-14",
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-09-19",
     "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2024-05-24",
     "last_date": "2024-08-22",
+    "first_available_at": "2024-06-18",
+    "last_available_at": "2024-09-19",
     "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
    },
    {
@@ -105,17 +109,21 @@
     "n_transactions": 2,
     "first_date": "2024-04-09",
     "last_date": "2024-05-22",
+    "first_available_at": "2024-05-13",
+    "last_available_at": "2024-06-20",
     "fec_url": "https://www.fec.gov/data/committee/C00110338/?cycle=2024"
    },
    {
     "committee_id": "C00165159",
     "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 2,
     "first_date": "2024-03-13",
     "last_date": "2024-09-18",
+    "first_available_at": "2025-01-30",
+    "last_available_at": "2025-01-30",
     "fec_url": "https://www.fec.gov/data/committee/C00165159/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 2,
     "first_date": "2024-03-13",
     "last_date": "2024-03-13",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19",
     "fec_url": "https://www.fec.gov/data/committee/C00235655/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2024-05-29",
     "last_date": "2024-09-13",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2024-03-04",
     "last_date": "2024-03-04",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19",
     "fec_url": "https://www.fec.gov/data/committee/C00327189/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2024-03-11",
     "last_date": "2024-03-11",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-04-18",
     "fec_url": "https://www.fec.gov/data/committee/C00390674/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 2,
     "first_date": "2024-03-11",
     "last_date": "2024-03-11",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
     "fec_url": "https://www.fec.gov/data/committee/C00409003/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2024-03-13",
     "last_date": "2024-03-13",
+    "first_available_at": "2024-04-14",
+    "last_available_at": "2024-04-14",
     "fec_url": "https://www.fec.gov/data/committee/C00413948/?cycle=2024"
    }
   ]

@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00488742",
+ "name": "NATIONAL ASSOCIATION OF REALTORS CONGRESSIONAL FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00488742/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "NATIONAL ASSOCIATION OF REALTORS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 20077753.89,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 20059146.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 18607.89,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 20069097.66,
+  "contributions_to_candidates_and_committees": 7650000.0,
+  "independent_expenditures": 11750451.66,
+  "cash_on_hand_end": 15424.28,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 5256605.43,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "D000230",
+    "amount": 1641595.73,
+    "n_expenditures": 8,
+    "first_available_at": "2024-09-18",
+    "last_available_at": "2024-10-04"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 1384692.1,
+    "n_expenditures": 9,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-10-04"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 1263328.6,
+    "n_expenditures": 12,
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-10-04"
+   },
+   {
+    "bioguide": "G000581",
+    "amount": 966989.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   }
+  ],
+  "oppose": []
+ }
+}

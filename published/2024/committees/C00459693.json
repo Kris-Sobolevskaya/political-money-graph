@@ -1,0 +1,97 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00459693",
+ "name": "TKO GROUP HOLDINGS, INC. PAC (TKO PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00459693/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "ENDEAVOR ACTION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 49500.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 49500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 21862.78,
+  "contributions_to_candidates_and_committees": 17800.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 109659.42,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 4300.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "H001046",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-20",
+    "last_date": "2024-08-20",
+    "first_available_at": "2024-09-10",
+    "last_available_at": "2024-09-10"
+   },
+   {
+    "bioguide": "H001066",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-20",
+    "last_date": "2024-08-20",
+    "first_available_at": "2024-09-10",
+    "last_available_at": "2024-09-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

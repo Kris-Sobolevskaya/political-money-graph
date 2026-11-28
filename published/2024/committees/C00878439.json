@@ -1,0 +1,132 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00878439",
+ "name": "GLASS CITY PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00878439/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "MERRIN"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 38486.1,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 33486.1,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 38039.59,
+  "contributions_to_candidates_and_committees": 33200.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 446.51,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 33485.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00878827",
+    "name": "MERRIN VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 33485.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00878827/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 15700.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "B001321",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "K000399",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "N000193",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-24",
+    "last_date": "2024-10-24",
+    "first_available_at": "2025-01-28",
+    "last_available_at": "2025-01-28"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-15",
+    "last_date": "2024-10-15",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "G000603",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-10",
+    "last_date": "2024-09-10",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

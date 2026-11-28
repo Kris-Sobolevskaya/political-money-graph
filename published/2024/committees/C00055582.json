@@ -1,0 +1,195 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00055582",
+ "name": "NY REPUBLICAN FEDERAL CAMPAIGN COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00055582/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "REPUBLICAN NATIONAL COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 14309858.68,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2808459.04,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 407411.06,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 9006078.31,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2087910.27,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 13236966.57,
+  "contributions_to_candidates_and_committees": 72956.49,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 1487098.48,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 7154165.0,
+  "n_committees": 32,
+  "top": [
+   {
+    "committee_id": "C00837492",
+    "name": "HOUSE GOP BATTLEGROUND FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 1648311.0,
+    "n_transactions": 12,
+    "first_available_at": "2025-12-10",
+    "last_available_at": "2025-12-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00837492/?cycle=2024"
+   },
+   {
+    "committee_id": "C00867937",
+    "name": "TRUMP 47 COMMITTEE, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 1619227.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00867937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 1225000.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837518",
+    "name": "NRSC VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 609011.0,
+    "n_transactions": 12,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837518/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003418",
+    "name": "REPUBLICAN NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 323200.0,
+    "n_transactions": 17,
+    "first_available_at": "2023-09-20",
+    "last_available_at": "2025-04-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00003418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831925",
+    "name": "PROTECT THE HOUSE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 311613.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00831925/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837492",
+    "name": "HOUSE GOP BATTLEGROUND FUND",
+    "kind": "contribution",
+    "amount": 253023.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-12-10",
+    "last_available_at": "2025-12-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00837492/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694778",
+    "name": "NICOLE FOR NEW YORK",
+    "kind": "contribution",
+    "amount": 205500.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00694778/?cycle=2024"
+   },
+   {
+    "committee_id": "C00632828",
+    "name": "CLAUDIA TENNEY FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 135500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00632828/?cycle=2024"
+   },
+   {
+    "committee_id": "C00630632",
+    "name": "ELISE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 124111.0,
+    "n_transactions": 9,
+    "first_available_at": "2023-10-14",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00630632/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 20000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "L000598",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-07",
+    "last_date": "2023-03-07",
+    "first_available_at": "2023-05-04",
+    "last_available_at": "2023-05-04"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-07",
+    "last_date": "2023-03-07",
+    "first_available_at": "2023-05-04",
+    "last_available_at": "2023-05-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

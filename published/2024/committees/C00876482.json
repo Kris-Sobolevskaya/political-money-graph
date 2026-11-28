@@ -1,0 +1,184 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00876482",
+ "name": "RETIRE CAREER POLITICIANS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00876482/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "NEBRASKA FIRST FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 18499651.33,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 11866651.31,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 6625000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 8000.02,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 18379063.57,
+  "contributions_to_candidates_and_committees": 560000.0,
+  "independent_expenditures": 17175380.13,
+  "cash_on_hand_end": 120587.76,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 6425000.0,
+  "n_committees": 15,
+  "top": [
+   {
+    "committee_id": "C00484642",
+    "name": "SMP",
+    "kind": "contribution",
+    "amount": 3850000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00484642/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2026-02-11",
+    "last_available_at": "2026-02-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00728360",
+    "name": "MOVEMENT VOTER PAC",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-07-31",
+    "last_available_at": "2025-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00728360/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-08-01",
+    "last_available_at": "2025-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00753558",
+    "name": "DEMOCRATIC VICTORY PAC, INC.",
+    "kind": "contribution",
+    "amount": 105000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00753558/?cycle=2024"
+   },
+   {
+    "committee_id": "C00819631",
+    "name": "DEMOCRATS UNITED",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00819631/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032979",
+    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+    "kind": "contribution",
+    "amount": 75000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-03",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00032979/?cycle=2024"
+   },
+   {
+    "committee_id": "C00872879",
+    "name": "STAND UP PAC",
+    "kind": "contribution",
+    "amount": 75000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-07-31",
+    "last_available_at": "2025-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00872879/?cycle=2024"
+   },
+   {
+    "committee_id": "C00824334",
+    "name": "DEMOCRATIC ELECTION FUND",
+    "kind": "contribution",
+    "amount": 60000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00824334/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 7229667.92,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "F000463",
+    "amount": 7229667.92,
+    "n_expenditures": 63,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-11-03"
+   }
+  ]
+ }
+}

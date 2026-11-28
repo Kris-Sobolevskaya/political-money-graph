@@ -1,0 +1,189 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00688655",
+ "name": "EVERYTOWN FOR GUN SAFETY VICTORY FUND (EVERYTOWN VICTORY FUND)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00688655/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 23210400.63,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 15526220.46,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 7279313.15,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 404867.02,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 22219363.52,
+  "contributions_to_candidates_and_committees": 300000.0,
+  "independent_expenditures": 9298927.91,
+  "cash_on_hand_end": 3619842.46,
+  "debts_owed": 10512.15
+ },
+ "funded_by_committees": {
+  "total": 6596000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00878009",
+    "name": "EVERYTOWN-DEMAND A SEAT PAC",
+    "kind": "contribution",
+    "amount": 6500000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00878009/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844530",
+    "name": "ROLLING SEA ACTION FUND",
+    "kind": "contribution",
+    "amount": 96000.0,
+    "n_transactions": 1,
+    "first_available_at": "2026-10-15",
+    "last_available_at": "2026-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00844530/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 852342.42,
+  "oppose_total": 1810415.75,
+  "support": [
+   {
+    "bioguide": "M001241",
+    "amount": 559985.72,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "T000491",
+    "amount": 155800.85,
+    "n_expenditures": 20,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "M001208",
+    "amount": 104746.73,
+    "n_expenditures": 7,
+    "first_available_at": "2024-05-07",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 17232.26,
+    "n_expenditures": 20,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "W000830",
+    "amount": 7504.83,
+    "n_expenditures": 21,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 3749.5,
+    "n_expenditures": 17,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "S001201",
+    "amount": 1039.97,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-31",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 760.86,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-06",
+    "last_available_at": "2024-10-06"
+   },
+   {
+    "bioguide": "R000622",
+    "amount": 760.86,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "R000579",
+    "amount": 760.84,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "M001243",
+    "amount": 1000021.87,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "C000059",
+    "amount": 560393.88,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "B001298",
+    "amount": 250000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   }
+  ]
+ }
+}

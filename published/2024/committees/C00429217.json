@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00429217",
+ "name": "TEXAS INTERNATIONAL PRODUCE ASSN TEX PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00429217/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 36498.65,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 36498.65,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 16070.06,
+  "contributions_to_candidates_and_committees": 15500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 34568.4,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 9000.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "D000594",
+    "amount": 3000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-04",
+    "last_date": "2024-09-05",
+    "first_available_at": "2024-08-13",
+    "last_available_at": "2025-08-14"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-04",
+    "last_date": "2024-06-04",
+    "first_available_at": "2024-08-13",
+    "last_available_at": "2024-08-13"
+   },
+   {
+    "bioguide": "C001063",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-21",
+    "last_date": "2024-02-21",
+    "first_available_at": "2024-08-13",
+    "last_available_at": "2024-08-13"
+   },
+   {
+    "bioguide": "G000581",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-04",
+    "last_date": "2024-06-04",
+    "first_available_at": "2024-08-13",
+    "last_available_at": "2024-08-13"
+   },
+   {
+    "bioguide": "J000304",
+    "amount": 1000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-04",
+    "last_date": "2024-06-25",
+    "first_available_at": "2024-08-13",
+    "last_available_at": "2024-08-13"
+   },
+   {
+    "bioguide": "A000375",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-04",
+    "last_date": "2024-06-04",
+    "first_available_at": "2024-08-13",
+    "last_available_at": "2024-08-13"
+   },
+   {
+    "bioguide": "M001224",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-04",
+    "last_date": "2024-06-04",
+    "first_available_at": "2024-08-13",
+    "last_available_at": "2024-08-13"
+   },
+   {
+    "bioguide": "T000467",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-04",
+    "last_date": "2024-06-04",
+    "first_available_at": "2024-08-13",
+    "last_available_at": "2024-08-13"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

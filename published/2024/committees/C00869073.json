@@ -1,0 +1,144 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00869073",
+ "name": "POWER TO THE POLLS FEDERAL FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00869073/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4168847.31,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2202932.18,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1965915.13,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 3970604.64,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 2221032.8,
+  "cash_on_hand_end": 198242.67,
+  "debts_owed": 2595615.09
+ },
+ "funded_by_committees": {
+  "total": 1793929.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00833228",
+    "name": "PROJECT 72 WI PAC",
+    "kind": "contribution",
+    "amount": 700000.0,
+    "n_transactions": 3,
+    "first_available_at": "2025-01-30",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00833228/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 615470.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-07-20",
+    "last_available_at": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00523621",
+    "name": "UNITED WE CAN",
+    "kind": "contribution",
+    "amount": 225000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00523621/?cycle=2024"
+   },
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "kind": "contribution",
+    "amount": 168459.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835587",
+    "name": "VOTE SAVE AMERICA",
+    "kind": "contribution",
+    "amount": 80000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00835587/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-13",
+    "last_available_at": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 756844.85,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "B001230",
+    "amount": 756844.85,
+    "n_expenditures": 237,
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2025-06-27"
+   }
+  ],
+  "oppose": []
+ }
+}

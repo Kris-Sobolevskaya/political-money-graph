@@ -1,0 +1,169 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00849067",
+ "name": "CHESAPEAKE UTILITIES CORPORATION POLITICAL ACTION COMMITTEE (CUC PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00849067/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 47774.85,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 41445.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 6329.85,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 28690.46,
+  "contributions_to_candidates_and_committees": 19200.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 19084.39,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 10000.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "K000399",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-03",
+    "last_date": "2024-07-03",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "B001314",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-23",
+    "last_date": "2024-02-23",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20"
+   },
+   {
+    "bioguide": "C001039",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-05",
+    "last_date": "2024-12-05",
+    "first_available_at": "2025-02-14",
+    "last_available_at": "2025-02-14"
+   },
+   {
+    "bioguide": "H001099",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-13",
+    "last_date": "2024-09-13",
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-11"
+   },
+   {
+    "bioguide": "M001215",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-13",
+    "last_date": "2024-09-13",
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-11"
+   },
+   {
+    "bioguide": "M001217",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-15",
+    "last_date": "2024-10-15",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "M001222",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-23",
+    "last_date": "2024-02-23",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20"
+   },
+   {
+    "bioguide": "S001217",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-15",
+    "last_date": "2024-10-15",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-10",
+    "last_date": "2024-07-10",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "D000032",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-05",
+    "last_date": "2024-12-05",
+    "first_available_at": "2025-02-14",
+    "last_available_at": "2025-02-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

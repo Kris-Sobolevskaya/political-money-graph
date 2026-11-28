@@ -1,0 +1,165 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00760124",
+ "name": "NATIONAL VICTORY ACTION FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00760124/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4924433.61,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 705370.69,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4219062.92,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4905972.53,
+  "contributions_to_candidates_and_committees": 15000.0,
+  "independent_expenditures": 2132551.51,
+  "cash_on_hand_end": 374529.65,
+  "debts_owed": 179788.47
+ },
+ "funded_by_committees": {
+  "total": 1498645.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00750505",
+    "name": "STANDING WITH CONSERVATIVES",
+    "kind": "contribution",
+    "amount": 817500.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-07-30",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00750505/?cycle=2024"
+   },
+   {
+    "committee_id": "C00764209",
+    "name": "LEADERSHIP IN ACTION",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00764209/?cycle=2024"
+   },
+   {
+    "committee_id": "C00794396",
+    "name": "SCHOOL FREEDOM FUND",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00794396/?cycle=2024"
+   },
+   {
+    "committee_id": "C00816892",
+    "name": "CRYPTO FREEDOM PAC",
+    "kind": "contribution",
+    "amount": 186000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00816892/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": -4855.0,
+    "n_transactions": 2145,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2500.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B001261",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-16",
+    "last_date": "2023-06-16",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 560000.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "S001232",
+    "amount": 250000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 185000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20"
+   },
+   {
+    "bioguide": "B001243",
+    "amount": 100000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-15",
+    "last_available_at": "2024-05-15"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 25000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2023-03-24",
+    "last_available_at": "2023-03-24"
+   }
+  ],
+  "oppose": []
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00357905",
+ "name": "LOUISIANA SHERIFFS AND DEPUTIES POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00357905/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "LOUISIANA SHERIFFS ASSOCIATION."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 274826.47,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 274826.47,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 293493.38,
+  "contributions_to_candidates_and_committees": 15000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 197816.07,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 112066.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00357905",
+    "name": "LOUISIANA SHERIFFS AND DEPUTIES POLITICAL ACTION COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 112066.0,
+    "n_transactions": 13,
+    "first_available_at": "2024-01-15",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00357905/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 10000.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "C001125",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-09",
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "F000110",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-09",
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "J000299",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-09",
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "L000595",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-09",
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

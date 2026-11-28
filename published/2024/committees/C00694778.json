@@ -1,0 +1,157 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00694778",
+ "name": "NICOLE FOR NEW YORK",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00694778/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "MALLIOTAKIS VICTORY COMMITTEE"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 1708700.0,
+  "n_committees": 347,
+  "top": [
+   {
+    "committee_id": "C00731356",
+    "name": "MALLIOTAKIS VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 352950.0,
+    "n_transactions": 26,
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2024-12-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00731356/?cycle=2024"
+   },
+   {
+    "committee_id": "C00838037",
+    "name": "PROTECT THE HOUSE NEW YORK 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 57596.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00838037/?cycle=2024"
+   },
+   {
+    "committee_id": "C00858019",
+    "name": "GROW THE MAJORITY NY",
+    "kind": "transfer_from_affiliate",
+    "amount": 35516.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00858019/?cycle=2024"
+   },
+   {
+    "committee_id": "C00816108",
+    "name": "HISPANIC LEADERSHIP TRUST PARTNERSHIP",
+    "kind": "contribution",
+    "amount": 15500.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00816108/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-04-23",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00005249",
+    "name": "NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISORS POLITICAL ACTION COMM",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00005249/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008268",
+    "name": "TRANSPORT WORKERS UNION OF AMERICA POLITICAL CONTRIBUTIONS COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2023-06-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00008268/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3500.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "M001205",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-10",
+    "last_date": "2024-05-10",
+    "first_available_at": "2024-06-13",
+    "last_available_at": "2024-06-13"
+   },
+   {
+    "bioguide": "C001053",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-13",
+    "last_date": "2024-06-13",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

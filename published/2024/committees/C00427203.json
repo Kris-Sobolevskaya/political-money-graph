@@ -1,0 +1,161 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00427203",
+ "name": "PENINSULA DEMOCRATIC COALITION",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00427203/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 67576.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 64576.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 66482.74,
+  "contributions_to_candidates_and_committees": 42500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 11220.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 3000.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00231076",
+    "name": "SANTA CLARA COUNTY UNITED DEMOCRATIC CAMPAIGN",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00231076/?cycle=2024"
+   },
+   {
+    "committee_id": "C00258475",
+    "name": "ANNA ESHOO FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2023-07-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00258475/?cycle=2024"
+   },
+   {
+    "committee_id": "C00858969",
+    "name": "EVAN LOW FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-04-28",
+    "last_available_at": "2025-04-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00858969/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 12000.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "G000605",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-28",
+    "last_date": "2024-07-28",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "M001241",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-28",
+    "last_date": "2024-07-28",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "T000491",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-28",
+    "last_date": "2024-07-28",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "W000830",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-25",
+    "last_date": "2024-08-25",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "D000230",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-25",
+    "last_date": "2024-08-25",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "M001237",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-25",
+    "last_date": "2024-08-25",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

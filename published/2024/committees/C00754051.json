@@ -1,0 +1,205 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00754051",
+ "name": "WORKERS VOTE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00754051/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 27552767.88,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1795139.49,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 20054912.78,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5702715.61,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 26000600.28,
+  "contributions_to_candidates_and_committees": 1551248.93,
+  "independent_expenditures": 9322389.74,
+  "cash_on_hand_end": 2280828.97,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 16874042.0,
+  "n_committees": 13,
+  "top": [
+   {
+    "committee_id": "C00627372",
+    "name": "UNITE HERE PAC",
+    "kind": "contribution",
+    "amount": 13015000.0,
+    "n_transactions": 18,
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00627372/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "kind": "contribution",
+    "amount": 1100000.0,
+    "n_transactions": 3,
+    "first_available_at": "2025-02-18",
+    "last_available_at": "2025-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   },
+   {
+    "committee_id": "C00620971",
+    "name": "FOR OUR FUTURE",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2026-01-12",
+    "last_available_at": "2026-01-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00620971/?cycle=2024"
+   },
+   {
+    "committee_id": "C00492520",
+    "name": "AMERICA VOTES ACTION FUND",
+    "kind": "contribution",
+    "amount": 650000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00492520/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002840",
+    "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "kind": "contribution",
+    "amount": 300000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-03-11",
+    "last_available_at": "2025-03-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00002840/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-20",
+    "last_available_at": "2025-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00720029",
+    "name": "EVERYDAY PEOPLE",
+    "kind": "contribution",
+    "amount": 214042.0,
+    "n_transactions": 16,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00720029/?cycle=2024"
+   },
+   {
+    "committee_id": "C00488486",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - WORKING VOICES",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00488486/?cycle=2024"
+   },
+   {
+    "committee_id": "C00654475",
+    "name": "SMART SOLUTIONS PAC",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00654475/?cycle=2024"
+   },
+   {
+    "committee_id": "C00416131",
+    "name": "MIDWEST VALUES PAC",
+    "kind": "contribution",
+    "amount": 75000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00416131/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 2839430.51,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "R000608",
+    "amount": 1695960.61,
+    "n_expenditures": 107,
+    "first_available_at": "2024-08-16",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "H001066",
+    "amount": 438071.86,
+    "n_expenditures": 35,
+    "first_available_at": "2024-08-29",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "T000468",
+    "amount": 433035.66,
+    "n_expenditures": 32,
+    "first_available_at": "2024-08-29",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "S001201",
+    "amount": 272362.38,
+    "n_expenditures": 4,
+    "first_available_at": "2024-01-18",
+    "last_available_at": "2024-02-09"
+   }
+  ],
+  "oppose": []
+ }
+}

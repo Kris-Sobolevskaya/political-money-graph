@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00743641",
+ "name": "BLUE SENATE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00743641/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "MERKLEY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1838891.05,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1830571.87,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 8319.18,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1598423.16,
+  "contributions_to_candidates_and_committees": 191500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 246277.84,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 8319.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00744540",
+    "name": "BLUE SENATE CANDIDATE FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 5819.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-07-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00744540/?cycle=2024"
+   },
+   {
+    "committee_id": "C00744540",
+    "name": "BLUE SENATE CANDIDATE FUND",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-06",
+    "last_available_at": "2024-04-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00744540/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 25000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "B001303",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-27",
+    "last_date": "2024-09-20",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "K000394",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-29",
+    "last_date": "2024-09-20",
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "S001150",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-27",
+    "last_date": "2024-09-20",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-10-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

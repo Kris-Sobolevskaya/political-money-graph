@@ -1,0 +1,98 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00832865",
+ "name": "MICHAEL B. MOORE FOR SOUTH CAROLINA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00832865/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 7000.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00158576",
+    "name": "INTERNATIONAL LONGSHOREMEN'S ASSOCIATION COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00158576/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00450049",
+    "name": "PAUL TONKO FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00450049/?cycle=2024"
+   },
+   {
+    "committee_id": "C00696153",
+    "name": "JAIME HARRISON FOR US SENATE",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-30",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00696153/?cycle=2024"
+   },
+   {
+    "committee_id": "C00174011",
+    "name": "RETAIL, WHOLESALE & DEPARTMENT STORE UNION COMMITTEE ON POLITICAL EDUCATION (RWDSU COPE)",
+    "kind": "contribution",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00174011/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 250.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "C000537",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-25",
+    "last_date": "2023-10-25",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00702043",
+ "name": "I.B.E.W. LOCAL 103 FEDERAL POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00702043/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "L",
+   "label": "Labor organization"
+  },
+  "connected_organization": "IBEW LOCAL 103"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 204617.38,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 204617.38,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 103000.0,
+  "contributions_to_candidates_and_committees": 103000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 260908.39,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 25000.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "C001101",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-12",
+    "last_date": "2024-06-03",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-07-12"
+   },
+   {
+    "bioguide": "T000482",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-12",
+    "last_date": "2024-03-26",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-06-07"
+   },
+   {
+    "bioguide": "K000375",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-12",
+    "last_date": "2024-06-03",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-07-12"
+   },
+   {
+    "bioguide": "M000312",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-12",
+    "last_date": "2024-06-03",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-07-12"
+   },
+   {
+    "bioguide": "G000592",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-12",
+    "last_date": "2023-05-12",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "L000562",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-12",
+    "last_date": "2023-05-12",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "M001196",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-12",
+    "last_date": "2023-05-12",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "P000597",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-12",
+    "last_date": "2023-05-12",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "P000614",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-12",
+    "last_date": "2023-05-12",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "P000617",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-12",
+    "last_date": "2023-05-12",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2023-08-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

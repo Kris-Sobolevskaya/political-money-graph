@@ -1,0 +1,184 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00705368",
+ "name": "BLUE DISTRICT PROJECT",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00705368/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "JOSH HARDER VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 65564.88,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 34100.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 18000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 13464.88,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 62517.53,
+  "contributions_to_candidates_and_committees": 13200.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 9540.59,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 38964.0,
+  "n_committees": 8,
+  "top": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00766816",
+    "name": "JOSH HARDER VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 8750.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00766816/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639146",
+    "name": "JOSH HARDER FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-28",
+    "last_available_at": "2024-06-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00639146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00787317",
+    "name": "SPIKE PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00787317/?cycle=2024"
+   },
+   {
+    "committee_id": "C00838490",
+    "name": "CALIFORNIA HOUSE MAJORITY MAKERS",
+    "kind": "transfer_from_affiliate",
+    "amount": 4714.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-12",
+    "last_available_at": "2024-02-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00838490/?cycle=2024"
+   },
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00502096",
+    "name": "MICHIGAN'S FUTURE PAC",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00502096/?cycle=2024"
+   },
+   {
+    "committee_id": "C00409730",
+    "name": "NEW DEMOCRAT COALITION ACTION FUND",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-08-15",
+    "last_available_at": "2023-08-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00409730/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 13200.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "P000614",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-17",
+    "last_date": "2024-09-19",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-10-03"
+   },
+   {
+    "bioguide": "G000592",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-24",
+    "last_date": "2024-10-24",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "R000579",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-16",
+    "last_date": "2024-10-16",
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00864926",
+ "name": "AMERICA LEADS ACTION INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00864926/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 10264548.13,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 10035274.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 125000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 104274.13,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 10191162.84,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 9635813.37,
+  "cash_on_hand_end": 73385.29,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 125000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00772152",
+    "name": "ELECT PRINCIPLED VETERANS FUND (EPV FUND)",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00772152/?cycle=2024"
+   },
+   {
+    "committee_id": "C00868026",
+    "name": "AMERICA'S FIRST FREEDOMS, INC.",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00868026/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 391400.4,
+  "oppose_total": 4017206.81,
+  "support": [
+   {
+    "bioguide": "G000601",
+    "amount": 112327.8,
+    "n_expenditures": 6,
+    "first_available_at": "2024-05-11",
+    "last_available_at": "2024-05-21"
+   },
+   {
+    "bioguide": "C001137",
+    "amount": 106272.77,
+    "n_expenditures": 8,
+    "first_available_at": "2024-06-12",
+    "last_available_at": "2024-06-26"
+   },
+   {
+    "bioguide": "M001233",
+    "amount": 106218.96,
+    "n_expenditures": 7,
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-04-30"
+   },
+   {
+    "bioguide": "B001325",
+    "amount": 66580.87,
+    "n_expenditures": 12,
+    "first_available_at": "2024-06-18",
+    "last_available_at": "2024-08-30"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "H001102",
+    "amount": 1829252.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-02-08",
+    "last_available_at": "2024-02-28"
+   },
+   {
+    "bioguide": "G000603",
+    "amount": 1149491.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-02-15",
+    "last_available_at": "2024-02-28"
+   },
+   {
+    "bioguide": "O000177",
+    "amount": 1038463.81,
+    "n_expenditures": 4,
+    "first_available_at": "2024-07-24",
+    "last_available_at": "2024-08-06"
+   }
+  ]
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00157545",
+ "name": "AMERICAN FEDERATION OF TEACHERS STAFF UNION COMMITTEE ON POLITICAL EDUCATION",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00157545/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "L",
+   "label": "Labor organization"
+  },
+  "connected_organization": "AMERICAN FEDERATION OF TEACHERS STAFF UNION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 35297.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 35297.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 74000.0,
+  "contributions_to_candidates_and_committees": 74000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 5210.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 300000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00021121",
+    "name": "VOICE OF TEACHERS FOR EDUC/CMTE ON POL EDUC OF NY STATE UNTD TEACHERS (VOTE/COPE) OF NYSUT",
+    "kind": "transfer_from_affiliate",
+    "amount": 300000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00021121/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 28000.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "G000592",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   },
+   {
+    "bioguide": "K000009",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   },
+   {
+    "bioguide": "R000622",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   },
+   {
+    "bioguide": "G000605",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   },
+   {
+    "bioguide": "P000610",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   },
+   {
+    "bioguide": "W000830",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

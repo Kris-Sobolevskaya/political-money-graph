@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00349506",
+ "name": "FRIENDS OF MARIA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00349506/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "S",
+   "label": "Senate"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "CANTWELL VICTORY 2024"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 890518.0,
+  "n_committees": 104,
+  "top": [
+   {
+    "committee_id": "C00723189",
+    "name": "CANTWELL VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 344700.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00723189/?cycle=2024"
+   },
+   {
+    "committee_id": "C00834044",
+    "name": "JUSTICE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 91690.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-06",
+    "last_available_at": "2024-04-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00834044/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831255",
+    "name": "WOMEN SENATORS MAKING HISTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 54610.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-13",
+    "last_available_at": "2024-04-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00831255/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837575",
+    "name": "GREEN SENATE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 51430.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2023-10-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00837575/?cycle=2024"
+   },
+   {
+    "committee_id": "C00857409",
+    "name": "CANTWELL TESTER VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 50267.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-09-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00857409/?cycle=2024"
+   },
+   {
+    "committee_id": "C00840991",
+    "name": "CANTWELL KLOBUCHAR ROSEN 2024 STATE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 41356.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00840991/?cycle=2024"
+   },
+   {
+    "committee_id": "C00847228",
+    "name": "NV WA 2024 VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 37557.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00847228/?cycle=2024"
+   },
+   {
+    "committee_id": "C00832113",
+    "name": "BLUE SENATE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 28603.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-13",
+    "last_available_at": "2024-04-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00832113/?cycle=2024"
+   },
+   {
+    "committee_id": "C00841825",
+    "name": "SENATE VICTORY 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 18394.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-11",
+    "last_available_at": "2023-10-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00841825/?cycle=2024"
+   },
+   {
+    "committee_id": "C00872523",
+    "name": "BALDWIN CANTWELL VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 14255.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-09-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00872523/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000608",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-08",
+    "last_date": "2024-11-08",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

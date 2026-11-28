@@ -1,0 +1,106 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00329326",
+ "name": "PLUMBERS AND PIPEFITTERS LOCAL UNION 51 POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00329326/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "L",
+   "label": "Labor organization"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 40000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 40000.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 40000.0,
+  "contributions_to_candidates_and_committees": 39000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 4438.74,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 17500.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "A000380",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-12",
+    "last_date": "2024-06-18",
+    "first_available_at": "2023-10-10",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "W000802",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-05",
+    "last_date": "2023-04-05",
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2023-07-13"
+   },
+   {
+    "bioguide": "M001223",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-05",
+    "last_date": "2023-04-05",
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2023-07-13"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

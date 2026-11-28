@@ -1,0 +1,119 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00833566",
+ "name": "CONSTITUTIONAL CONSERVATIVES FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00833566/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1000813.8,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 854337.95,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 110000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 36475.85,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 998019.35,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 682936.83,
+  "cash_on_hand_end": 2794.45,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 110000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00657866",
+    "name": "PROTECT FREEDOM POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00657866/?cycle=2024"
+   },
+   {
+    "committee_id": "C00494302",
+    "name": "LEAD ENCOURAGE ELECT PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-08",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00494302/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 14226.5,
+  "oppose_total": 8000.0,
+  "support": [
+   {
+    "bioguide": "S001232",
+    "amount": 8729.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "K000403",
+    "amount": 5497.5,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-18",
+    "last_available_at": "2024-06-18"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "M001228",
+    "amount": 8000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-21",
+    "last_available_at": "2024-06-21"
+   }
+  ]
+ }
+}

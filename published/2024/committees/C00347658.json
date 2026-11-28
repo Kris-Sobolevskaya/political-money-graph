@@ -1,0 +1,198 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00347658",
+ "name": "AMERICAN PORTABLE DIAGNOSTIC ASSOCIATION  APDA-PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00347658/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "AMERICAN PORTABLE DIAGNOSTIC ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 48750.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 48750.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 20515.49,
+  "contributions_to_candidates_and_committees": 20500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 33147.84,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 2500.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00434233",
+    "name": "NEXION HEALTH FUND FOR QUALITY LONG TERM CARE INC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-24",
+    "last_available_at": "2025-01-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00434233/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 15000.0,
+  "n_members": 12,
+  "members": [
+   {
+    "bioguide": "S001190",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-02",
+    "last_date": "2024-09-18",
+    "first_available_at": "2024-02-06",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "T000482",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-02",
+    "last_date": "2024-09-18",
+    "first_available_at": "2024-02-06",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "V000134",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-02",
+    "last_date": "2024-09-18",
+    "first_available_at": "2024-02-06",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "C001039",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-02",
+    "last_date": "2023-11-02",
+    "first_available_at": "2024-02-06",
+    "last_available_at": "2024-02-06"
+   },
+   {
+    "bioguide": "G000558",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-12",
+    "last_date": "2024-06-12",
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12"
+   },
+   {
+    "bioguide": "J000302",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-02",
+    "last_date": "2023-11-02",
+    "first_available_at": "2024-02-06",
+    "last_available_at": "2024-02-06"
+   },
+   {
+    "bioguide": "M001215",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-18",
+    "last_date": "2024-09-18",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "M001220",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-02",
+    "last_date": "2023-11-02",
+    "first_available_at": "2024-02-06",
+    "last_available_at": "2024-02-06"
+   },
+   {
+    "bioguide": "S001221",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-12",
+    "last_date": "2024-06-12",
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12"
+   },
+   {
+    "bioguide": "T000469",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-02",
+    "last_date": "2023-11-02",
+    "first_available_at": "2024-02-06",
+    "last_available_at": "2024-02-06"
+   },
+   {
+    "bioguide": "T000478",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-12",
+    "last_date": "2024-06-12",
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12"
+   },
+   {
+    "bioguide": "W000821",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-02",
+    "last_date": "2023-11-02",
+    "first_available_at": "2024-02-06",
+    "last_available_at": "2024-02-06"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

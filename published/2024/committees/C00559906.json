@@ -1,0 +1,94 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00559906",
+ "name": "AMERICAS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00559906/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4016849.01,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 280000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 3295849.01,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 441000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 3879666.21,
+  "contributions_to_candidates_and_committees": 12000.0,
+  "independent_expenditures": 2528984.5,
+  "cash_on_hand_end": 204514.06,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 3290000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00571588",
+    "name": "RESTORATION OF AMERICA PAC",
+    "kind": "contribution",
+    "amount": 3290000.0,
+    "n_transactions": 17,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00571588/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 406037.0,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "B001230",
+    "amount": 406037.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-03-21",
+    "last_available_at": "2024-04-08"
+   }
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00760801",
+ "name": "THE TURNOUT PROJECT",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00760801/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 752020.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 632020.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 120000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 813442.58,
+  "contributions_to_candidates_and_committees": 10000.0,
+  "independent_expenditures": 343571.97,
+  "cash_on_hand_end": 106391.7,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 505000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00884288",
+    "name": "UNITED BROTHERHOOD OF CARPENTERS & JOINERS OF AMERICA EASTERN ATLANTIC STATES REGIONAL COUNCIL OF CARPENTERS FEDERAL LEGISLATIVE COMMITTEE",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-17",
+    "last_available_at": "2024-12-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00884288/?cycle=2024"
+   },
+   {
+    "committee_id": "C00252056",
+    "name": "PLUMBERS LOCAL UNION NO. 24 POLITICAL ACTION COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2023-07-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00252056/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 38747.9,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "M001226",
+    "amount": 37796.32,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-24",
+    "last_available_at": "2024-10-08"
+   },
+   {
+    "bioguide": "S001205",
+    "amount": 555.09,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "B001296",
+    "amount": 396.49,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-29"
+   }
+  ],
+  "oppose": []
+ }
+}

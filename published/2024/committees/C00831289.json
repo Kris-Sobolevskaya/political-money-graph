@@ -1,0 +1,88 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00831289",
+ "name": "NICK MELVOIN FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00831289/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "DEMOCRATIC LEADERSHIP 2024"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 57023.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00855452",
+    "name": "DEMOCRATIC LEADERSHIP 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 52523.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-03",
+    "last_available_at": "2024-01-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00855452/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571091",
+    "name": "LEE PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00571091/?cycle=2024"
+   },
+   {
+    "committee_id": "C00417733",
+    "name": "DEMOCRATS FOR EDUCATION REFORM",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2023-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00417733/?cycle=2024"
+   },
+   {
+    "committee_id": "C00653014",
+    "name": "AMERICAN MULTI-CINEMA, INC. THEATRES (AMC THEATRES) POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-01-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00653014/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "F000483",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-06",
+    "last_date": "2024-05-06",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

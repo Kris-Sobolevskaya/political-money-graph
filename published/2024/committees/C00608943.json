@@ -1,0 +1,184 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00608943",
+ "name": "CLEARPATH ACTION FUND, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00608943/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1766009.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 925000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 40000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 801009.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1677048.51,
+  "contributions_to_candidates_and_committees": 100600.0,
+  "independent_expenditures": 1323483.26,
+  "cash_on_hand_end": 107810.57,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 115000.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00433060",
+    "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-06",
+    "last_available_at": "2024-10-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00433060/?cycle=2024"
+   },
+   {
+    "committee_id": "C00693127",
+    "name": "BUILDING BRIDGES PAC",
+    "kind": "contribution",
+    "amount": 40000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00693127/?cycle=2024"
+   },
+   {
+    "committee_id": "C00774497",
+    "name": "BIPARTISAN CLIMATE FUND",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00774497/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 1208466.41,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "C001114",
+    "amount": 485993.44,
+    "n_expenditures": 8,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-06-21"
+   },
+   {
+    "bioguide": "N000189",
+    "amount": 236276.03,
+    "n_expenditures": 12,
+    "first_available_at": "2024-03-21",
+    "last_available_at": "2025-01-31"
+   },
+   {
+    "bioguide": "M001215",
+    "amount": 100779.41,
+    "n_expenditures": 5,
+    "first_available_at": "2024-03-21",
+    "last_available_at": "2024-10-17"
+   },
+   {
+    "bioguide": "S001148",
+    "amount": 75600.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-03-21",
+    "last_available_at": "2024-05-10"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 66913.57,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-16",
+    "last_available_at": "2024-10-22"
+   },
+   {
+    "bioguide": "C000059",
+    "amount": 50375.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-18",
+    "last_available_at": "2024-10-06"
+   },
+   {
+    "bioguide": "H001091",
+    "amount": 50375.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-18",
+    "last_available_at": "2024-10-06"
+   },
+   {
+    "bioguide": "L000491",
+    "amount": 49853.96,
+    "n_expenditures": 4,
+    "first_available_at": "2024-03-04",
+    "last_available_at": "2024-06-08"
+   },
+   {
+    "bioguide": "S001183",
+    "amount": 41925.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-16",
+    "last_available_at": "2024-10-17"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 25187.5,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-06",
+    "last_available_at": "2024-10-06"
+   },
+   {
+    "bioguide": "C001096",
+    "amount": 25187.5,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-06",
+    "last_available_at": "2024-10-06"
+   }
+  ],
+  "oppose": []
+ }
+}

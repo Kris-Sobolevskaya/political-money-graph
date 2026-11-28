@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00493262",
+ "name": "MONTANA HUNTERS AND ANGLERS LEADERSHIP FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00493262/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-11-25",
+  "receipts": 1268200.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 918200.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 350000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1284527.31,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 1063619.18,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 425000.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00011114",
+    "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+    "kind": "contribution",
+    "amount": 150000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00490847",
+    "name": "WORKING FOR WORKING AMERICANS - FEDERAL",
+    "kind": "contribution",
+    "amount": 150000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00490847/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "kind": "contribution",
+    "amount": 75000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-18",
+    "last_available_at": "2025-02-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032979",
+    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00032979/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 480957.5,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "S001232",
+    "amount": 480957.5,
+    "n_expenditures": 4,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-10-03"
+   }
+  ]
+ }
+}

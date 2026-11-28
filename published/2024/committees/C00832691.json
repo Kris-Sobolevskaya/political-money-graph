@@ -1,0 +1,154 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00832691",
+ "name": "STANDING STRONG PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00832691/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 10579552.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 4493326.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 6086226.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 10571223.65,
+  "contributions_to_candidates_and_committees": 25000.0,
+  "independent_expenditures": 9353287.62,
+  "cash_on_hand_end": 8328.35,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1336226.0,
+  "n_committees": 7,
+  "top": [
+   {
+    "committee_id": "C00490847",
+    "name": "WORKING FOR WORKING AMERICANS - FEDERAL",
+    "kind": "contribution",
+    "amount": 525000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00490847/?cycle=2024"
+   },
+   {
+    "committee_id": "C00344234",
+    "name": "PAC TO THE FUTURE",
+    "kind": "contribution",
+    "amount": 300000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00344234/?cycle=2024"
+   },
+   {
+    "committee_id": "C00285593",
+    "name": "WESTERN STATES REGIONAL COUNCIL OF CARPENTERS LEGISLATIVE IMPROVEMENT CMTE UNITED BROTHERHOOD OF CARPENTERS & JOINERS OF AMERICA",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-03-14",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00285593/?cycle=2024"
+   },
+   {
+    "committee_id": "C00528455",
+    "name": "INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES FEDERAL SPEECH PAC",
+    "kind": "contribution",
+    "amount": 101226.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2023-09-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00528455/?cycle=2024"
+   },
+   {
+    "committee_id": "C00869339",
+    "name": "CALIFORNIA STATE ASSOCIATION OF ELECTRICAL WORKERS FEDERAL",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-08-02",
+    "last_available_at": "2024-08-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00869339/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032979",
+    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00032979/?cycle=2024"
+   },
+   {
+    "committee_id": "C00870089",
+    "name": "TEAMSTERS LOCAL 396 PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-22",
+    "last_available_at": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00870089/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 170000.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "S001150",
+    "amount": 170000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   }
+  ],
+  "oppose": []
+ }
+}

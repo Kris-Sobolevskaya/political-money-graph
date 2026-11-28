@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00739771",
+ "name": "UNITE TO WIN",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00739771/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 358500.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 218500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 140000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 357598.59,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 322115.22,
+  "cash_on_hand_end": 27705.44,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 140000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00461418",
+    "name": "NATIONAL UNION OF HEALTHCARE WORKERS FEDERAL COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 40000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00461418/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 322115.22,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "M001241",
+    "amount": 322115.22,
+    "n_expenditures": 10,
+    "first_available_at": "2024-02-08",
+    "last_available_at": "2024-04-12"
+   }
+  ],
+  "oppose": []
+ }
+}

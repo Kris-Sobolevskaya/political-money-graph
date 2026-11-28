@@ -1,0 +1,58 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00451336",
+ "name": "RICHMOND FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00451336/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "AUSTIN INNOVATION 2017"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": -1000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00406553",
+    "name": "PROGRESSIVE VOTERS OF AMERICA",
+    "kind": "contribution",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00406553/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "M001227",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-20",
+    "last_date": "2023-02-20",
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2023-04-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

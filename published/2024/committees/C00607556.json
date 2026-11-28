@@ -1,0 +1,135 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00607556",
+ "name": "THE GREAT TASK",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00607556/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "TEAM CHENEY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-11-25",
+  "receipts": 1080546.71,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1078753.39,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1793.32,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4668629.73,
+  "contributions_to_candidates_and_committees": 15550.0,
+  "independent_expenditures": 31365.65,
+  "cash_on_hand_end": 43736.22,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": -3000.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00340075",
+    "name": "BASF CORPORATION EMPLOYEES POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00340075/?cycle=2024"
+   },
+   {
+    "committee_id": "C00639138",
+    "name": "SAZERAC COMPANY, INC. PAC (SAZERACPAC)",
+    "kind": "contribution",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2023-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00639138/?cycle=2024"
+   },
+   {
+    "committee_id": "C00369751",
+    "name": "DELL TECHNOLOGIES, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": -2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00369751/?cycle=2024"
+   },
+   {
+    "committee_id": "C00173153",
+    "name": "AMERICAN ASSOCIATION OF NURSE ANESTHETISTS SEPARATE SEGREGATED FUND (CRNA-PAC)",
+    "kind": "contribution",
+    "amount": -2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00173153/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 5650.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "S001208",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "L000397",
+    "amount": 2350.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

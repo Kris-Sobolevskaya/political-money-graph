@@ -1,0 +1,169 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00342733",
+ "name": "COASTAL FEDERAL CREDIT UNION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00342733/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "COASTAL FEDERAL CREDIT UNION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 29185.8,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 29185.8,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 17000.0,
+  "contributions_to_candidates_and_committees": 17000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 117357.78,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 10500.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "R000305",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "A000370",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "E000246",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "F000477",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "H001067",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "K000405",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "M001210",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "R000603",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "F000450",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "M001236",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

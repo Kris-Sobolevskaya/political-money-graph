@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "M001230",
  "name": "Ryan Mackenzie",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 25,
     "first_date": "2024-07-31",
     "last_date": "2024-11-07",
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2025-02-21",
     "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-19",
     "last_date": "2024-06-06",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 2,
     "first_date": "2024-07-15",
     "last_date": "2024-09-11",
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2024-05-02",
     "last_date": "2024-09-20",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 2,
     "first_date": "2024-04-29",
     "last_date": "2024-05-16",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-06-20",
     "fec_url": "https://www.fec.gov/data/committee/C00639229/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 5,
     "first_date": "2024-04-25",
     "last_date": "2024-09-24",
+    "first_available_at": "2024-06-05",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00689208/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2024-03-13",
     "last_date": "2024-07-09",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2025-03-05",
     "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2024-05-17",
     "last_date": "2024-12-16",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2025-01-27",
     "fec_url": "https://www.fec.gov/data/committee/C00082040/?cycle=2024"
    },
    {
@@ -171,17 +187,21 @@
     "n_transactions": 2,
     "first_date": "2024-05-08",
     "last_date": "2024-06-21",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
    },
    {
     "committee_id": "C00432096",
     "name": "KEYSTONE ALLIANCE POLITICAL ACTION COMMITTEE",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 6000.0,
     "n_transactions": 2,
     "first_date": "2023-09-06",
     "last_date": "2024-10-10",
+    "first_available_at": "2024-03-27",
+    "last_available_at": "2024-10-23",
     "fec_url": "https://www.fec.gov/data/committee/C00432096/?cycle=2024"
    }
   ]

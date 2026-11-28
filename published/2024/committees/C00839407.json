@@ -1,0 +1,181 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00839407",
+ "name": "GET OUT THE VOTE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00839407/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1445596.85,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1318228.82,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 127368.03,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1316403.2,
+  "contributions_to_candidates_and_committees": 80712.19,
+  "independent_expenditures": 63133.66,
+  "cash_on_hand_end": 129218.65,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 24199.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "B001326",
+    "amount": 6083.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-29",
+    "last_date": "2024-10-21",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2026-09-11"
+   },
+   {
+    "bioguide": "D000230",
+    "amount": 5100.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-11",
+    "last_date": "2024-11-05",
+    "first_available_at": "2025-12-29",
+    "last_available_at": "2026-09-11"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 4150.0,
+    "n_transactions": 5,
+    "first_date": "2024-01-18",
+    "last_date": "2024-11-05",
+    "first_available_at": "2025-12-29",
+    "last_available_at": "2026-09-11"
+   },
+   {
+    "bioguide": "G000592",
+    "amount": 3600.0,
+    "n_transactions": 3,
+    "first_date": "2024-06-11",
+    "last_date": "2024-10-28",
+    "first_available_at": "2025-12-29",
+    "last_available_at": "2026-09-11"
+   },
+   {
+    "bioguide": "H001094",
+    "amount": 2533.0,
+    "n_transactions": 2,
+    "first_date": "2024-10-21",
+    "last_date": "2024-11-05",
+    "first_available_at": "2026-09-11",
+    "last_available_at": "2026-09-11"
+   },
+   {
+    "bioguide": "S001226",
+    "amount": 1433.0,
+    "n_transactions": 3,
+    "first_date": "2024-06-11",
+    "last_date": "2024-10-21",
+    "first_available_at": "2025-12-29",
+    "last_available_at": "2026-09-11"
+   },
+   {
+    "bioguide": "C001117",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-11",
+    "last_date": "2024-06-11",
+    "first_available_at": "2025-12-29",
+    "last_available_at": "2025-12-29"
+   },
+   {
+    "bioguide": "D000530",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-11",
+    "last_date": "2024-06-11",
+    "first_available_at": "2025-12-29",
+    "last_available_at": "2025-12-29"
+   },
+   {
+    "bioguide": "M001208",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-11",
+    "last_date": "2024-06-11",
+    "first_available_at": "2025-12-29",
+    "last_available_at": "2025-12-29"
+   },
+   {
+    "bioguide": "V000138",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-11",
+    "last_date": "2024-06-11",
+    "first_available_at": "2025-12-29",
+    "last_available_at": "2025-12-29"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 14609.62,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "D000530",
+    "amount": 11733.77,
+    "n_expenditures": 5,
+    "first_available_at": "2026-04-29",
+    "last_available_at": "2026-04-29"
+   },
+   {
+    "bioguide": "S001226",
+    "amount": 2875.85,
+    "n_expenditures": 2,
+    "first_available_at": "2026-04-29",
+    "last_available_at": "2026-04-29"
+   }
+  ],
+  "oppose": []
+ }
+}

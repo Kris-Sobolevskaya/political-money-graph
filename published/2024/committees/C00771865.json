@@ -1,0 +1,97 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00771865",
+ "name": "AMERICAN VETERANS SUPPORT GROUP PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00771865/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 636072.62,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 635378.9,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 693.72,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 635750.93,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 102156.84,
+  "cash_on_hand_end": 9050.99,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 85590.99,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "M001199",
+    "amount": 53374.38,
+    "n_expenditures": 309,
+    "first_available_at": "2023-03-30",
+    "last_available_at": "2024-09-19"
+   },
+   {
+    "bioguide": "G000592",
+    "amount": 17918.45,
+    "n_expenditures": 119,
+    "first_available_at": "2023-06-29",
+    "last_available_at": "2024-08-22"
+   },
+   {
+    "bioguide": "C001132",
+    "amount": 14298.16,
+    "n_expenditures": 56,
+    "first_available_at": "2023-09-28",
+    "last_available_at": "2023-12-28"
+   }
+  ],
+  "oppose": []
+ }
+}

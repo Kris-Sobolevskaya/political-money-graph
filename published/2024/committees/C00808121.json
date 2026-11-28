@@ -1,0 +1,83 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00808121",
+ "name": "BIG RED LEADERSHIP PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00808121/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 3131148.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3131148.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 3120985.99,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 2995931.0,
+  "cash_on_hand_end": 12365.67,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 1362828.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "B001298",
+    "amount": 1362828.0,
+    "n_expenditures": 12,
+    "first_available_at": "2024-04-03",
+    "last_available_at": "2025-02-13"
+   }
+  ],
+  "oppose": []
+ }
+}

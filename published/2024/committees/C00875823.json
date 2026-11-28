@@ -1,0 +1,133 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00875823",
+ "name": "THE ONE AMERICA PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00875823/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 78774.24,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 29181.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 49593.24,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 78026.71,
+  "contributions_to_candidates_and_committees": 62800.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 747.53,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 30195.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00886341",
+    "name": "KEVIN LINCOLN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 29895.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00886341/?cycle=2024"
+   },
+   {
+    "committee_id": "C00454074",
+    "name": "TEAPARTYEXPRESS.ORG",
+    "kind": "contribution",
+    "amount": 300.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00454074/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 13200.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "B001327",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-19"
+   },
+   {
+    "bioguide": "C000059",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-19"
+   },
+   {
+    "bioguide": "C001133",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-31",
+    "last_date": "2024-10-31",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "N000193",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-03",
+    "last_date": "2024-10-03",
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

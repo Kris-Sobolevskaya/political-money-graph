@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00167320",
+ "name": "CONNECTICUT DEMOCRATIC STATE CENTRAL COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00167320/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "DEMOCRATIC GRASSROOTS VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 7780092.52,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1282867.28,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 223410.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 6039120.99,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 234694.25,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 7655627.71,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 572149.97,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 6138423.0,
+  "n_committees": 41,
+  "top": [
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3542800.0,
+    "n_transactions": 11,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00492645",
+    "name": "FRIENDS OF CHRIS MURPHY",
+    "kind": "transfer_from_affiliate",
+    "amount": 1018060.0,
+    "n_transactions": 7,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00492645/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 346598.0,
+    "n_transactions": 45,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 300000.0,
+    "n_transactions": 7,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00492645",
+    "name": "FRIENDS OF CHRIS MURPHY",
+    "kind": "contribution",
+    "amount": 243376.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00492645/?cycle=2024"
+   },
+   {
+    "committee_id": "C00873331",
+    "name": "HAYES VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 122207.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00873331/?cycle=2024"
+   },
+   {
+    "committee_id": "C00677898",
+    "name": "FRIENDS OF JAHANA HAYES",
+    "kind": "contribution",
+    "amount": 105000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00677898/?cycle=2024"
+   },
+   {
+    "committee_id": "C00658476",
+    "name": "DEMOCRATIC GRASSROOTS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 85256.0,
+    "n_transactions": 8,
+    "first_available_at": "2023-02-20",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00658476/?cycle=2024"
+   },
+   {
+    "committee_id": "C00677898",
+    "name": "FRIENDS OF JAHANA HAYES",
+    "kind": "transfer_from_affiliate",
+    "amount": 63000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-02-18",
+    "last_available_at": "2025-02-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00677898/?cycle=2024"
+   },
+   {
+    "committee_id": "C00833046",
+    "name": "CHRIS MURPHY VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 55500.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00833046/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 5000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "C001069",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-11",
+    "last_date": "2024-04-11",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

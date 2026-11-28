@@ -1,0 +1,141 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00586255",
+ "name": "MONUMENT STRATEGIES PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00586255/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 14048.4,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 9533.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 4000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 515.4,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 11712.4,
+  "contributions_to_candidates_and_committees": 11500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 3000.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 4000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00565226",
+    "name": "DEMOCRATS MAKING PROGRESS PAC DMP JR PAC",
+    "kind": "contribution",
+    "amount": 4000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-08-19",
+    "last_available_at": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00565226/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3000.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "R000603",
+    "amount": 750.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-12",
+    "last_date": "2024-09-18",
+    "first_available_at": "2024-01-10",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "C001096",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-13",
+    "last_date": "2023-11-13",
+    "first_available_at": "2024-01-10",
+    "last_available_at": "2024-01-10"
+   },
+   {
+    "bioguide": "H001067",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-12",
+    "last_date": "2023-12-12",
+    "first_available_at": "2024-01-10",
+    "last_available_at": "2024-01-10"
+   },
+   {
+    "bioguide": "K000405",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-19",
+    "last_date": "2024-11-19",
+    "first_available_at": "2024-12-10",
+    "last_available_at": "2024-12-10"
+   },
+   {
+    "bioguide": "M001237",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-20",
+    "last_date": "2024-05-20",
+    "first_available_at": "2024-08-19",
+    "last_available_at": "2024-08-19"
+   },
+   {
+    "bioguide": "M001210",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-08",
+    "last_date": "2023-09-08",
+    "first_available_at": "2024-01-10",
+    "last_available_at": "2024-01-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "S001208",
  "name": "Elissa Slotkin",
  "chamber": "senate",
@@ -83,6 +83,8 @@
     "n_transactions": 2,
     "first_date": "2024-06-28",
     "last_date": "2024-06-30",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
     "fec_url": "https://www.fec.gov/data/committee/C00879619/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 1,
     "first_date": "2024-06-28",
     "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
     "fec_url": "https://www.fec.gov/data/committee/C00878629/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 3,
     "first_date": "2024-08-16",
     "last_date": "2024-09-27",
+    "first_available_at": "2026-01-30",
+    "last_available_at": "2026-01-30",
     "fec_url": "https://www.fec.gov/data/committee/C00072025/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 3,
     "first_date": "2023-03-20",
     "last_date": "2024-09-04",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-10-31",
     "fec_url": "https://www.fec.gov/data/committee/C00573261/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 3,
     "first_date": "2024-06-28",
     "last_date": "2024-09-30",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
    },
    {
@@ -138,17 +148,21 @@
     "n_transactions": 3,
     "first_date": "2024-07-31",
     "last_date": "2024-09-26",
+    "first_available_at": "2024-09-17",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00079541/?cycle=2024"
    },
    {
     "committee_id": "C00139659",
     "name": "JOINT ACTION COMMITTEE FOR POLITICAL AFFAIRS",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10100.0,
     "n_transactions": 5,
     "first_date": "2023-04-19",
     "last_date": "2024-10-23",
+    "first_available_at": "2023-05-17",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00139659/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2023-03-28",
     "last_date": "2024-02-21",
+    "first_available_at": "2023-04-18",
+    "last_available_at": "2024-03-19",
     "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 4,
     "first_date": "2024-07-30",
     "last_date": "2024-09-30",
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2025-02-03",
     "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 4,
     "first_date": "2023-09-26",
     "last_date": "2024-09-04",
+    "first_available_at": "2023-12-05",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
    }
   ]

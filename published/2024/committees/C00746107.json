@@ -1,0 +1,122 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00746107",
+ "name": "PROGRESSNOW AZ - FEDERAL",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00746107/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4352117.42,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 258259.88,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 3887200.01,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 206657.53,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4340852.38,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 2095787.18,
+  "cash_on_hand_end": 11653.8,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1990000.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00741769",
+    "name": "STRATEGIC VICTORY FUND IE PAC",
+    "kind": "contribution",
+    "amount": 1910000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00741769/?cycle=2024"
+   },
+   {
+    "committee_id": "C00686832",
+    "name": "WAY TO LEAD PAC",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-10",
+    "last_available_at": "2025-02-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00686832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835587",
+    "name": "VOTE SAVE AMERICA",
+    "kind": "contribution",
+    "amount": 30000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00835587/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 20.25,
+  "oppose_total": 49250.0,
+  "support": [
+   {
+    "bioguide": "G000574",
+    "amount": 20.25,
+    "n_expenditures": 1,
+    "first_available_at": "2024-07-31",
+    "last_available_at": "2024-07-31"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "A000381",
+    "amount": 49250.0,
+    "n_expenditures": 6,
+    "first_available_at": "2024-06-25",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00400465",
+ "name": "SUTTER COUNTY REPUBLICAN CENTRAL COMMITTEE (FED. ACCT.)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00400465/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "CALIFORNIA REPUBLICAN PARTY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 108583.28,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 105605.98,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1225.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1752.3,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 100975.77,
+  "contributions_to_candidates_and_committees": 5000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 13895.92,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 3052.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00395590",
+    "name": "PLACER COUNTY REPUBLICAN CENTRAL COMMITTEE (FED)",
+    "kind": "transfer_from_affiliate",
+    "amount": 1827.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00395590/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509422",
+    "name": "DOUG LAMALFA COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 625.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-22",
+    "last_available_at": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00509422/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509422",
+    "name": "DOUG LAMALFA COMMITTEE",
+    "kind": "contribution",
+    "amount": 600.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-13",
+    "last_available_at": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00509422/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2500.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "C000059",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-05",
+    "last_date": "2024-10-05",
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

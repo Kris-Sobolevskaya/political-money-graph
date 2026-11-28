@@ -1,0 +1,116 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00422519",
+ "name": "NEW TRIER DEMOCRATIC ORGANIZATION",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00422519/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 171822.88,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 149072.88,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 4750.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 8000.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 153407.29,
+  "contributions_to_candidates_and_committees": 1800.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 43499.21,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 12000.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00422519",
+    "name": "NEW TRIER DEMOCRATIC ORGANIZATION",
+    "kind": "transfer_from_affiliate",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-03-07",
+    "last_available_at": "2025-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00422519/?cycle=2024"
+   },
+   {
+    "committee_id": "C00327023",
+    "name": "SCHAKOWSKY FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00327023/?cycle=2024"
+   },
+   {
+    "committee_id": "C00495952",
+    "name": "SCHNEIDER FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00495952/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1800.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "S001145",
+    "amount": 1800.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-04",
+    "last_date": "2023-05-04",
+    "first_available_at": "2023-07-01",
+    "last_available_at": "2023-07-01"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00805846",
+ "name": "LEADING THE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00805846/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 25927.12,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3637.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 20998.3,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1291.82,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 55812.03,
+  "contributions_to_candidates_and_committees": 2150.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 22490.11,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 20998.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00822049",
+    "name": "MANDELA BARNES VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 20998.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-12",
+    "last_available_at": "2023-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00822049/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 150.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "M001160",
+    "amount": 150.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-09",
+    "last_date": "2023-05-09",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00085019",
+ "name": "ARIZONA DAIRYMEN POLITICAL ACTION COMMITTEE (UNITED DAIRYMEN OF ARIZONA)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00085019/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "V",
+   "label": "Cooperative"
+  },
+  "connected_organization": "UNITED DAIRYMEN OF ARIZONA"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 27360.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 27360.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 28240.0,
+  "contributions_to_candidates_and_committees": 28200.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 21940.31,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 7500.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "T000467",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-19",
+    "last_date": "2024-03-05",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-04-05"
+   },
+   {
+    "bioguide": "C001133",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-08",
+    "last_date": "2024-06-25",
+    "first_available_at": "2023-04-10",
+    "last_available_at": "2024-07-08"
+   },
+   {
+    "bioguide": "J000301",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-03",
+    "last_date": "2024-06-03",
+    "first_available_at": "2024-07-08",
+    "last_available_at": "2024-07-08"
+   },
+   {
+    "bioguide": "N000189",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-14",
+    "last_date": "2023-04-14",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

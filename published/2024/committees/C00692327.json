@@ -1,0 +1,321 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00692327",
+ "name": "LETS GET TO WORK PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00692327/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "SCOTT"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2753297.05,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 228225.68,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 132025.3,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 2314319.92,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 78726.15,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1864963.5,
+  "contributions_to_candidates_and_committees": 790000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 2059915.73,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 2451334.0,
+  "n_committees": 29,
+  "top": [
+   {
+    "committee_id": "C00692343",
+    "name": "TEAM RICK SCOTT",
+    "kind": "transfer_from_affiliate",
+    "amount": 2305336.0,
+    "n_transactions": 14,
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00692343/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00040279",
+    "name": "ABBOTT LABORATORIES EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00040279/?cycle=2024"
+   },
+   {
+    "committee_id": "C00100321",
+    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00100321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00163832",
+    "name": "CSX CORPORATION GOOD GOVERNMENT FUND",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00163832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109017",
+    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+    "kind": "contribution",
+    "amount": 9000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00109017/?cycle=2024"
+   },
+   {
+    "committee_id": "C00676957",
+    "name": "RICK SCOTT VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 8973.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00676957/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009282",
+    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-05-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00009282/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2026-06-29",
+    "last_available_at": "2026-06-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 140000.0,
+  "n_members": 16,
+  "members": [
+   {
+    "bioguide": "B001257",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-14",
+    "last_date": "2023-12-14",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-15",
+    "last_date": "2023-02-15",
+    "first_available_at": "2023-08-29",
+    "last_available_at": "2023-08-29"
+   },
+   {
+    "bioguide": "B001314",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-20",
+    "last_date": "2024-02-20",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "C001096",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-24",
+    "last_date": "2023-03-24",
+    "first_available_at": "2023-08-29",
+    "last_available_at": "2023-08-29"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-23",
+    "last_date": "2023-10-23",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "D000600",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-10",
+    "last_date": "2024-01-10",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-02",
+    "last_date": "2023-08-02",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "H001089",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-23",
+    "last_date": "2023-10-23",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "R000618",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-10",
+    "last_date": "2023-10-10",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "S000168",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-25",
+    "last_date": "2024-06-25",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "S000929",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-25",
+    "last_date": "2024-03-25",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-15",
+    "last_date": "2023-02-15",
+    "first_available_at": "2023-08-29",
+    "last_available_at": "2023-08-29"
+   },
+   {
+    "bioguide": "B001299",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-28",
+    "last_date": "2024-08-28",
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-09-11"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-23",
+    "last_date": "2024-10-23",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-20",
+    "last_date": "2024-03-20",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-28",
+    "last_date": "2024-08-28",
+    "first_available_at": "2024-09-11",
+    "last_available_at": "2024-09-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

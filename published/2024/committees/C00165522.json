@@ -1,0 +1,141 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00165522",
+ "name": "BRICKER GRAYDON WYATT LLP FEDERAL POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00165522/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 28500.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 28500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 25611.58,
+  "contributions_to_candidates_and_committees": 17600.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 7617.6,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 620.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00610295",
+    "name": "GRAYDON GOOD GOVERNMENT COMMITTEE",
+    "kind": "contribution",
+    "amount": 620.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-09",
+    "last_available_at": "2023-05-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00610295/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 17000.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "B001281",
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-13",
+    "last_date": "2024-05-01",
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2024-10-13"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-11",
+    "last_date": "2024-12-11",
+    "first_available_at": "2025-01-25",
+    "last_available_at": "2025-01-25"
+   },
+   {
+    "bioguide": "C001126",
+    "amount": 4500.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-02",
+    "last_date": "2024-10-25",
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "B001306",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-13",
+    "last_date": "2023-03-13",
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2023-07-07"
+   },
+   {
+    "bioguide": "R000619",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-23",
+    "last_date": "2024-08-23",
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-13"
+   },
+   {
+    "bioguide": "L000601",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2023-07-07"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

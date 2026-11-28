@@ -1,0 +1,97 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00838961",
+ "name": "OVERAIR, INC. POLITICAL ACTION COMMITTEE (OVERAIR PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00838961/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-02-29",
+  "receipts": 20500.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 20500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 20500.0,
+  "contributions_to_candidates_and_committees": 4000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 3000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "G000546",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-06",
+    "last_date": "2023-10-06",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "L000560",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-06",
+    "last_date": "2023-10-06",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

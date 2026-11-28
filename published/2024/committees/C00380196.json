@@ -1,0 +1,160 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00380196",
+ "name": "FRIENDS OF SNOWMOBILING PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00380196/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "FRIENDS OF SNOWMOBILING"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 17485.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 17285.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 200.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4300.5,
+  "contributions_to_candidates_and_committees": 3550.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 29140.47,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 2450.0,
+  "n_members": 9,
+  "members": [
+   {
+    "bioguide": "M001243",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-22",
+    "last_date": "2024-09-22",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "B001301",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-22",
+    "last_date": "2024-09-22",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "B001321",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-22",
+    "last_date": "2024-09-22",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "J000307",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-22",
+    "last_date": "2024-09-22",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "M001215",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-22",
+    "last_date": "2024-09-22",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "N000193",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-22",
+    "last_date": "2024-09-22",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-22",
+    "last_date": "2024-09-22",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "V000135",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-22",
+    "last_date": "2024-09-22",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "T000467",
+    "amount": 200.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-11",
+    "last_date": "2023-12-11",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00864785",
+ "name": "IN THIS TOGETHER PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00864785/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1262762.33,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 818250.61,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 70000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 374511.72,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1043850.98,
+  "contributions_to_candidates_and_committees": 28100.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 218911.35,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 73000.0,
+  "n_committees": 13,
+  "top": [
+   {
+    "committee_id": "C00787945",
+    "name": "BLUEWAVEAMERICA",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00787945/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-08-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002840",
+    "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-03-11",
+    "last_available_at": "2025-03-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00002840/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003590",
+    "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00003590/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009282",
+    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00009282/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032979",
+    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00032979/?cycle=2024"
+   },
+   {
+    "committee_id": "C00062836",
+    "name": "KENTUCKY BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-02",
+    "last_available_at": "2024-07-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00062836/?cycle=2024"
+   },
+   {
+    "committee_id": "C00381954",
+    "name": "ATMOS ENERGY CORPORATION PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00381954/?cycle=2024"
+   },
+   {
+    "committee_id": "C00425975",
+    "name": "UNITI GROUP INC. PAC (UNITI PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-13",
+    "last_available_at": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00425975/?cycle=2024"
+   },
+   {
+    "committee_id": "C00806117",
+    "name": "KENTUCKY HOSPITAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00806117/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 6600.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B001230",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-01",
+    "last_date": "2024-08-01",
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

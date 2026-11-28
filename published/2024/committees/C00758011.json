@@ -1,0 +1,119 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00758011",
+ "name": "VOTAR ES PODER PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00758011/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 840026.9,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 80.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 84946.89,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 755000.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 535404.5,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 376547.63,
+  "cash_on_hand_end": 313493.85,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 315000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 235000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00872549",
+    "name": "BATTLEGROUND CALIFORNIA",
+    "kind": "contribution",
+    "amount": 80000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00872549/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 32822.0,
+  "oppose_total": 58936.0,
+  "support": [
+   {
+    "bioguide": "G000574",
+    "amount": 19112.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-12",
+    "last_available_at": "2024-10-12"
+   },
+   {
+    "bioguide": "G000605",
+    "amount": 13710.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "V000129",
+    "amount": 58936.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-08"
+   }
+  ]
+ }
+}

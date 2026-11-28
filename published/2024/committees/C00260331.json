@@ -1,0 +1,107 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00260331",
+ "name": "NEW JERSEY RIGHT TO  LIFE COMMITTEE FEDERAL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00260331/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "NEW JERSEY RIGHT TO LIFE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 8376.58,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8376.58,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 11677.37,
+  "contributions_to_candidates_and_committees": 3000.0,
+  "independent_expenditures": 8351.8,
+  "cash_on_hand_end": 5201.94,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 320.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00865808",
+    "name": "THE COMMITTEE TO ELECT JUSTIN MURPHY 2024",
+    "kind": "contribution",
+    "amount": 320.0,
+    "n_transactions": 1,
+    "first_available_at": "2026-01-21",
+    "last_available_at": "2026-01-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00865808/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "S000522",
+    "amount": 3000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-07",
+    "last_date": "2024-03-11",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-04-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 1670.36,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "S000522",
+    "amount": 1670.36,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   }
+  ],
+  "oppose": []
+ }
+}

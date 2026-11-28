@@ -1,0 +1,160 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00137729",
+ "name": "HOLLAND & HART LLP FEDERAL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00137729/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 63025.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 63025.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 45931.51,
+  "contributions_to_candidates_and_committees": 30000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 62708.79,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 17000.0,
+  "n_members": 9,
+  "members": [
+   {
+    "bioguide": "N000191",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-22",
+    "last_date": "2024-09-09",
+    "first_available_at": "2023-09-11",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "C001121",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-18",
+    "last_date": "2024-03-18",
+    "first_available_at": "2024-04-17",
+    "last_available_at": "2024-04-17"
+   },
+   {
+    "bioguide": "M001228",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-18",
+    "last_date": "2023-09-18",
+    "first_available_at": "2023-10-09",
+    "last_available_at": "2023-10-09"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-29",
+    "last_date": "2024-07-29",
+    "first_available_at": "2024-08-16",
+    "last_available_at": "2024-08-16"
+   },
+   {
+    "bioguide": "Z000018",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-07",
+    "last_date": "2024-05-07",
+    "first_available_at": "2024-06-11",
+    "last_available_at": "2024-06-11"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-20",
+    "last_date": "2024-02-20",
+    "first_available_at": "2024-03-11",
+    "last_available_at": "2024-03-11"
+   },
+   {
+    "bioguide": "H001066",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-16",
+    "last_date": "2024-08-16",
+    "first_available_at": "2024-09-16",
+    "last_available_at": "2024-09-16"
+   },
+   {
+    "bioguide": "S001148",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-14",
+    "last_date": "2023-03-14",
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2023-04-17"
+   },
+   {
+    "bioguide": "W000821",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-23",
+    "last_date": "2024-09-23",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

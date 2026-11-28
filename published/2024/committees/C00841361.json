@@ -1,0 +1,153 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00841361",
+ "name": "NEXT GENERATION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00841361/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "RAHM"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 420423.69,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 401696.31,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 7725.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 11002.38,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 414965.94,
+  "contributions_to_candidates_and_committees": 500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 5457.75,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": -12563.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00765644",
+    "name": "BIG IDEAS CREATE EXCELLENCE PAC",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-12",
+    "last_available_at": "2023-10-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00765644/?cycle=2024"
+   },
+   {
+    "committee_id": "C00816389",
+    "name": "ELECTING REPUBLICANS INDIANA PAC",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00816389/?cycle=2024"
+   },
+   {
+    "committee_id": "C00713461",
+    "name": "KENDALL FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1500.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-03",
+    "last_available_at": "2024-07-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00713461/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": -18063.0,
+    "n_transactions": 615,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 400.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "J000307",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-29",
+    "last_date": "2024-10-29",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "S001213",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-29",
+    "last_date": "2024-10-29",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "V000135",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-29",
+    "last_date": "2024-10-29",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "Z000018",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-29",
+    "last_date": "2024-10-29",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

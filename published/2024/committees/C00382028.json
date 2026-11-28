@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00382028",
+ "name": "IRANIAN AMERICAN POLITICAL ACTION COMMITTEE - PUBLIC AFFAIRS ALLIANCE OF IRANIAN AMERICANS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00382028/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "PUBLIC AFFAIRS ALLIANCE OF IRANIAN AMERICANS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 94900.58,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 94900.34,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.24,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 94537.18,
+  "contributions_to_candidates_and_committees": 74500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 25103.45,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 29000.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "A000381",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-03",
+    "last_date": "2024-11-01",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "F000466",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-11",
+    "last_date": "2024-04-11",
+    "first_available_at": "2024-05-15",
+    "last_available_at": "2024-05-15"
+   },
+   {
+    "bioguide": "R000606",
+    "amount": 4000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-12",
+    "last_date": "2024-09-12",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "F000450",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-27",
+    "last_date": "2024-02-02",
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2024-03-18"
+   },
+   {
+    "bioguide": "B001298",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "P000608",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-22",
+    "last_date": "2024-09-22",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "S000168",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "C001120",
+    "amount": 1500.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-23",
+    "last_date": "2023-07-20",
+    "first_available_at": "2023-04-18",
+    "last_available_at": "2023-08-16"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00882571",
+ "name": "STATE BUILDING & CONSTRUCTION TRADES COUNCIL OF CALIFORNIA FEDERAL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00882571/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "LOS ANGELES/ORANGE COUNTIES BUILDING AND CONSTRUCTION TRADES COUNCIL FEDERAL POLITICAL ACTION COMMITTEE (PAC)"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 80000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 80000.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 27734.06,
+  "contributions_to_candidates_and_committees": 19200.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 52265.94,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 80000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00807214",
+    "name": "LOS ANGELES/ORANGE COUNTIES BUILDING AND CONSTRUCTION TRADES COUNCIL FEDERAL POLITICAL ACTION COMMITTEE (PAC)",
+    "kind": "contribution",
+    "amount": 80000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-03",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00807214/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 17700.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "G000605",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "P000197",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "P000613",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "S001231",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "S001150",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "H001090",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00852657",
+ "name": "KEEP STARTUPS IN AMERICA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00852657/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 60000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 60000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 15323.0,
+  "contributions_to_candidates_and_committees": 13500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 44677.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 6000.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "A000371",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-16",
+    "last_available_at": "2024-07-16"
+   },
+   {
+    "bioguide": "C001101",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-16",
+    "last_available_at": "2024-07-16"
+   },
+   {
+    "bioguide": "F000474",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-04",
+    "last_date": "2024-09-04",
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-10-07"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-16",
+    "last_date": "2024-09-16",
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-10-07"
+   },
+   {
+    "bioguide": "R000579",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-04",
+    "last_date": "2024-09-04",
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-10-07"
+   },
+   {
+    "bioguide": "C001039",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-09",
+    "last_date": "2024-04-09",
+    "first_available_at": "2024-05-14",
+    "last_available_at": "2024-05-14"
+   },
+   {
+    "bioguide": "H001093",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-09",
+    "last_date": "2024-04-09",
+    "first_available_at": "2024-05-14",
+    "last_available_at": "2024-05-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

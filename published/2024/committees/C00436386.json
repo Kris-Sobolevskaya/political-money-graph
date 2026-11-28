@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00436386",
+ "name": "FRIENDS OF JOHN BARRASSO",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00436386/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "S",
+   "label": "Senate"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "BARRASSO HUSTED MOODY FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 4201049.0,
+  "n_committees": 629,
+  "top": [
+   {
+    "committee_id": "C00770180",
+    "name": "CORNYN VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 669907.0,
+    "n_transactions": 14,
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00770180/?cycle=2024"
+   },
+   {
+    "committee_id": "C00764373",
+    "name": "BARRASSO VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 258562.0,
+    "n_transactions": 11,
+    "first_available_at": "2024-01-28",
+    "last_available_at": "2025-01-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00764373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 165511.0,
+    "n_transactions": 10,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837070",
+    "name": "2023 SENATORS CLASSIC COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 94582.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-11",
+    "last_available_at": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00837070/?cycle=2024"
+   },
+   {
+    "committee_id": "C00875542",
+    "name": "2024 SENATORS CLASSIC COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 81200.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00875542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00876375",
+    "name": "BARRASSO SHEEHY VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 41028.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-10-12",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00876375/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "kind": "contribution",
+    "amount": 26200.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837666",
+    "name": "BARRASSO BLACKBURN VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 25372.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-11-29",
+    "last_available_at": "2023-11-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00837666/?cycle=2024"
+   },
+   {
+    "committee_id": "C00802876",
+    "name": "TEAM MCCONNELL",
+    "kind": "transfer_from_affiliate",
+    "amount": 14088.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00802876/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000422",
+    "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1237.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "H001096",
+    "amount": 1237.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-08",
+    "last_date": "2024-05-08",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

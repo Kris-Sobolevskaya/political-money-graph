@@ -1,0 +1,115 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00831560",
+ "name": "ENDEAVOR PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00831560/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "SMILEY VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 83154.43,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 61554.43,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 17300.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3300.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 72686.36,
+  "contributions_to_candidates_and_committees": 28100.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 10468.07,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 18300.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00780866",
+    "name": "SMILEY VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 17300.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00780866/?cycle=2024"
+   },
+   {
+    "committee_id": "C00780262",
+    "name": "STRONGER WASHINGTON PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00780262/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 8300.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "S001232",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-03",
+    "last_date": "2023-10-03",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

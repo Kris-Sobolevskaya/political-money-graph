@@ -1,0 +1,137 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00509521",
+ "name": "DEMOCRATIC ASIAN AMERICANS OF VIRGINIA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00509521/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 39156.9,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 32409.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1050.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5697.9,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 38540.2,
+  "contributions_to_candidates_and_committees": 5940.0,
+  "independent_expenditures": 2500.0,
+  "cash_on_hand_end": 12169.01,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1131.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00638023",
+    "name": "WEXTON FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00638023/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509521",
+    "name": "DEMOCRATIC ASIAN AMERICANS OF VIRGINIA",
+    "kind": "transfer_from_affiliate",
+    "amount": 131.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-14",
+    "last_available_at": "2023-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00509521/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4065.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "S001230",
+    "amount": 4000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-21",
+    "last_date": "2024-10-21",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "K000384",
+    "amount": 65.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-30",
+    "last_date": "2024-07-30",
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 420.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "B001292",
+    "amount": 140.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-28"
+   },
+   {
+    "bioguide": "K000384",
+    "amount": 140.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-28"
+   },
+   {
+    "bioguide": "S001230",
+    "amount": 140.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-28"
+   }
+  ],
+  "oppose": []
+ }
+}

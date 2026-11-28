@@ -1,0 +1,179 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00707844",
+ "name": "EDF ACTION VOTES",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00707844/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 19347890.9,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 19272230.59,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 75660.31,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 19061705.69,
+  "contributions_to_candidates_and_committees": 6025000.0,
+  "independent_expenditures": 10871401.77,
+  "cash_on_hand_end": 376710.07,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 24850.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00365536",
+    "name": "CHC BOLD PAC",
+    "kind": "contribution",
+    "amount": 24850.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-21",
+    "last_available_at": "2025-01-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 411330.45,
+  "oppose_total": 4910380.81,
+  "support": [
+   {
+    "bioguide": "M001241",
+    "amount": 200000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-09-19"
+   },
+   {
+    "bioguide": "M001237",
+    "amount": 142987.22,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26"
+   },
+   {
+    "bioguide": "F000466",
+    "amount": 68343.23,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-11-01"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "M001242",
+    "amount": 1501725.5,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "E000300",
+    "amount": 829854.02,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "J000307",
+    "amount": 686403.94,
+    "n_expenditures": 14,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2024-10-22"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 615879.46,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-17"
+   },
+   {
+    "bioguide": "S001183",
+    "amount": 333751.39,
+    "n_expenditures": 14,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "C000059",
+    "amount": 313264.5,
+    "n_expenditures": 5,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 246055.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-08-23",
+    "last_available_at": "2024-08-30"
+   },
+   {
+    "bioguide": "L000598",
+    "amount": 151275.68,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-11"
+   },
+   {
+    "bioguide": "B001323",
+    "amount": 138441.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03"
+   },
+   {
+    "bioguide": "B001321",
+    "amount": 93730.32,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-17"
+   }
+  ]
+ }
+}

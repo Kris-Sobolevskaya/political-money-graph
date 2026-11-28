@@ -1,0 +1,134 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00744185",
+ "name": "NUESTRO PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00744185/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 493457.51,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 273339.51,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 220000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 118.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 456077.4,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 326389.3,
+  "cash_on_hand_end": 82293.08,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 106500.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00461418",
+    "name": "NATIONAL UNION OF HEALTHCARE WORKERS FEDERAL COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 40000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00461418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365536",
+    "name": "CHC BOLD PAC",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
+   },
+   {
+    "committee_id": "C00498873",
+    "name": "TONY CARDENAS FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00498873/?cycle=2024"
+   },
+   {
+    "committee_id": "C00776575",
+    "name": "BLUE STATES PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00776575/?cycle=2024"
+   },
+   {
+    "committee_id": "C00746107",
+    "name": "PROGRESSNOW AZ - FEDERAL",
+    "kind": "contribution",
+    "amount": 6500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-29",
+    "last_available_at": "2025-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00746107/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 30000.0,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "A000381",
+    "amount": 30000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-27",
+    "last_available_at": "2024-07-27"
+   }
+  ]
+ }
+}

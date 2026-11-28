@@ -1,0 +1,111 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00774463",
+ "name": "DEMOCRATS SERVE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00774463/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 241253.07,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 9470.5,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 231782.57,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 235617.96,
+  "contributions_to_candidates_and_committees": 45000.0,
+  "independent_expenditures": 115068.64,
+  "cash_on_hand_end": 20942.44,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 35300.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00848440",
+    "name": "PROTECT PROGRESS",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00848440/?cycle=2024"
+   },
+   {
+    "committee_id": "C00824607",
+    "name": "TOMORROW'S JOBS",
+    "kind": "contribution",
+    "amount": 10300.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-12-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00824607/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 73963.61,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "A000380",
+    "amount": 71463.61,
+    "n_expenditures": 5,
+    "first_available_at": "2023-07-24",
+    "last_available_at": "2023-11-03"
+   },
+   {
+    "bioguide": "F000481",
+    "amount": 2500.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   }
+  ],
+  "oppose": []
+ }
+}

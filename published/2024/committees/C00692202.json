@@ -1,0 +1,185 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00692202",
+ "name": "COURAGE TO CHANGE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00692202/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "OCASIO-CORTEZ"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 269246.69,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 189673.24,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 58000.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 21573.45,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 555370.66,
+  "contributions_to_candidates_and_committees": 95000.0,
+  "independent_expenditures": 279600.0,
+  "cash_on_hand_end": 245750.57,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 58000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00750166",
+    "name": "THE SQUAD VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 58000.0,
+    "n_transactions": 9,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00750166/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 60000.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "R000579",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-27",
+    "last_date": "2024-07-11",
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2024-08-20"
+   },
+   {
+    "bioguide": "R000617",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-29",
+    "last_date": "2024-12-30",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2025-01-31"
+   },
+   {
+    "bioguide": "C001131",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-20",
+    "last_date": "2023-06-20",
+    "first_available_at": "2023-09-05",
+    "last_available_at": "2023-09-05"
+   },
+   {
+    "bioguide": "D000530",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "L000602",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-27",
+    "last_date": "2023-09-27",
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2023-10-18"
+   },
+   {
+    "bioguide": "O000173",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-01",
+    "last_date": "2024-08-01",
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20"
+   },
+   {
+    "bioguide": "P000617",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-25",
+    "last_date": "2024-03-25",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "S000033",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-12",
+    "last_date": "2024-11-12",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "S001218",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-27",
+    "last_date": "2023-09-27",
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2023-10-18"
+   },
+   {
+    "bioguide": "T000481",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-27",
+    "last_date": "2023-09-27",
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2023-10-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 45000.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "L000602",
+    "amount": 45000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   }
+  ],
+  "oppose": []
+ }
+}

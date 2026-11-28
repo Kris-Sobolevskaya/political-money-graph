@@ -1,0 +1,111 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00817122",
+ "name": "GOA VICTORY FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00817122/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1580716.07,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 876691.07,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 700000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4025.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1687977.1,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 1280025.05,
+  "cash_on_hand_end": 28715.53,
+  "debts_owed": 28328.82
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 994043.22,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "C001098",
+    "amount": 631334.88,
+    "n_expenditures": 6,
+    "first_available_at": "2024-07-25",
+    "last_available_at": "2024-10-03"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 293868.69,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-22",
+    "last_available_at": "2024-09-25"
+   },
+   {
+    "bioguide": "S001183",
+    "amount": 23714.15,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 22882.39,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "B001323",
+    "amount": 22243.11,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-23"
+   }
+  ],
+  "oppose": []
+ }
+}

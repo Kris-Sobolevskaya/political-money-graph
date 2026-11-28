@@ -1,0 +1,103 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00796359",
+ "name": "DTR-DAMN THE ROAD",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00796359/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 0.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 168.0,
+  "contributions_to_candidates_and_committees": 150.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 101.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 65.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "T000481",
+    "amount": 35.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-01",
+    "last_date": "2023-11-01",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 30.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-21",
+    "last_date": "2024-09-21",
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-10-07"
+   },
+   {
+    "bioguide": "B001325",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-27",
+    "last_date": "2024-07-10",
+    "first_available_at": "2024-07-08",
+    "last_available_at": "2024-10-07"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

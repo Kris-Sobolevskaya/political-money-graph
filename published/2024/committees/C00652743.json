@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00652743",
+ "name": "JOHN ROSE FOR TENNESSEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00652743/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "JOHN ROSE VICTORY FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 342719.0,
+  "n_committees": 95,
+  "top": [
+   {
+    "committee_id": "C00701938",
+    "name": "JOHN ROSE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 58907.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-04-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00701938/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-08-19",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2025-03-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00043463",
+    "name": "MANUFACTURED HOUSING INSTITUTE PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00043463/?cycle=2024"
+   },
+   {
+    "committee_id": "C00193631",
+    "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-10-17",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00193631/?cycle=2024"
+   },
+   {
+    "committee_id": "C00363945",
+    "name": "SYNGENTA CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00363945/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797670",
+    "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "kind": "contribution",
+    "amount": 7000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-11-17",
+    "last_available_at": "2025-03-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B001243",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-28",
+    "last_date": "2023-12-28",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

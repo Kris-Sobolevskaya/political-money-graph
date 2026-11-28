@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00873877",
+ "name": "SOLIDARITY VICTORY PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00873877/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1148878.69,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 10021.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1138857.69,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 560125.48,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 322770.78,
+  "cash_on_hand_end": 588753.21,
+  "debts_owed": 309060.23
+ },
+ "funded_by_committees": {
+  "total": 320000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00728360",
+    "name": "MOVEMENT VOTER PAC",
+    "kind": "contribution",
+    "amount": 270000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00728360/?cycle=2024"
+   },
+   {
+    "committee_id": "C00736009",
+    "name": "POPULAR DEMOCRACY PAC",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-05",
+    "last_available_at": "2025-02-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00736009/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 87031.25,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "L000602",
+    "amount": 87031.25,
+    "n_expenditures": 9,
+    "first_available_at": "2024-04-25",
+    "last_available_at": "2025-04-30"
+   }
+  ],
+  "oppose": []
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00620971",
+ "name": "FOR OUR FUTURE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00620971/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 12401852.71,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2147872.69,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 4116490.21,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 6137489.81,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 16730962.69,
+  "contributions_to_candidates_and_committees": 1000000.0,
+  "independent_expenditures": 11308766.16,
+  "cash_on_hand_end": 21454.32,
+  "debts_owed": 2081349.79
+ },
+ "funded_by_committees": {
+  "total": 3730302.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 3000302.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-16",
+    "last_available_at": "2025-01-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   },
+   {
+    "committee_id": "C00686832",
+    "name": "WAY TO LEAD PAC",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2025-02-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00686832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00873901",
+    "name": "THE WISCO PROJECT PAC",
+    "kind": "contribution",
+    "amount": 30000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-10-07",
+    "last_available_at": "2025-10-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00873901/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 2491418.55,
+  "oppose_total": 16090.74,
+  "support": [
+   {
+    "bioguide": "S001208",
+    "amount": 1136768.89,
+    "n_expenditures": 22,
+    "first_available_at": "2024-08-29",
+    "last_available_at": "2024-11-02"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 737749.58,
+    "n_expenditures": 281,
+    "first_available_at": "2024-07-04",
+    "last_available_at": "2024-11-03"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 320578.21,
+    "n_expenditures": 44,
+    "first_available_at": "2024-08-12",
+    "last_available_at": "2024-11-03"
+   },
+   {
+    "bioguide": "S001221",
+    "amount": 188607.5,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-11-01"
+   },
+   {
+    "bioguide": "L000590",
+    "amount": 46368.66,
+    "n_expenditures": 14,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-11-03"
+   },
+   {
+    "bioguide": "T000468",
+    "amount": 23235.27,
+    "n_expenditures": 11,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-11-03"
+   },
+   {
+    "bioguide": "M001237",
+    "amount": 20234.4,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "H001066",
+    "amount": 17876.04,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-11-03"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "A000369",
+    "amount": 16089.24,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-11-03"
+   },
+   {
+    "bioguide": "J000307",
+    "amount": 1.5,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17"
+   }
+  ]
+ }
+}

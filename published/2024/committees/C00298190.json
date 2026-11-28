@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00298190",
+ "name": "AMERICAN SHORT LINE AND REGIONAL RAILROAD ASSOCIATION-POLITICAL ACTION CMTE (ASLRRA-PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00298190/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "AMERICAN SHORT LINE AND REGIONAL RAILROAD ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 46475.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 46475.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 69990.59,
+  "contributions_to_candidates_and_committees": 42250.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 66027.8,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 20650.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "G000546",
+    "amount": 4900.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-16",
+    "last_date": "2023-05-16",
+    "first_available_at": "2024-02-28",
+    "last_available_at": "2024-02-28"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 4900.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-24",
+    "last_date": "2023-07-24",
+    "first_available_at": "2024-02-28",
+    "last_available_at": "2024-02-28"
+   },
+   {
+    "bioguide": "E000298",
+    "amount": 4600.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-12",
+    "last_date": "2024-09-12",
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "N000026",
+    "amount": 4000.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-10",
+    "last_date": "2023-07-11",
+    "first_available_at": "2024-02-28",
+    "last_available_at": "2024-02-28"
+   },
+   {
+    "bioguide": "Q000023",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-13",
+    "last_date": "2023-06-13",
+    "first_available_at": "2024-02-28",
+    "last_available_at": "2024-02-28"
+   },
+   {
+    "bioguide": "T000467",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-27",
+    "last_date": "2023-07-27",
+    "first_available_at": "2024-02-28",
+    "last_available_at": "2024-02-28"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-03",
+    "last_date": "2023-05-03",
+    "first_available_at": "2024-02-28",
+    "last_available_at": "2024-02-28"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

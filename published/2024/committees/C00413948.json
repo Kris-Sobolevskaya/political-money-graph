@@ -1,0 +1,285 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00413948",
+ "name": "ARKANSAS FOR LEADERSHIP POLITICAL ACTION COMMITTEE (ARKPAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00413948/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "BOOZMAN"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1656304.39,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 351750.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1266500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 32417.04,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5637.35,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1482750.82,
+  "contributions_to_candidates_and_committees": 695000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 246619.21,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1289891.0,
+  "n_committees": 232,
+  "top": [
+   {
+    "committee_id": "C00494567",
+    "name": "MONDAY MEETING PAC",
+    "kind": "transfer_from_affiliate",
+    "amount": 29088.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-04-12",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00494567/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-23",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002881",
+    "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00002881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-18",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003855",
+    "name": "NATIONAL CONFECTIONERS ASSOCIATION OF THE UNITED STATES, INC. POLITICAL ACTION COMMITTEE (CANDY PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-03-16",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00003855/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009282",
+    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-16",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00009282/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2026-06-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010082",
+    "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION POLITICAL ACTION COMMITTEE (NCTAPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-04-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00010082/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-15",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 100000.0,
+  "n_members": 12,
+  "members": [
+   {
+    "bioguide": "B001261",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-06",
+    "last_date": "2023-02-06",
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2023-07-26"
+   },
+   {
+    "bioguide": "B001299",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-14",
+    "last_date": "2024-03-27",
+    "first_available_at": "2024-01-24",
+    "last_available_at": "2024-04-14"
+   },
+   {
+    "bioguide": "C001096",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-06",
+    "last_date": "2023-02-06",
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2023-07-26"
+   },
+   {
+    "bioguide": "F000482",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-13",
+    "last_date": "2024-03-13",
+    "first_available_at": "2024-04-14",
+    "last_available_at": "2024-04-14"
+   },
+   {
+    "bioguide": "H001089",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-11",
+    "last_date": "2024-07-11",
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-07-23"
+   },
+   {
+    "bioguide": "J000312",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-14",
+    "last_date": "2024-09-06",
+    "first_available_at": "2024-01-24",
+    "last_available_at": "2024-10-09"
+   },
+   {
+    "bioguide": "R000618",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-05",
+    "last_date": "2024-07-11",
+    "first_available_at": "2024-04-14",
+    "last_available_at": "2024-07-23"
+   },
+   {
+    "bioguide": "S001217",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-11",
+    "last_date": "2024-07-11",
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-07-23"
+   },
+   {
+    "bioguide": "C001053",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-12",
+    "last_date": "2024-06-12",
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12"
+   },
+   {
+    "bioguide": "C001114",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-11",
+    "last_date": "2024-07-11",
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-07-23"
+   },
+   {
+    "bioguide": "N000193",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-08",
+    "last_date": "2024-10-08",
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "W000809",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-14",
+    "last_date": "2023-11-14",
+    "first_available_at": "2024-01-24",
+    "last_available_at": "2024-01-24"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

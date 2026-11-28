@@ -1,0 +1,133 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00530766",
+ "name": "WOMEN SPEAK OUT PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00530766/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 11938802.4,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 360439.85,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 11472586.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 19315.96,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 86460.59,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 12600289.61,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 7003104.0,
+  "cash_on_hand_end": 550305.94,
+  "debts_owed": 338774.68
+ },
+ "funded_by_committees": {
+  "total": 11472586.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00571588",
+    "name": "RESTORATION OF AMERICA PAC",
+    "kind": "contribution",
+    "amount": 11472500.0,
+    "n_transactions": 9,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00571588/?cycle=2024"
+   },
+   {
+    "committee_id": "C00814624",
+    "name": "ELECTION INTEGRITY PAC",
+    "kind": "contribution",
+    "amount": 86.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2023-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00814624/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 1191438.3,
+  "oppose_total": 1087617.1,
+  "support": [
+   {
+    "bioguide": "M001242",
+    "amount": 868164.43,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-11-05"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 177032.83,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 146241.04,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-11-05"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "G000574",
+    "amount": 829533.91,
+    "n_expenditures": 9,
+    "first_available_at": "2024-07-05",
+    "last_available_at": "2024-10-25"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 258083.19,
+    "n_expenditures": 3,
+    "first_available_at": "2024-08-30",
+    "last_available_at": "2024-10-18"
+   }
+  ]
+ }
+}

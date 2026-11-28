@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00845685",
+ "name": "LEADERSHIP FOR OHIO FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00845685/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 6536663.04,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5533040.69,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1000000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3622.35,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 6395569.44,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 5477980.7,
+  "cash_on_hand_end": 141093.6,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 999103.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00571588",
+    "name": "RESTORATION OF AMERICA PAC",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00571588/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": -897.0,
+    "n_transactions": 209,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 2229013.12,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "M001242",
+    "amount": 2229013.12,
+    "n_expenditures": 4,
+    "first_available_at": "2024-02-08",
+    "last_available_at": "2024-03-08"
+   }
+  ]
+ }
+}

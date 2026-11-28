@@ -1,0 +1,88 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00739250",
+ "name": "ROOT, INC. POLITICAL ACTION COMMITTEE (ROOT PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00739250/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "ROOT, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 48863.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 48863.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 92004.01,
+  "contributions_to_candidates_and_committees": 6600.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 44287.31,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 3300.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B001281",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-08",
+    "last_date": "2024-10-08",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

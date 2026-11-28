@@ -1,0 +1,213 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00323352",
+ "name": "COMMITTEE FOR A LIVABLE FUTURE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00323352/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 142044.74,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 65780.05,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 41000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 35000.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 264.69,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 138516.38,
+  "contributions_to_candidates_and_committees": 27500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 271893.24,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 72500.0,
+  "n_committees": 16,
+  "top": [
+   {
+    "committee_id": "C00415992",
+    "name": "BLUMENAUER CENTURY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 35000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-15",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00415992/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-09-22",
+    "last_available_at": "2023-09-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2023-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032979",
+    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00032979/?cycle=2024"
+   },
+   {
+    "committee_id": "C00064774",
+    "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-15",
+    "last_available_at": "2023-05-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00064774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00158881",
+    "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 4500.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00158881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032995",
+    "name": "AMALGAMATED TRANSIT UNION - COPE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2023-05-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00032995/?cycle=2024"
+   },
+   {
+    "committee_id": "C00113811",
+    "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00113811/?cycle=2024"
+   },
+   {
+    "committee_id": "C00118208",
+    "name": "AMERICAN ROAD & TRANSPORTATION BUILDERS ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-01-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00118208/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 25000.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "H001094",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-25",
+    "last_date": "2024-10-02",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "S001226",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-25",
+    "last_date": "2024-10-02",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "B001326",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-25",
+    "last_date": "2024-10-02",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-30",
+    "last_date": "2023-04-30",
+    "first_available_at": "2023-05-10",
+    "last_available_at": "2023-05-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

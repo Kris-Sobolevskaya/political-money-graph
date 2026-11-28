@@ -1,0 +1,112 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00861179",
+ "name": "BE FOR INNOVATION PROMOTION PAC (B4IP PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00861179/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 10304.5,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 10300.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4.5,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 9790.62,
+  "contributions_to_candidates_and_committees": 8140.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 513.88,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 7640.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "G000583",
+    "amount": 3840.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-24",
+    "last_date": "2024-05-24",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "K000401",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-29",
+    "last_date": "2023-12-29",
+    "first_available_at": "2024-01-27",
+    "last_available_at": "2024-01-27"
+   },
+   {
+    "bioguide": "M001184",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-07",
+    "last_date": "2024-05-07",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "H001100",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-25",
+    "last_date": "2024-12-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2025-01-28"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

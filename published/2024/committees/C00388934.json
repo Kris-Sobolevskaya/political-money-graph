@@ -1,0 +1,240 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00388934",
+ "name": "FUND FOR AMERICA'S FUTURE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00388934/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "GRAHAM"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 672088.2,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 204880.2,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 453500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 10900.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2808.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 648520.24,
+  "contributions_to_candidates_and_committees": 55036.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 42636.89,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 451900.0,
+  "n_committees": 83,
+  "top": [
+   {
+    "committee_id": "C00690891",
+    "name": "GRAHAM MAJORITY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 10900.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00690891/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-23",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-08-19",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009282",
+    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-16",
+    "last_available_at": "2024-05-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00009282/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2026-06-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-16",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   },
+   {
+    "committee_id": "C00015933",
+    "name": "PINNACLE WEST CAPITAL CORPORATION PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-21",
+    "last_available_at": "2024-03-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00015933/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-05-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-03-16",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 20000.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "B001299",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-15",
+    "last_date": "2023-07-15",
+    "first_available_at": "2023-08-20",
+    "last_available_at": "2023-08-20"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-11",
+    "last_date": "2024-10-11",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-16",
+    "last_date": "2024-05-16",
+    "first_available_at": "2024-06-19",
+    "last_available_at": "2024-06-19"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-22",
+    "last_date": "2024-02-22",
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-03-18"
+   },
+   {
+    "bioguide": "B001243",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "B001325",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-25",
+    "last_date": "2024-10-25",
+    "first_available_at": "2024-12-01",
+    "last_available_at": "2024-12-01"
+   },
+   {
+    "bioguide": "M000194",
+    "amount": -5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-27",
+    "last_date": "2023-03-27",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00482703",
+ "name": "FREEDOM PAC, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00482703/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "HICE FREEDOM FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 48100.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 15100.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 28000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 35288.7,
+  "contributions_to_candidates_and_committees": 6600.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 15365.08,
+  "debts_owed": 5000.0
+ },
+ "funded_by_committees": {
+  "total": 16000.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00755728",
+    "name": "PROVEN CONSERVATIVES PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00755728/?cycle=2024"
+   },
+   {
+    "committee_id": "C00435974",
+    "name": "ANDY HARRIS FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00435974/?cycle=2024"
+   },
+   {
+    "committee_id": "C00663914",
+    "name": "GREAT AMERICAN FUND",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00663914/?cycle=2024"
+   },
+   {
+    "committee_id": "C00801993",
+    "name": "VA CONSERVATIVE LEADERSHIP FUND",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-24",
+    "last_available_at": "2024-01-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00801993/?cycle=2024"
+   },
+   {
+    "committee_id": "C00520841",
+    "name": "FIGHTIN' NINTH POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00520841/?cycle=2024"
+   },
+   {
+    "committee_id": "C00502229",
+    "name": "WEBER FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-01",
+    "last_available_at": "2023-12-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00502229/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3300.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "M001212",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-26",
+    "last_date": "2024-02-26",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

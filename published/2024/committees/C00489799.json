@@ -1,0 +1,167 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00489799",
+ "name": "PLANNED PARENTHOOD VOTES",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00489799/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 19457685.84,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 13951093.52,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 5178922.75,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 327669.57,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 21625252.94,
+  "contributions_to_candidates_and_committees": 3544638.11,
+  "independent_expenditures": 4102970.87,
+  "cash_on_hand_end": 1019002.95,
+  "debts_owed": 163862.28
+ },
+ "funded_by_committees": {
+  "total": 2848000.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00693382",
+    "name": "DEMOCRACY PAC",
+    "kind": "contribution",
+    "amount": 2500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00693382/?cycle=2024"
+   },
+   {
+    "committee_id": "C00882381",
+    "name": "PEOPLE POWER PENNSYLVANIA",
+    "kind": "contribution",
+    "amount": 275000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-31",
+    "last_available_at": "2025-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00882381/?cycle=2024"
+   },
+   {
+    "committee_id": "C00416131",
+    "name": "MIDWEST VALUES PAC",
+    "kind": "contribution",
+    "amount": 40000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00416131/?cycle=2024"
+   },
+   {
+    "committee_id": "C00473918",
+    "name": "WOMEN VOTE",
+    "kind": "contribution",
+    "amount": 33000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-13",
+    "last_available_at": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00473918/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 20851.8,
+  "oppose_total": 354671.24,
+  "support": [
+   {
+    "bioguide": "R000622",
+    "amount": 7244.43,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "K000009",
+    "amount": 4237.73,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "L000601",
+    "amount": 3531.43,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "S001223",
+    "amount": 3531.43,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "D000530",
+    "amount": 1719.03,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-30",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "P000614",
+    "amount": 587.75,
+    "n_expenditures": 1,
+    "first_available_at": "2023-02-01",
+    "last_available_at": "2023-02-01"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "M001243",
+    "amount": 354671.24,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-11-02"
+   }
+  ]
+ }
+}

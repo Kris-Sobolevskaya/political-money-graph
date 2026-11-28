@@ -1,0 +1,115 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00518787",
+ "name": "CALIFORNIA CATTLEMEN'S ASSOCIATION FEDERAL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00518787/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "CALIFORNIA CATTLEMEN'S ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 12151.25,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 12151.25,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 13300.0,
+  "contributions_to_candidates_and_committees": 11600.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 311.25,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 6800.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "T000467",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-21",
+    "last_date": "2024-10-21",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-02",
+    "last_date": "2024-10-02",
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "H001068",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-29",
+    "last_date": "2024-05-29",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "S001189",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-07-17",
+    "last_available_at": "2023-07-17"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00614214",
+ "name": "BERGMANFORCONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00614214/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "THE BERGMAN VICTORY COMMITTEE"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 1354705.0,
+  "n_committees": 176,
+  "top": [
+   {
+    "committee_id": "C00696088",
+    "name": "THE BERGMAN VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 644457.0,
+    "n_transactions": 15,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00696088/?cycle=2024"
+   },
+   {
+    "committee_id": "C00488262",
+    "name": "NETJETS ASSOCIATION OF SHARED AIRCRAFT PILOTS PAC; NJASAP PAC",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-09-01",
+    "last_available_at": "2024-03-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00488262/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-06-14",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024968",
+    "name": "AMERICAN OPTOMETRIC ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-02-15",
+    "last_available_at": "2024-01-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00024968/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-17",
+    "last_available_at": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035451",
+    "name": "AIR LINE PILOTS ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-02-20",
+    "last_available_at": "2024-02-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00035451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075473",
+    "name": "CMS ENERGY CORPORATION EMPLOYEES FOR BETTER GOVERNMENT- FEDERAL",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-03-17",
+    "last_available_at": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00075473/?cycle=2024"
+   },
+   {
+    "committee_id": "C00079681",
+    "name": "NATIONAL PROPANE GAS ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-02-15",
+    "last_available_at": "2024-02-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00079681/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "M001215",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-19",
+    "last_date": "2024-11-19",
+    "first_available_at": "2024-12-12",
+    "last_available_at": "2024-12-12"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

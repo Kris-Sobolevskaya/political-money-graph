@@ -1,0 +1,133 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00558932",
+ "name": "MAXIM HEALTHCARE SERVICES INC POLITICAL ACTION COMMITTEE (MAXIM HEALTHCARE PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00558932/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "MAXIM HEALTHCARE SERVICES, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 131380.78,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 131380.78,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 156140.0,
+  "contributions_to_candidates_and_committees": 37000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 84405.23,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 8000.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "G000558",
+    "amount": 3000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-21",
+    "last_date": "2024-09-27",
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "B001285",
+    "amount": 1000.0,
+    "n_transactions": 3,
+    "first_date": "2024-09-27",
+    "last_date": "2024-10-10",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "D000624",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-21",
+    "last_date": "2023-09-21",
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2023-10-18"
+   },
+   {
+    "bioguide": "L000566",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-21",
+    "last_date": "2023-09-21",
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2023-10-18"
+   },
+   {
+    "bioguide": "S001199",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-21",
+    "last_date": "2023-09-21",
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2023-10-18"
+   },
+   {
+    "bioguide": "T000472",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00431478",
+ "name": "GIVING WILLINGLY EMPOWERING NATIONALLY PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00431478/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "MOORE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 428127.12,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 157640.01,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 263335.5,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 7151.61,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 428711.03,
+  "contributions_to_candidates_and_committees": 41172.43,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 7209.77,
+  "debts_owed": 7220.8
+ },
+ "funded_by_committees": {
+  "total": 259687.0,
+  "n_committees": 48,
+  "top": [
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-16",
+    "last_available_at": "2024-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-05-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-15",
+    "last_available_at": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077321",
+    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2025-07-23",
+    "last_available_at": "2025-07-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00105981",
+    "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00105981/?cycle=2024"
+   },
+   {
+    "committee_id": "C00121319",
+    "name": "THRIVENT FINANCIAL FOR LUTHERANS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-01-08",
+    "last_available_at": "2024-04-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00121319/?cycle=2024"
+   },
+   {
+    "committee_id": "C00130773",
+    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-18",
+    "last_available_at": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00130773/?cycle=2024"
+   },
+   {
+    "committee_id": "C00158881",
+    "name": "NEW YORK LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2025-01-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00158881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00197095",
+    "name": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE (NMPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-02-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00197095/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 10000.0,
+  "n_members": 11,
+  "members": [
+   {
+    "bioguide": "L000397",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-26",
+    "last_date": "2024-02-26",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "B001315",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "G000585",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "L000593",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "L000602",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-03",
+    "last_date": "2024-11-03",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "M001208",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-02",
+    "last_date": "2024-01-02",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "N000147",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-05",
+    "last_date": "2024-06-05",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "R000579",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-30",
+    "last_date": "2023-06-30",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "S001225",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-30",
+    "last_date": "2023-06-30",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "S001201",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-09",
+    "last_date": "2024-02-09",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "L000601",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2023-07-05",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-01-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

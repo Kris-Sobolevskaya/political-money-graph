@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00855064",
+ "name": "CONSERVATIVE VALUES FOR UTAH",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00855064/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-05",
+  "receipts": 6243822.09,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 4920400.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1313505.44,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 9916.65,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 6243822.09,
+  "contributions_to_candidates_and_committees": 275000.0,
+  "independent_expenditures": 5342129.42,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1312505.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00840710",
+    "name": "BIG SKY ACTION FUND",
+    "kind": "contribution",
+    "amount": 1020000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00840710/?cycle=2024"
+   },
+   {
+    "committee_id": "C00876409",
+    "name": "NHA ACTION",
+    "kind": "contribution",
+    "amount": 150000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00876409/?cycle=2024"
+   },
+   {
+    "committee_id": "C00834333",
+    "name": "AMERICAN RESILIENCE",
+    "kind": "contribution",
+    "amount": 120304.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-09",
+    "last_available_at": "2024-04-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00834333/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835942",
+    "name": "DEFEND OHIO VALUES PAC",
+    "kind": "contribution",
+    "amount": 22201.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-22",
+    "last_available_at": "2024-05-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00835942/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 4989120.15,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "C001114",
+    "amount": 4989120.15,
+    "n_expenditures": 33,
+    "first_available_at": "2024-03-03",
+    "last_available_at": "2024-06-19"
+   }
+  ],
+  "oppose": []
+ }
+}

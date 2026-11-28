@@ -1,0 +1,145 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00338848",
+ "name": "HOOSIER PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00338848/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "DAN BURTON FOR CONGRESS COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4926.24,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4926.24,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4687.0,
+  "contributions_to_candidates_and_committees": 3500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 239.24,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 8000.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00100321",
+    "name": "L3HARRIS TECHNOLOGIES, INC. PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00100321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00390112",
+    "name": "RED GOLD, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-01",
+    "last_available_at": "2024-07-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00390112/?cycle=2024"
+   },
+   {
+    "committee_id": "C00078451",
+    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2023-08-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00078451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00172841",
+    "name": "UNITED EGG ASSOCIATION EGGPAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2023-08-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00172841/?cycle=2024"
+   },
+   {
+    "committee_id": "C00552083",
+    "name": "HALL RENDER KILLIAN HEATH & LYMAN PC EMPLOYEE PAC  AKA HALLWAY PAC FEDERAL",
+    "kind": "transfer_from_affiliate",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-02",
+    "last_available_at": "2024-01-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00552083/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3500.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "W000795",
+    "amount": 2500.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-26",
+    "last_date": "2024-12-09",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2025-01-28"
+   },
+   {
+    "bioguide": "J000307",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-16",
+    "last_date": "2023-11-16",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

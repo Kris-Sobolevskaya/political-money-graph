@@ -1,0 +1,217 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00828426",
+ "name": "BLUE RIDGE VICTORY FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00828426/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "EDWARDS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 40556.82,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 23500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 17056.82,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 36390.85,
+  "contributions_to_candidates_and_committees": 35250.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 4165.97,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 40556.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00830638",
+    "name": "CHUCK EDWARDS LEADERSHIP COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 17056.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00830638/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00693127",
+    "name": "BUILDING BRIDGES PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-10",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00693127/?cycle=2024"
+   },
+   {
+    "committee_id": "C00251751",
+    "name": "LOWE'S COMPANIES, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-03",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00251751/?cycle=2024"
+   },
+   {
+    "committee_id": "C00165159",
+    "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-30",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00165159/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 9250.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "B001321",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-16",
+    "last_date": "2024-09-16",
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-13"
+   },
+   {
+    "bioguide": "B001327",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-14",
+    "last_date": "2023-12-14",
+    "first_available_at": "2024-01-28",
+    "last_available_at": "2024-01-28"
+   },
+   {
+    "bioguide": "C000059",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-18",
+    "last_date": "2024-10-18",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "E000300",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-16",
+    "last_date": "2024-09-16",
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-13"
+   },
+   {
+    "bioguide": "F000466",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "H001100",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-16",
+    "last_date": "2024-09-16",
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-13"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "C001133",
+    "amount": 750.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-18",
+    "last_date": "2024-10-18",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "V000135",
+    "amount": 750.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-18",
+    "last_date": "2024-10-18",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "Z000018",
+    "amount": 750.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-18",
+    "last_date": "2024-10-18",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00849828",
+ "name": "TARA FOR WISCONSIN",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00849828/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 5000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B001230",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-14",
+    "last_date": "2024-02-14",
+    "first_available_at": "2024-02-26",
+    "last_available_at": "2024-02-26"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

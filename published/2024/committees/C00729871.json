@@ -1,0 +1,218 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00729871",
+ "name": "PUTTING PEOPLE FIRST PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00729871/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "GARCIA"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 41894.64,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8394.64,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 33500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 35591.58,
+  "contributions_to_candidates_and_committees": 26000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 17478.22,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 28500.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-17",
+    "last_available_at": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-20",
+    "last_available_at": "2024-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-19",
+    "last_available_at": "2023-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077321",
+    "name": "AMERICAN INSTITUTE OF CERTIFIED PUBLIC ACCOUNTANTS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-07-24",
+    "last_available_at": "2025-07-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00077321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00426775",
+    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00426775/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 12500.0,
+  "n_members": 9,
+  "members": [
+   {
+    "bioguide": "G000574",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-15",
+    "last_date": "2023-08-15",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "K000009",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "P000614",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "S001226",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "D000629",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "H001081",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "L000593",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "S001216",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "V000136",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

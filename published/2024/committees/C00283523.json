@@ -1,0 +1,121 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00283523",
+ "name": "DALLAS ENTREPRENEUR POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00283523/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "DALLAS ENTREPRENEURS - SESSIONS 2018 FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 40562.59,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 40551.77,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10.82,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 39707.24,
+  "contributions_to_candidates_and_committees": 21000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 2855.86,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 13000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "G000589",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-04",
+    "last_date": "2024-03-04",
+    "first_available_at": "2024-04-09",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-21",
+    "last_date": "2024-08-21",
+    "first_available_at": "2024-11-26",
+    "last_available_at": "2024-11-26"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-21",
+    "last_date": "2024-08-21",
+    "first_available_at": "2024-11-26",
+    "last_available_at": "2024-11-26"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-21",
+    "last_date": "2024-08-21",
+    "first_available_at": "2024-11-26",
+    "last_available_at": "2024-11-26"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-21",
+    "last_date": "2024-08-21",
+    "first_available_at": "2024-11-26",
+    "last_available_at": "2024-11-26"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

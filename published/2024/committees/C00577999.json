@@ -1,0 +1,157 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00577999",
+ "name": "BANKS FOR SENATE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00577999/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "S",
+   "label": "Senate"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "BANKS VICTORY FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 2760815.0,
+  "n_committees": 351,
+  "top": [
+   {
+    "committee_id": "C00770180",
+    "name": "CORNYN VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 373098.0,
+    "n_transactions": 10,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00770180/?cycle=2024"
+   },
+   {
+    "committee_id": "C00734913",
+    "name": "BANKS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 275135.0,
+    "n_transactions": 14,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00734913/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 203932.0,
+    "n_transactions": 9,
+    "first_available_at": "2023-10-12",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00887299",
+    "name": "ADVANCE THE SENATE",
+    "kind": "transfer_from_affiliate",
+    "amount": 93738.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-11-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00887299/?cycle=2024"
+   },
+   {
+    "committee_id": "C00872101",
+    "name": "RECLAIM THE MAJORITY",
+    "kind": "transfer_from_affiliate",
+    "amount": 74450.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-12-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00872101/?cycle=2024"
+   },
+   {
+    "committee_id": "C00875542",
+    "name": "2024 SENATORS CLASSIC COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 58000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00875542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00874487",
+    "name": "SENATE PATH TO VICTORY 2024",
+    "kind": "contribution",
+    "amount": 49723.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00874487/?cycle=2024"
+   },
+   {
+    "committee_id": "C00829416",
+    "name": "BANKS FOR IN SENATE REPUBLICAN NOMINEE FUND 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 48540.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00829416/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837070",
+    "name": "2023 SENATORS CLASSIC COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 30941.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-11",
+    "last_available_at": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00837070/?cycle=2024"
+   },
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "kind": "contribution",
+    "amount": 23000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-04",
+    "last_available_at": "2023-05-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "J000311",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-03",
+    "last_date": "2024-06-03",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

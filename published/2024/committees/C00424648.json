@@ -1,0 +1,115 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00424648",
+ "name": "OHIO DAIRY PRODUCERS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00424648/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "OHIO DAIRY PRODUCERS PAC"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 8576.25,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8576.25,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4380.5,
+  "contributions_to_candidates_and_committees": 2750.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 9196.62,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 2750.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "B001313",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-03",
+    "last_date": "2024-05-03",
+    "first_available_at": "2024-07-03",
+    "last_available_at": "2024-07-03"
+   },
+   {
+    "bioguide": "M001222",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-23",
+    "last_date": "2024-02-23",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "C001126",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-20",
+    "last_date": "2024-08-20",
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-04"
+   },
+   {
+    "bioguide": "K000009",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-30",
+    "last_date": "2023-10-30",
+    "first_available_at": "2024-01-04",
+    "last_available_at": "2024-01-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

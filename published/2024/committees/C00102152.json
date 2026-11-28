@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00102152",
+ "name": "WASHINGTON GAS LIGHT COMPANY/SEMCO ENERGY EMPLOYEE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00102152/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "WASHINGTON GAS LIGHT COMPANY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 193248.6,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 193245.82,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2.78,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 222613.0,
+  "contributions_to_candidates_and_committees": 48000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 69861.51,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 8000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "C001108",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "A000382",
+    "amount": 1500.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-25",
+    "last_date": "2024-07-25",
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-08-20"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-07",
+    "last_date": "2024-05-07",
+    "first_available_at": "2024-06-19",
+    "last_available_at": "2024-06-19"
+   },
+   {
+    "bioguide": "H000874",
+    "amount": 1500.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-16",
+    "last_date": "2024-06-27",
+    "first_available_at": "2023-06-16",
+    "last_available_at": "2024-07-16"
+   },
+   {
+    "bioguide": "W000804",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-07",
+    "last_date": "2024-05-07",
+    "first_available_at": "2024-06-19",
+    "last_available_at": "2024-06-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

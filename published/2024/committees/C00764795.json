@@ -1,0 +1,270 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00764795",
+ "name": "WE THE PEOPLE LEADERSHIP PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00764795/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "BOEBERT"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 59327.44,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 54827.44,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2500.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 92084.73,
+  "contributions_to_candidates_and_committees": 83800.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 10724.56,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 58826.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00764803",
+    "name": "TEAM BOEBERT JOINT FUNDRAISING COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 28183.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-10-14",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00764803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00764803",
+    "name": "TEAM BOEBERT JOINT FUNDRAISING COMMITTEE",
+    "kind": "contribution",
+    "amount": 26643.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00764803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00612432",
+    "name": "FRIENDS OF MATT GAETZ",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00612432/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 45800.0,
+  "n_members": 17,
+  "members": [
+   {
+    "bioguide": "M000194",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-28",
+    "last_date": "2024-03-28",
+    "first_available_at": "2024-04-14",
+    "last_available_at": "2024-04-14"
+   },
+   {
+    "bioguide": "B001302",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-13",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "C001132",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-13",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "G000603",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-18",
+    "last_date": "2024-01-18",
+    "first_available_at": "2024-04-14",
+    "last_available_at": "2024-04-14"
+   },
+   {
+    "bioguide": "C001115",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "L000596",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "M001211",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "first_available_at": "2024-04-14",
+    "last_available_at": "2024-04-14"
+   },
+   {
+    "bioguide": "R000614",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "E000300",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "H001086",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "H001100",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "D000032",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "H001096",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "S000929",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "first_available_at": "2024-04-14",
+    "last_available_at": "2024-04-14"
+   },
+   {
+    "bioguide": "M001204",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "M001216",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

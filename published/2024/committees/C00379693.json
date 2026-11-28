@@ -1,0 +1,106 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00379693",
+ "name": "AMALGAMATED BANK PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00379693/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "AMALGAMATED BANK"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 38673.8,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 38673.8,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 38750.0,
+  "contributions_to_candidates_and_committees": 38750.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 2440.97,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 8000.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "A000382",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-15",
+    "last_date": "2024-10-15",
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "T000460",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-06",
+    "last_date": "2023-05-17",
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15"
+   },
+   {
+    "bioguide": "H001066",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-06",
+    "last_date": "2023-03-06",
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

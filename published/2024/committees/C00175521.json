@@ -1,0 +1,129 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00175521",
+ "name": "KANSANS FOR LIFE FEDERAL POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00175521/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "KANSANS FOR LIFE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 39817.12,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 37807.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10.12,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 32297.12,
+  "contributions_to_candidates_and_committees": 2500.0,
+  "independent_expenditures": 25902.3,
+  "cash_on_hand_end": 8256.71,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 5500.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00649525",
+    "name": "RESTORING OUR NATION PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00649525/?cycle=2024"
+   },
+   {
+    "committee_id": "C00460659",
+    "name": "MANN FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00460659/?cycle=2024"
+   },
+   {
+    "committee_id": "C00632067",
+    "name": "RON ESTES FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2023-04-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00632067/?cycle=2024"
+   },
+   {
+    "committee_id": "C00632323",
+    "name": "DEFEND OUR CONSERVATIVE SENATE PAC (DOC'S PAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00632323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2500.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "F000470",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-10",
+    "last_date": "2023-02-10",
+    "first_available_at": "2023-07-06",
+    "last_available_at": "2023-07-06"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

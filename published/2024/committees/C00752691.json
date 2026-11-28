@@ -1,0 +1,155 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00752691",
+ "name": "ONE FOR ALL COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00752691/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 20890969.07,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 19586369.11,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1252500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 52099.96,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 20835883.15,
+  "contributions_to_candidates_and_committees": 10000.0,
+  "independent_expenditures": 16350507.1,
+  "cash_on_hand_end": 265843.57,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1100400.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00693382",
+    "name": "DEMOCRACY PAC",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00693382/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 80000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-20",
+    "last_available_at": "2025-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00877183",
+    "name": "THE JUNO FUND",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00877183/?cycle=2024"
+   },
+   {
+    "committee_id": "C00619528",
+    "name": "LOS ANGELES WOMEN'S GIVING COLLECTIVE PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00619528/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891374",
+    "name": "MANCHESTER-BY-THE-SEA DEMOCRATIC TOWN COMMITTEE",
+    "kind": "contribution",
+    "amount": 400.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00891374/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 1923382.87,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "B001230",
+    "amount": 1396055.15,
+    "n_expenditures": 10,
+    "first_available_at": "2024-09-22",
+    "last_available_at": "2025-01-29"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 378332.57,
+    "n_expenditures": 7,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2025-01-29"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 123031.61,
+    "n_expenditures": 6,
+    "first_available_at": "2025-01-29",
+    "last_available_at": "2025-01-29"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 25963.54,
+    "n_expenditures": 4,
+    "first_available_at": "2024-09-25",
+    "last_available_at": "2025-01-29"
+   }
+  ],
+  "oppose": []
+ }
+}

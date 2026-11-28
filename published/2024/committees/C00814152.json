@@ -1,0 +1,215 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00814152",
+ "name": "TURNING POINT PAC INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00814152/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 7163809.57,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1959793.06,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5204016.51,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 7064764.12,
+  "contributions_to_candidates_and_committees": 85000.0,
+  "independent_expenditures": 1394248.28,
+  "cash_on_hand_end": 249304.83,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1250000.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00888172",
+    "name": "MAHA ALLIANCE",
+    "kind": "contribution",
+    "amount": 700000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00888172/?cycle=2024"
+   },
+   {
+    "committee_id": "C00867036",
+    "name": "RIGHT FOR AMERICA",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00867036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00884361",
+    "name": "THE AMERICAN DREAM PAC",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-03",
+    "last_available_at": "2025-01-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00884361/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 60000.0,
+  "n_members": 12,
+  "members": [
+   {
+    "bioguide": "B001243",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-05",
+    "last_date": "2024-02-05",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20"
+   },
+   {
+    "bioguide": "B001299",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-08",
+    "last_date": "2023-12-01",
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "B001321",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11"
+   },
+   {
+    "bioguide": "B001323",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11"
+   },
+   {
+    "bioguide": "B001327",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-05",
+    "last_date": "2024-02-05",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20"
+   },
+   {
+    "bioguide": "C001132",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11"
+   },
+   {
+    "bioguide": "H001098",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11"
+   },
+   {
+    "bioguide": "L000596",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-08",
+    "last_date": "2023-12-01",
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "S001217",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-05",
+    "last_date": "2024-02-05",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20"
+   },
+   {
+    "bioguide": "V000135",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

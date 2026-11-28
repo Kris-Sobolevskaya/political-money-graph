@@ -1,0 +1,228 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00326009",
+ "name": "ELECTRIC POWER SUPPLY ASSOCIATION POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00326009/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "ELECTRIC POWER SUPPLY ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 109435.53,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 28220.5,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 30500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 50715.03,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 95861.1,
+  "contributions_to_candidates_and_committees": 47500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 54531.68,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 30000.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00226548",
+    "name": "VISTRA EMPLOYEE POLITICAL ACTION COMMITTEE OF VISTRA CORP.",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00226548/?cycle=2024"
+   },
+   {
+    "committee_id": "C00479998",
+    "name": "TENASKA INC EMPLOYEES POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-03",
+    "last_available_at": "2024-03-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00479998/?cycle=2024"
+   },
+   {
+    "committee_id": "C00362640",
+    "name": "CALPINE LLC PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00362640/?cycle=2024"
+   },
+   {
+    "committee_id": "C00366559",
+    "name": "NRG ENERGY INC POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-07",
+    "last_available_at": "2023-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00366559/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 28500.0,
+  "n_members": 12,
+  "members": [
+   {
+    "bioguide": "B001261",
+    "amount": 4500.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-25",
+    "last_date": "2024-03-21",
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2024-04-10"
+   },
+   {
+    "bioguide": "P000034",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-15",
+    "last_date": "2024-07-23",
+    "first_available_at": "2024-06-10",
+    "last_available_at": "2024-08-06"
+   },
+   {
+    "bioguide": "F000468",
+    "amount": 3000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-09",
+    "last_date": "2024-05-15",
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2024-06-10"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 3000.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-19",
+    "last_date": "2024-04-25",
+    "first_available_at": "2024-02-13",
+    "last_available_at": "2024-05-14"
+   },
+   {
+    "bioguide": "V000131",
+    "amount": 3000.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-19",
+    "last_date": "2024-07-01",
+    "first_available_at": "2024-02-13",
+    "last_available_at": "2024-08-06"
+   },
+   {
+    "bioguide": "B001306",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-05",
+    "last_date": "2023-07-05",
+    "first_available_at": "2024-02-13",
+    "last_available_at": "2024-02-13"
+   },
+   {
+    "bioguide": "B001303",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-01",
+    "last_date": "2024-04-02",
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2024-05-14"
+   },
+   {
+    "bioguide": "C001114",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-25",
+    "last_date": "2023-10-19",
+    "first_available_at": "2024-02-13",
+    "last_available_at": "2024-02-14"
+   },
+   {
+    "bioguide": "W000814",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-24",
+    "last_date": "2024-04-09",
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2024-05-14"
+   },
+   {
+    "bioguide": "C001096",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-02",
+    "last_date": "2023-10-02",
+    "first_available_at": "2024-02-13",
+    "last_available_at": "2024-02-13"
+   },
+   {
+    "bioguide": "C001120",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-13",
+    "last_date": "2024-06-13",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "W000821",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-21",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-04-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

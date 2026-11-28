@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "G000599",
  "name": "Daniel S. Goldman",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 2,
     "first_date": "2023-06-01",
     "last_date": "2024-07-09",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2024-08-07",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 4,
     "first_date": "2023-06-13",
     "last_date": "2024-06-21",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-08-15",
     "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 3,
     "first_date": "2023-05-08",
     "last_date": "2023-12-11",
+    "first_available_at": "2023-06-16",
+    "last_available_at": "2024-01-19",
     "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2023-03-07",
     "last_date": "2023-03-07",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20",
     "fec_url": "https://www.fec.gov/data/committee/C00344234/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 2,
     "first_date": "2024-04-12",
     "last_date": "2024-09-16",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 3,
     "first_date": "2023-03-23",
     "last_date": "2024-08-22",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-09-19",
     "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 3,
     "first_date": "2023-03-09",
     "last_date": "2024-10-30",
+    "first_available_at": "2023-04-12",
+    "last_available_at": "2025-02-20",
     "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
    },
    {
@@ -160,17 +174,21 @@
     "n_transactions": 4,
     "first_date": "2023-03-13",
     "last_date": "2023-12-01",
+    "first_available_at": "2023-04-12",
+    "last_available_at": "2024-01-25",
     "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
    },
    {
     "committee_id": "C00139659",
     "name": "JOINT ACTION COMMITTEE FOR POLITICAL AFFAIRS",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 7500.0,
     "n_transactions": 4,
     "first_date": "2023-04-19",
     "last_date": "2024-05-28",
+    "first_available_at": "2023-05-17",
+    "last_available_at": "2024-06-20",
     "fec_url": "https://www.fec.gov/data/committee/C00139659/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 7,
     "first_date": "2023-09-18",
     "last_date": "2024-09-16",
+    "first_available_at": "2023-10-12",
+    "last_available_at": "2024-10-14",
     "fec_url": "https://www.fec.gov/data/committee/C00359539/?cycle=2024"
    }
   ]

@@ -1,0 +1,106 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00879858",
+ "name": "BUILD WISCONSIN PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00879858/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "HOVDE VICTORY COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 161188.04,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 161188.04,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 123325.0,
+  "contributions_to_candidates_and_committees": 103300.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 37863.04,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 161185.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00875583",
+    "name": "HOVDE VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 141643.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-09-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00875583/?cycle=2024"
+   },
+   {
+    "committee_id": "C00888503",
+    "name": "BATTLEGROUND VICTORY 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 19542.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00888503/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3300.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "L000599",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

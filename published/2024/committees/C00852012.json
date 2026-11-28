@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00852012",
+ "name": "TEAM MCCORMICK",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00852012/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "J",
+   "label": "Joint fundraiser"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 10893113.11,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 10651811.51,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 241100.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 201.6,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 10811457.45,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 81655.66,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 285630.0,
+  "n_committees": 38,
+  "top": [
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "kind": "contribution",
+    "amount": 67500.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00409516",
+    "name": "DIRECT SUPPLY, INC. PARTNERS PAC (DSI PARTNERS PAC)",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00409516/?cycle=2024"
+   },
+   {
+    "committee_id": "C00705996",
+    "name": "DIVERSIFIED GAS & OIL CORPORATION PAC",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00705996/?cycle=2024"
+   },
+   {
+    "committee_id": "C00364133",
+    "name": "DUANE MORRIS GOVERNMENT COMMITTEE",
+    "kind": "contribution",
+    "amount": 12000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00364133/?cycle=2024"
+   },
+   {
+    "committee_id": "C00162735",
+    "name": "FINANCIAL SERVICES POLITICAL COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-05-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00162735/?cycle=2024"
+   },
+   {
+    "committee_id": "C00390674",
+    "name": "FREEDOM FUND",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00390674/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489336",
+    "name": "WILD AND WONDERFUL PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00489336/?cycle=2024"
+   },
+   {
+    "committee_id": "C00599464",
+    "name": "SMUCKER FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00599464/?cycle=2024"
+   },
+   {
+    "committee_id": "C00662791",
+    "name": "ARBOR REALTY TRUST, INC. POLITICAL ACTION COMMITTEE (ARTPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-10",
+    "last_available_at": "2024-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00662791/?cycle=2024"
+   },
+   {
+    "committee_id": "C00708172",
+    "name": "PA-FIRST PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-08",
+    "last_available_at": "2024-04-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00708172/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1420257.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "M001243",
+    "amount": 1420257.0,
+    "n_transactions": 4,
+    "first_date": "2024-09-19",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

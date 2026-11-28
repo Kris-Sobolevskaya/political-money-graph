@@ -1,0 +1,96 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00429456",
+ "name": "SANTA BARBARA WOMEN'S POLITICAL COMMITTEE (FED)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00429456/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "A",
+   "label": "Authorized by a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 3103.5,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2723.5,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 380.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1996.76,
+  "contributions_to_candidates_and_committees": 1500.0,
+  "independent_expenditures": 279.88,
+  "cash_on_hand_end": 3343.35,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 325.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00576041",
+    "name": "SALUD CARBAJAL FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 325.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00576041/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1500.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "C001112",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-22",
+    "last_date": "2024-01-22",
+    "first_available_at": "2024-02-22",
+    "last_available_at": "2024-02-22"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

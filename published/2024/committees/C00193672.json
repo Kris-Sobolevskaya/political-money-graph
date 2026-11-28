@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00193672",
+ "name": "PACIFIC SEAFOOD PROCESSORS ASSOCIATION POLITICAL ACTION COMMITTEE (PSPAPAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00193672/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "PACIFIC SEAFOOD PROCESSORS ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 24500.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 24500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 29000.0,
+  "contributions_to_candidates_and_committees": 25000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 16275.23,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 13500.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "D000617",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-16",
+    "last_date": "2024-10-07",
+    "first_available_at": "2025-07-16",
+    "last_available_at": "2026-02-27"
+   },
+   {
+    "bioguide": "N000189",
+    "amount": 3000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-10",
+    "last_date": "2024-09-09",
+    "first_available_at": "2025-07-15",
+    "last_available_at": "2026-02-27"
+   },
+   {
+    "bioguide": "C000127",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-09",
+    "first_available_at": "2025-07-16",
+    "last_available_at": "2025-07-16"
+   },
+   {
+    "bioguide": "L000560",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-28",
+    "last_date": "2024-02-28",
+    "first_available_at": "2025-07-15",
+    "last_available_at": "2025-07-15"
+   },
+   {
+    "bioguide": "B000668",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-16",
+    "last_date": "2023-06-16",
+    "first_available_at": "2026-02-27",
+    "last_available_at": "2026-02-27"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-17",
+    "last_date": "2024-09-17",
+    "first_available_at": "2025-07-16",
+    "last_available_at": "2025-07-16"
+   },
+   {
+    "bioguide": "S001159",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-18",
+    "last_date": "2024-11-18",
+    "first_available_at": "2025-07-16",
+    "last_available_at": "2025-07-16"
+   },
+   {
+    "bioguide": "R000621",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-11",
+    "last_date": "2024-10-11",
+    "first_available_at": "2025-07-16",
+    "last_available_at": "2025-07-16"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00497842",
+ "name": "STRATEGY PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00497842/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 378300.72,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 62711.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 117500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 198089.71,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 347448.44,
+  "contributions_to_candidates_and_committees": 180000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 75059.53,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 315589.0,
+  "n_committees": 21,
+  "top": [
+   {
+    "committee_id": "C00671933",
+    "name": "RON JOHNSON VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 198089.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00671933/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00085316",
+    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00085316/?cycle=2024"
+   },
+   {
+    "committee_id": "C00109017",
+    "name": "AT&T INC. EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE (AT&T EMPLOYEE FEDERAL PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-18",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00109017/?cycle=2024"
+   },
+   {
+    "committee_id": "C00197228",
+    "name": "ELEVANCE HEALTH, INC. POLITICAL ACTION COMMITTEE (ELEVANCE HEALTH PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00197228/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00274431",
+    "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00274431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00384818",
+    "name": "CVS HEALTH PAC",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00384818/?cycle=2024"
+   },
+   {
+    "committee_id": "C00426775",
+    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-12-18",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00426775/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 65000.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "M001242",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-08",
+    "last_date": "2024-03-08",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20"
+   },
+   {
+    "bioguide": "S001217",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-01",
+    "last_date": "2023-08-01",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-17",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-23",
+    "last_date": "2023-02-23",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "B001299",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-16",
+    "last_date": "2023-06-16",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-20",
+    "last_date": "2024-09-20",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-16",
+    "last_date": "2024-10-16",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "V000135",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-16",
+    "last_date": "2024-10-16",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-28",
+    "last_date": "2023-06-28",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

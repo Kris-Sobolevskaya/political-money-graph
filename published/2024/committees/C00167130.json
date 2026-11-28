@@ -1,0 +1,198 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00167130",
+ "name": "PENNSYLVANIA DEMOCRATIC PARTY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00167130/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "DNC SERVICES CORPORATION/DEMOCRATIC NATIONAL COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 52290367.96,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2520947.18,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1644977.38,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 44707931.06,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3416512.34,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 52667921.93,
+  "contributions_to_candidates_and_committees": 5000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 260216.14,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 45890594.0,
+  "n_committees": 74,
+  "top": [
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 27166654.0,
+    "n_transactions": 44,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00545830",
+    "name": "CASEY KEYSTONE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3744525.0,
+    "n_transactions": 29,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00545830/?cycle=2024"
+   },
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3541900.0,
+    "n_transactions": 15,
+    "first_available_at": "2024-06-07",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 1472000.0,
+    "n_transactions": 15,
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00042366",
+    "name": "DSCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 1455600.0,
+    "n_transactions": 31,
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00042366/?cycle=2024"
+   },
+   {
+    "committee_id": "C00162578",
+    "name": "W VA STATE DEMOCRATIC EX COM",
+    "kind": "transfer_from_affiliate",
+    "amount": 910000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00162578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00703975",
+    "name": "FIGHT FOR THE PEOPLE PAC",
+    "kind": "contribution",
+    "amount": 800000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-29",
+    "last_available_at": "2025-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00703975/?cycle=2024"
+   },
+   {
+    "committee_id": "C00141812",
+    "name": "DEMOCRATIC STATE CENTRAL COMMITTEE OF MARYLAND",
+    "kind": "transfer_from_affiliate",
+    "amount": 715000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-20",
+    "last_available_at": "2025-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00141812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00013748",
+    "name": "NORTH DAKOTA DEMOCRATIC-NONPARTISAN LEAGUE PARTY",
+    "kind": "transfer_from_affiliate",
+    "amount": 440000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00013748/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010033",
+    "name": "MONTANA DEMOCRATIC PARTY",
+    "kind": "transfer_from_affiliate",
+    "amount": 425000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-28",
+    "last_available_at": "2025-01-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00010033/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3166.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "H001085",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-22",
+    "last_date": "2024-03-22",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "S001205",
+    "amount": 1166.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-18",
+    "last_date": "2024-03-18",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

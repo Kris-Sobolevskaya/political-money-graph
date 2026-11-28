@@ -1,0 +1,170 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00818328",
+ "name": "PAC FOR NEW LEADERSHIP",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00818328/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "KEVIN KILEY FOR CONGRESS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 63405.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 45905.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 17500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 55507.79,
+  "contributions_to_candidates_and_committees": 49500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 8367.72,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 17500.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 23100.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "C000059",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-09",
+    "last_date": "2024-10-09",
+    "first_available_at": "2024-11-02",
+    "last_available_at": "2024-11-02"
+   },
+   {
+    "bioguide": "K000397",
+    "amount": 3300.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-29",
+    "last_date": "2024-10-04",
+    "first_available_at": "2024-04-05",
+    "last_available_at": "2024-11-02"
+   },
+   {
+    "bioguide": "K000398",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-24",
+    "last_date": "2024-10-24",
+    "first_available_at": "2024-11-27",
+    "last_available_at": "2024-11-27"
+   },
+   {
+    "bioguide": "K000399",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-24",
+    "last_date": "2024-10-24",
+    "first_available_at": "2024-11-27",
+    "last_available_at": "2024-11-27"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-22",
+    "last_date": "2024-03-22",
+    "first_available_at": "2024-04-05",
+    "last_available_at": "2024-04-05"
+   },
+   {
+    "bioguide": "N000193",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-24",
+    "last_date": "2024-10-24",
+    "first_available_at": "2024-11-27",
+    "last_available_at": "2024-11-27"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-09",
+    "last_date": "2024-10-09",
+    "first_available_at": "2024-11-02",
+    "last_available_at": "2024-11-02"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

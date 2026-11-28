@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "R000622",
  "name": "Josh Riley",
  "chamber": "house",
@@ -83,17 +83,21 @@
     "n_transactions": 5,
     "first_date": "2023-09-21",
     "last_date": "2024-10-17",
+    "first_available_at": "2024-02-01",
+    "last_available_at": "2025-02-20",
     "fec_url": "https://www.fec.gov/data/committee/C00573261/?cycle=2024"
    },
    {
     "committee_id": "C00679191",
     "name": "ZINC COLLECTIVE PAC",
     "committee_type": "W",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 13200.0,
     "n_transactions": 4,
     "first_date": "2024-06-28",
     "last_date": "2024-06-28",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00679191/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 3,
     "first_date": "2024-03-05",
     "last_date": "2024-08-01",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2025-02-03",
     "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2023-05-11",
     "last_date": "2024-07-09",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2024-08-07",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 2,
     "first_date": "2024-06-18",
     "last_date": "2024-06-18",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2024-06-25",
     "last_date": "2024-10-22",
+    "first_available_at": "2024-07-20",
+    "last_available_at": "2024-12-11",
     "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2024-05-01",
     "last_date": "2024-06-27",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-07-20",
     "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 4,
     "first_date": "2024-03-06",
     "last_date": "2024-07-25",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-09-13",
     "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 2,
     "first_date": "2024-06-25",
     "last_date": "2024-10-23",
+    "first_available_at": "2024-07-22",
+    "last_available_at": "2025-02-20",
     "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-01",
     "last_date": "2024-05-03",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-06-20",
     "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
    }
   ]

@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00383661",
+ "name": "US RICE PRODUCERS ASSOCIATION POLITICAL ACTION COMMITTEE (USRPA PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00383661/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "U.S. RICE PRODUCERS ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 16825.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 16825.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 24649.17,
+  "contributions_to_candidates_and_committees": 21000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 15219.77,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 10000.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "S001195",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-06",
+    "last_date": "2024-02-06",
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-03-18"
+   },
+   {
+    "bioguide": "B000490",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-10",
+    "last_date": "2024-06-10",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "T000467",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-09",
+    "last_date": "2023-11-09",
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-01-25"
+   },
+   {
+    "bioguide": "D000594",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-20",
+    "last_date": "2024-09-20",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "G000591",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-26",
+    "last_date": "2023-04-26",
+    "first_available_at": "2023-07-21",
+    "last_available_at": "2023-07-21"
+   },
+   {
+    "bioguide": "L000595",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-12",
+    "last_date": "2024-06-12",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-19",
+    "last_date": "2024-03-19",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-04-18"
+   },
+   {
+    "bioguide": "S001189",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-20",
+    "last_date": "2024-09-20",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

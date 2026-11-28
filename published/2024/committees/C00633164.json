@@ -1,0 +1,133 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00633164",
+ "name": "BUILDING INNOVATIVE GOOD GOVERNMENT SOLUTIONS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00633164/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "TEAM BIGGS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 21738.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 13900.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 7838.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 21546.15,
+  "contributions_to_candidates_and_committees": 19024.88,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 1322.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 7838.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00834929",
+    "name": "TEAM BIGGS",
+    "kind": "transfer_from_affiliate",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00834929/?cycle=2024"
+   },
+   {
+    "committee_id": "C00776997",
+    "name": "BIGGS VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 2838.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-09-20",
+    "last_available_at": "2023-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00776997/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "B000825",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-20",
+    "last_date": "2024-03-20",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "C001108",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-20",
+    "last_date": "2024-03-20",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "M001212",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-10",
+    "last_date": "2024-01-10",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-20",
+    "last_date": "2024-03-20",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00403071",
+ "name": "ONE VOICE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00403071/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 206140.27,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 178594.36,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 10500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 14246.88,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2799.03,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 159103.96,
+  "contributions_to_candidates_and_committees": 24500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 62442.27,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 23992.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00849752",
+    "name": "REPRESENTATION MATTERS: VITAL VOICES IN THE HOUSE",
+    "kind": "transfer_from_affiliate",
+    "amount": 14492.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-10-13",
+    "last_available_at": "2024-02-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00849752/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003855",
+    "name": "NATIONAL CONFECTIONERS ASSOCIATION OF THE UNITED STATES, INC. POLITICAL ACTION COMMITTEE (CANDY PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-06-13",
+    "last_available_at": "2023-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00003855/?cycle=2024"
+   },
+   {
+    "committee_id": "C00692319",
+    "name": "VPP",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00692319/?cycle=2024"
+   },
+   {
+    "committee_id": "C00706549",
+    "name": "JACKIE GORDON FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00706549/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 10500.0,
+  "n_members": 9,
+  "members": [
+   {
+    "bioguide": "H001066",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-26",
+    "last_date": "2024-09-26",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "M001241",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-26",
+    "last_date": "2024-09-26",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "S001223",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-26",
+    "last_date": "2024-09-26",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "S001226",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-26",
+    "last_date": "2024-09-26",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "M001227",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-13",
+    "last_date": "2023-03-13",
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2023-04-19"
+   },
+   {
+    "bioguide": "B001326",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-26",
+    "last_date": "2024-09-26",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "H001081",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-26",
+    "last_date": "2024-09-26",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "F000481",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-26",
+    "last_date": "2024-12-18",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2025-01-29"
+   },
+   {
+    "bioguide": "J000294",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-31",
+    "last_date": "2024-03-31",
+    "first_available_at": "2024-04-17",
+    "last_available_at": "2024-04-17"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

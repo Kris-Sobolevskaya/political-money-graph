@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00739755",
+ "name": "WATERFOWL PAC - FEDERAL",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00739755/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "CALIFORNIA WATERFOWL ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 66063.87,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 66063.87,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 61352.29,
+  "contributions_to_candidates_and_committees": 14750.0,
+  "independent_expenditures": 7350.0,
+  "cash_on_hand_end": 7991.11,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 8250.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "W000821",
+    "amount": 2500.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-12",
+    "last_date": "2024-09-11",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-10-09"
+   },
+   {
+    "bioguide": "H001068",
+    "amount": 1750.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-07",
+    "last_date": "2024-04-24",
+    "first_available_at": "2023-09-21",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "G000559",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-28",
+    "last_date": "2023-08-28",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "T000460",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-14",
+    "last_date": "2023-09-14",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "C001059",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-25",
+    "last_date": "2023-09-25",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

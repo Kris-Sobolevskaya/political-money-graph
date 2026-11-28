@@ -1,0 +1,160 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00540153",
+ "name": "MUSIC SPEAKS:  THE SOUNDEXCHANGE, INC. LEGISLATIVE FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00540153/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "SOUNDEXCHANGE, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 32455.61,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 30699.99,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1755.62,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 20214.62,
+  "contributions_to_candidates_and_committees": 18500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 24500.51,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 10500.0,
+  "n_members": 9,
+  "members": [
+   {
+    "bioguide": "N000002",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "B001243",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-05",
+    "last_date": "2023-05-05",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "B001318",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-29",
+    "last_date": "2023-09-29",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "C001068",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-21",
+    "last_date": "2024-06-21",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "D000631",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-29",
+    "last_date": "2023-09-29",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "J000288",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-01",
+    "last_date": "2024-08-01",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "K000400",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-23",
+    "last_date": "2023-06-23",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "M001177",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   },
+   {
+    "bioguide": "S001150",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-03",
+    "last_date": "2023-02-03",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

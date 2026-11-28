@@ -1,0 +1,108 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00149948",
+ "name": "SMALL BUSINESS COUNCIL OF AMERICA-PAC, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00149948/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "SMALL BUSINESS COUNCIL OF AMERICA, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 19237.8,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 9200.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 10000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 37.8,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 25190.43,
+  "contributions_to_candidates_and_committees": 11750.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 19086.78,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 10000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00034157",
+    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-02-20",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00034157/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "L000585",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-21",
+    "last_date": "2024-05-21",
+    "first_available_at": "2024-07-02",
+    "last_available_at": "2024-07-02"
+   },
+   {
+    "bioguide": "P000613",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-21",
+    "last_date": "2024-05-21",
+    "first_available_at": "2024-07-02",
+    "last_available_at": "2024-07-02"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

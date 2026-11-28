@@ -1,0 +1,83 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00709899",
+ "name": "SARA GIDEON FOR MAINE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00709899/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "S",
+   "label": "Senate"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 11000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "W000802",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-28",
+    "last_date": "2024-03-28",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "G000592",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2025-01-14",
+    "last_available_at": "2025-01-14"
+   },
+   {
+    "bioguide": "K000383",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-08",
+    "last_date": "2023-08-08",
+    "first_available_at": "2023-10-13",
+    "last_available_at": "2023-10-13"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-28",
+    "last_date": "2024-10-28",
+    "first_available_at": "2025-01-14",
+    "last_available_at": "2025-01-14"
+   },
+   {
+    "bioguide": "A000380",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-18",
+    "last_date": "2023-05-18",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

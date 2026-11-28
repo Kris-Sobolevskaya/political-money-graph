@@ -1,0 +1,141 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00316455",
+ "name": "OHIO GUN COLLECTORS ASSOCIATION POLITICAL ACTION COMMITTEE (SSF)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00316455/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "OHIO GUN COLLECTORS ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 67371.08,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 65469.99,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1901.09,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 68169.8,
+  "contributions_to_candidates_and_committees": 10225.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 14750.04,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": -422.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00316455",
+    "name": "OHIO GUN COLLECTORS ASSOCIATION POLITICAL ACTION COMMITTEE (SSF)",
+    "kind": "contribution",
+    "amount": -422.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-11",
+    "last_available_at": "2023-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00316455/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4825.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "M001242",
+    "amount": 1825.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-22",
+    "last_date": "2024-11-01",
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2025-01-10"
+   },
+   {
+    "bioguide": "J000289",
+    "amount": 1000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-24",
+    "last_date": "2024-11-01",
+    "first_available_at": "2023-12-18",
+    "last_available_at": "2025-01-10"
+   },
+   {
+    "bioguide": "C001126",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-24",
+    "last_date": "2023-11-24",
+    "first_available_at": "2023-12-18",
+    "last_available_at": "2023-12-18"
+   },
+   {
+    "bioguide": "D000626",
+    "amount": 500.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-24",
+    "last_date": "2024-11-01",
+    "first_available_at": "2023-12-18",
+    "last_available_at": "2025-01-10"
+   },
+   {
+    "bioguide": "M001222",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-01-10",
+    "last_available_at": "2025-01-10"
+   },
+   {
+    "bioguide": "T000490",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-01-10",
+    "last_available_at": "2025-01-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

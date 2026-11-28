@@ -1,0 +1,213 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00473918",
+ "name": "WOMEN VOTE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00473918/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "EMILY'S LIST"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 32504380.87,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 14606558.58,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 17151567.33,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 746254.96,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 30215766.33,
+  "contributions_to_candidates_and_committees": 337250.0,
+  "independent_expenditures": 26409657.61,
+  "cash_on_hand_end": 2366125.94,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 16257820.0,
+  "n_committees": 24,
+  "top": [
+   {
+    "committee_id": "C00484642",
+    "name": "SMP",
+    "kind": "contribution",
+    "amount": 5917820.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00484642/?cycle=2024"
+   },
+   {
+    "committee_id": "C00669259",
+    "name": "FF PAC",
+    "kind": "contribution",
+    "amount": 5200000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-05-30",
+    "last_available_at": "2025-05-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00669259/?cycle=2024"
+   },
+   {
+    "committee_id": "C00693382",
+    "name": "DEMOCRACY PAC",
+    "kind": "contribution",
+    "amount": 1150000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00693382/?cycle=2024"
+   },
+   {
+    "committee_id": "C00492520",
+    "name": "AMERICA VOTES ACTION FUND",
+    "kind": "contribution",
+    "amount": 800000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00492520/?cycle=2024"
+   },
+   {
+    "committee_id": "C00271338",
+    "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-18",
+    "last_available_at": "2025-02-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "kind": "contribution",
+    "amount": 350000.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00624817",
+    "name": "EARN INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "kind": "contribution",
+    "amount": 350000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00624817/?cycle=2024"
+   },
+   {
+    "committee_id": "C00188193",
+    "name": "WOMEN'S POLITICAL COMMITTEE FEDERAL",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2025-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00188193/?cycle=2024"
+   },
+   {
+    "committee_id": "C00519413",
+    "name": "L PAC",
+    "kind": "contribution",
+    "amount": 240000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00519413/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 560779.46,
+  "oppose_total": 381085.37,
+  "support": [
+   {
+    "bioguide": "G000604",
+    "amount": 391621.72,
+    "n_expenditures": 9,
+    "first_available_at": "2024-08-05",
+    "last_available_at": "2024-08-30"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 99999.3,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-28"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 69158.44,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-29",
+    "last_available_at": "2024-10-29"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "B001323",
+    "amount": 194256.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "M001230",
+    "amount": 186829.37,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   }
+  ]
+ }
+}

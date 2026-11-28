@@ -1,0 +1,129 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00822916",
+ "name": "FEDERAL OHIO CHAMBER OF COMMERCE POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00822916/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "OHIO CHAMBER OF COMMERCE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 19417.59,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 19412.1,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5.49,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 6138.0,
+  "contributions_to_candidates_and_committees": 5000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 15269.7,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 5150.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00351635",
+    "name": "CALFEE FUND FOR GOOD GOVERNMENT",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-05",
+    "last_available_at": "2024-07-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00351635/?cycle=2024"
+   },
+   {
+    "committee_id": "C00450288",
+    "name": "RENAISSANCE HEALTH SERVICE CORPORATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00450288/?cycle=2024"
+   },
+   {
+    "committee_id": "C00119008",
+    "name": "WASTE MANAGEMENT EMPLOYEES BETTER GOVERNMENT FUND",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-18",
+    "last_available_at": "2024-01-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00119008/?cycle=2024"
+   },
+   {
+    "committee_id": "C00786764",
+    "name": "SIDECAR HEALTH INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 150.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-27",
+    "last_available_at": "2024-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00786764/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "C001126",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-21",
+    "last_date": "2024-10-21",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

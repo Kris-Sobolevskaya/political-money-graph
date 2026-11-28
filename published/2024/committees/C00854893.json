@@ -1,0 +1,154 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00854893",
+ "name": "RAILROADERS FOR PUBLIC SAFETY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00854893/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4304866.23,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2649496.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1610500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 44870.23,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4293990.03,
+  "contributions_to_candidates_and_committees": 300000.0,
+  "independent_expenditures": 1377216.59,
+  "cash_on_hand_end": 10876.2,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1350000.0,
+  "n_committees": 7,
+  "top": [
+   {
+    "committee_id": "C00876482",
+    "name": "RETIRE CAREER POLITICIANS",
+    "kind": "contribution",
+    "amount": 550000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00876482/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-11",
+    "last_available_at": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00488486",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - WORKING VOICES",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00488486/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-03",
+    "last_available_at": "2025-02-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002840",
+    "name": "UAW - V - CAP (UAW VOLUNTARY COMMUNITY ACTION PROGRAM) 'INT'L UNION UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS OF AMERICA UAW",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-02",
+    "last_available_at": "2025-04-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00002840/?cycle=2024"
+   },
+   {
+    "committee_id": "C00624817",
+    "name": "EARN INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00624817/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-20",
+    "last_available_at": "2025-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 166595.18,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "F000463",
+    "amount": 166595.18,
+    "n_expenditures": 27,
+    "first_available_at": "2024-08-23",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00216184",
+ "name": "ANESTHESIA SERVICE MEDICAL GROUP ADVOCACY FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00216184/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 20440.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 19440.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 30708.0,
+  "contributions_to_candidates_and_committees": 28300.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 1503.67,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 20300.0,
+  "n_members": 9,
+  "members": [
+   {
+    "bioguide": "M001242",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-02",
+    "last_date": "2023-09-18",
+    "first_available_at": "2023-07-24",
+    "last_available_at": "2024-01-22"
+   },
+   {
+    "bioguide": "V000130",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-16",
+    "last_date": "2024-02-20",
+    "first_available_at": "2023-07-24",
+    "last_available_at": "2024-04-04"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-25",
+    "last_date": "2024-03-25",
+    "first_available_at": "2024-04-04",
+    "last_available_at": "2024-04-04"
+   },
+   {
+    "bioguide": "O000019",
+    "amount": 2500.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-03",
+    "last_date": "2024-02-08",
+    "first_available_at": "2024-01-22",
+    "last_available_at": "2024-02-21"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-21",
+    "last_date": "2024-11-21",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "G000605",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-18",
+    "last_date": "2023-09-18",
+    "first_available_at": "2024-01-22",
+    "last_available_at": "2024-01-22"
+   },
+   {
+    "bioguide": "B001287",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-21",
+    "last_date": "2024-11-21",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "F000480",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-10-07"
+   },
+   {
+    "bioguide": "K000391",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-10-07"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

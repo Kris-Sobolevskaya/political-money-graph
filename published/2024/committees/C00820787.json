@@ -1,0 +1,200 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00820787",
+ "name": "B BRIGADE MAJORITY FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00820787/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "BARRETT"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 63123.98,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 692.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 61531.98,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 900.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 51443.1,
+  "contributions_to_candidates_and_committees": 44300.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 12687.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 59130.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00817874",
+    "name": "BARRETT BRIGADE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 42662.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00817874/?cycle=2024"
+   },
+   {
+    "committee_id": "C00888453",
+    "name": "ROGERS-BARRETT VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 5468.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00888453/?cycle=2024"
+   },
+   {
+    "committee_id": "C00686055",
+    "name": "JACKSON HOLDINGS LLC AND JACKSON NATIONAL LIFE INSURANCE COMPANY FEDERAL SSF (JACKSON NATIONAL FEDER",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-27",
+    "last_available_at": "2025-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00686055/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-27",
+    "last_available_at": "2025-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00113811",
+    "name": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-14",
+    "last_available_at": "2025-01-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00113811/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001198",
+    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-19",
+    "last_available_at": "2025-02-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00001198/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 27800.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "I000056",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-27",
+    "last_date": "2024-08-27",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "K000399",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "N000193",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-28",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 4500.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-24",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "B001327",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-04",
+    "last_date": "2024-11-04",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "K000398",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "M001230",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

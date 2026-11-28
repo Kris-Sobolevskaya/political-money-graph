@@ -1,0 +1,225 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00838177",
+ "name": "CE4A ACTION",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00838177/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 663927.96,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 95513.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1414.95,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 567000.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 621152.41,
+  "contributions_to_candidates_and_committees": 72100.0,
+  "independent_expenditures": 341550.0,
+  "cash_on_hand_end": 42775.55,
+  "debts_owed": 25729.53
+ },
+ "funded_by_committees": {
+  "total": 18114.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00489302",
+    "name": "SUNRUN INC POLITICAL ACTION COMMITTEE (SUNRUN PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00489302/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486845",
+    "name": "LCV VICTORY FUND",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00486845/?cycle=2024"
+   },
+   {
+    "committee_id": "C00483693",
+    "name": "SIERRA CLUB INDEPENDENT ACTION",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-10",
+    "last_available_at": "2025-02-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00483693/?cycle=2024"
+   },
+   {
+    "committee_id": "C00799452",
+    "name": "CLEAN ENERGY FOR AMERICA INC. POLITICAL ACTION COMMITTEE (CE4A PAC)",
+    "kind": "contribution",
+    "amount": 614.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2023-05-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00799452/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 33300.0,
+  "n_members": 12,
+  "members": [
+   {
+    "bioguide": "R000608",
+    "amount": 5800.0,
+    "n_transactions": 3,
+    "first_date": "2024-06-27",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 5500.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-27",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-16",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-06-28",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "C001117",
+    "amount": 3000.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-03",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "L000593",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "W000830",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "C001119",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "K000009",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "V000136",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-27",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

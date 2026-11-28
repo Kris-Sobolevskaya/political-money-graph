@@ -1,0 +1,161 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00685693",
+ "name": "CASA IN ACTION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00685693/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4062410.15,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2497717.6,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1465000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 99692.55,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 3859637.08,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 1748702.01,
+  "cash_on_hand_end": 553128.61,
+  "debts_owed": 215289.05
+ },
+ "funded_by_committees": {
+  "total": 380000.0,
+  "n_committees": 7,
+  "top": [
+   {
+    "committee_id": "C00697755",
+    "name": "VIRGINIA PLUS PAC",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00697755/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 75000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00488486",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - WORKING VOICES",
+    "kind": "contribution",
+    "amount": 75000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00488486/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835587",
+    "name": "VOTE SAVE AMERICA",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00835587/?cycle=2024"
+   },
+   {
+    "committee_id": "C00828178",
+    "name": "GEORGIA SAFE AND STRONG, INC.",
+    "kind": "contribution",
+    "amount": 30000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00828178/?cycle=2024"
+   },
+   {
+    "committee_id": "C00686832",
+    "name": "WAY TO LEAD PAC",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00686832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00736009",
+    "name": "POPULAR DEMOCRACY PAC",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-01",
+    "last_available_at": "2025-04-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00736009/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 215270.04,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "A000382",
+    "amount": 131621.19,
+    "n_expenditures": 28,
+    "first_available_at": "2024-09-16",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "V000138",
+    "amount": 83648.85,
+    "n_expenditures": 9,
+    "first_available_at": "2024-09-06",
+    "last_available_at": "2024-11-02"
+   }
+  ],
+  "oppose": []
+ }
+}

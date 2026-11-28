@@ -1,0 +1,162 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00444752",
+ "name": "NEBRASKA FARM BUREAU FEDERATION",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00444752/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "NEBRASKA FARM BUREAU FEDERATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 85138.04,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 85138.04,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 73294.28,
+  "contributions_to_candidates_and_committees": 48250.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 51577.86,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 25044.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00444752",
+    "name": "NEBRASKA FARM BUREAU FEDERATION",
+    "kind": "transfer_from_affiliate",
+    "amount": 25044.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-24",
+    "last_available_at": "2024-04-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00444752/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 50750.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "F000474",
+    "amount": 27250.0,
+    "n_transactions": 9,
+    "first_date": "2023-08-18",
+    "last_date": "2024-11-22",
+    "first_available_at": "2024-04-24",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "S001172",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-04-03",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-04-24",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "R000618",
+    "amount": 9000.0,
+    "n_transactions": 3,
+    "first_date": "2023-12-21",
+    "last_date": "2024-03-20",
+    "first_available_at": "2024-04-24",
+    "last_available_at": "2024-04-24"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 1000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-22",
+    "last_date": "2024-10-24",
+    "first_available_at": "2024-04-24",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "J000304",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-16",
+    "last_available_at": "2024-07-16"
+   },
+   {
+    "bioguide": "K000367",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-23",
+    "last_date": "2024-12-23",
+    "first_available_at": "2025-01-14",
+    "last_available_at": "2025-01-14"
+   },
+   {
+    "bioguide": "K000388",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "D000230",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-08",
+    "last_date": "2024-08-08",
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

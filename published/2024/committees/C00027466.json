@@ -1,0 +1,254 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00027466",
+ "name": "NRSC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "YOUNG VICTORY COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 296513913.4,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 165933254.63,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 15095575.66,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 29740356.58,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 85744726.53,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 301957490.1,
+  "contributions_to_candidates_and_committees": 1018600.0,
+  "independent_expenditures": 21361846.75,
+  "cash_on_hand_end": 2734159.15,
+  "debts_owed": 17000000.0
+ },
+ "funded_by_committees": {
+  "total": 84004450.0,
+  "n_committees": 575,
+  "top": [
+   {
+    "committee_id": "C00837518",
+    "name": "NRSC VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 10780536.0,
+    "n_transactions": 43,
+    "first_available_at": "2023-10-14",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837518/?cycle=2024"
+   },
+   {
+    "committee_id": "C00849778",
+    "name": "TED CRUZ VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 6743816.0,
+    "n_transactions": 7,
+    "first_available_at": "2024-03-06",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00849778/?cycle=2024"
+   },
+   {
+    "committee_id": "C00770180",
+    "name": "CORNYN VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 6473760.0,
+    "n_transactions": 52,
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00770180/?cycle=2024"
+   },
+   {
+    "committee_id": "C00867010",
+    "name": "TEAM MORENO",
+    "kind": "transfer_from_affiliate",
+    "amount": 4250290.0,
+    "n_transactions": 22,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2025-01-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00867010/?cycle=2024"
+   },
+   {
+    "committee_id": "C00409581",
+    "name": "FRIENDS OF JOHN THUNE",
+    "kind": "contribution",
+    "amount": 4000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00409581/?cycle=2024"
+   },
+   {
+    "committee_id": "C00673715",
+    "name": "THUNE VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 2745926.0,
+    "n_transactions": 32,
+    "first_available_at": "2023-04-12",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00673715/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837435",
+    "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 2409482.0,
+    "n_transactions": 28,
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
+   },
+   {
+    "committee_id": "C00869024",
+    "name": "HOGAN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 1606656.0,
+    "n_transactions": 34,
+    "first_available_at": "2025-01-29",
+    "last_available_at": "2025-03-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00869024/?cycle=2024"
+   },
+   {
+    "committee_id": "C00162339",
+    "name": "OHIO REPUBLICAN PARTY STATE CENTRAL & EXECUTIVE COMMITTEE",
+    "kind": "contribution",
+    "amount": 1580650.0,
+    "n_transactions": 12,
+    "first_available_at": "2023-12-21",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00162339/?cycle=2024"
+   },
+   {
+    "committee_id": "C00887299",
+    "name": "ADVANCE THE SENATE",
+    "kind": "transfer_from_affiliate",
+    "amount": 1176471.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-11-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00887299/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 316800.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "C001098",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-09",
+    "first_available_at": "2025-05-05",
+    "last_available_at": "2025-05-05"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-26",
+    "last_date": "2024-09-26",
+    "first_available_at": "2025-05-05",
+    "last_available_at": "2025-05-05"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "first_available_at": "2025-05-08",
+    "last_available_at": "2025-05-08"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "first_available_at": "2025-05-08",
+    "last_available_at": "2025-05-08"
+   },
+   {
+    "bioguide": "S001217",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-13",
+    "last_date": "2024-09-13",
+    "first_available_at": "2025-05-05",
+    "last_available_at": "2025-05-05"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 52800.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-16",
+    "last_date": "2023-11-16",
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2023-12-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 29156.75,
+  "oppose_total": 21192719.74,
+  "support": [
+   {
+    "bioguide": "M001242",
+    "amount": 29156.75,
+    "n_expenditures": 2,
+    "first_available_at": "2024-08-11",
+    "last_available_at": "2024-08-11"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "S001208",
+    "amount": 10984394.14,
+    "n_expenditures": 23,
+    "first_available_at": "2024-08-09",
+    "last_available_at": "2024-10-04"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 10208325.6,
+    "n_expenditures": 19,
+    "first_available_at": "2024-08-16",
+    "last_available_at": "2024-10-04"
+   }
+  ]
+ }
+}

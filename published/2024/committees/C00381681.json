@@ -1,0 +1,96 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00381681",
+ "name": "THE KEYSTONE FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00381681/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "DOYLE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-11-04",
+  "receipts": 32174.87,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 32174.87,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 40159.27,
+  "contributions_to_candidates_and_committees": 16900.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 32174.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00290064",
+    "name": "DOYLE FOR CONGRESS COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 32174.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-01-06",
+    "last_available_at": "2023-01-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00290064/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "D000530",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-25",
+    "last_date": "2024-06-11",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

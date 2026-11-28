@@ -1,0 +1,83 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00876128",
+ "name": "COMMON SENSE COMMON GROUND PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00876128/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 116663.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 116663.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 116361.6,
+  "contributions_to_candidates_and_committees": 10000.0,
+  "independent_expenditures": 97823.0,
+  "cash_on_hand_end": 301.4,
+  "debts_owed": 8800.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 90211.5,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "M001232",
+    "amount": 90211.5,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-08",
+    "last_available_at": "2024-06-29"
+   }
+  ]
+ }
+}

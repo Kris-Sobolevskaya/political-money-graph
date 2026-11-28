@@ -1,0 +1,184 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00452276",
+ "name": "PODER PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00452276/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 147069.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 62511.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 31000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 53558.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 207810.11,
+  "contributions_to_candidates_and_committees": 58000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 199714.68,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 34500.0,
+  "n_committees": 8,
+  "top": [
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-07",
+    "last_available_at": "2025-02-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00089136",
+    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00089136/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365536",
+    "name": "CHC BOLD PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2023-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
+   },
+   {
+    "committee_id": "C00497131",
+    "name": "PURPOSE PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00497131/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570101",
+    "name": "VIBE PAC (VICTORY BY INVESTING BUILDING EMPOWERING)",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-24",
+    "last_available_at": "2024-01-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00570101/?cycle=2024"
+   },
+   {
+    "committee_id": "C00177469",
+    "name": "PG&E CORPORATION EMPLOYEES ENERGYPAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00177469/?cycle=2024"
+   },
+   {
+    "committee_id": "C00289603",
+    "name": "LOFGREN FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00289603/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 20000.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "R000620",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-15",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-10-19"
+   },
+   {
+    "bioguide": "P000621",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-17",
+    "last_date": "2024-09-17",
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-19"
+   },
+   {
+    "bioguide": "R000621",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

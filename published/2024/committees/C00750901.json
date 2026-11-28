@@ -1,0 +1,133 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00750901",
+ "name": "SIGMAPAC1914",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00750901/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 41467.59,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 21467.59,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 5000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 15000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 21832.67,
+  "contributions_to_candidates_and_committees": 5750.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 58069.75,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 15000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00558411",
+    "name": "U.S. VENTURE INC. PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-05-28",
+    "last_available_at": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00558411/?cycle=2024"
+   },
+   {
+    "committee_id": "C00617381",
+    "name": "THE COLLECTIVE PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00617381/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4500.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "D000230",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-11",
+    "last_date": "2024-09-11",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "A000382",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-01",
+    "last_date": "2024-02-01",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "C001125",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-11",
+    "last_date": "2024-09-11",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "F000481",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-11",
+    "last_date": "2024-09-11",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00371336",
+ "name": "AMERICAN FOREST RESOURCE COUNCIL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00371336/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 54380.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 43880.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 10000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 500.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 51656.73,
+  "contributions_to_candidates_and_committees": 51000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 8927.68,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 10000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00820670",
+    "name": "ROSEBURG FOREST PRODUCTS CO. POLITICAL ACTION COMMITTEE (ROSEBURG PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00820670/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 29500.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "H001094",
+    "amount": 7500.0,
+    "n_transactions": 4,
+    "first_date": "2023-04-11",
+    "last_date": "2024-10-21",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "Z000018",
+    "amount": 6500.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-10",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-10-03"
+   },
+   {
+    "bioguide": "B000668",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-12",
+    "last_date": "2024-04-03",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 4000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03"
+   },
+   {
+    "bioguide": "B001322",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

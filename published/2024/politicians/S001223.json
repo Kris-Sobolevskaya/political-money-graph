@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "S001223",
  "name": "Emilia Strong Sykes",
  "chamber": "house",
@@ -83,17 +83,21 @@
     "n_transactions": 6,
     "first_date": "2023-03-17",
     "last_date": "2024-06-27",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00495028/?cycle=2024"
    },
    {
     "committee_id": "C00863639",
     "name": "DEMOCRACY SUMMER 2024",
     "committee_type": "N",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 20000.0,
     "n_transactions": 1,
     "first_date": "2024-03-21",
     "last_date": "2024-03-21",
+    "first_available_at": "2024-04-06",
+    "last_available_at": "2024-04-06",
     "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
    },
    {
@@ -105,17 +109,21 @@
     "n_transactions": 30,
     "first_date": "2023-06-30",
     "last_date": "2024-10-31",
+    "first_available_at": "2023-08-23",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
    },
    {
     "committee_id": "C00147512",
     "name": "CONGRESSIONAL BLACK CAUCUS PAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 15000.0,
     "n_transactions": 3,
     "first_date": "2023-03-28",
     "last_date": "2024-03-29",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2025-02-25",
     "fec_url": "https://www.fec.gov/data/committee/C00147512/?cycle=2024"
    },
    {
@@ -127,17 +135,21 @@
     "n_transactions": 3,
     "first_date": "2023-11-01",
     "last_date": "2024-09-03",
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00797670/?cycle=2024"
    },
    {
     "committee_id": "C00848937",
     "name": "BAN ASSAULT WEAPONS NOW PAC",
     "committee_type": "W",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 13200.0,
     "n_transactions": 6,
     "first_date": "2024-08-16",
     "last_date": "2024-09-27",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2025-04-15",
     "fec_url": "https://www.fec.gov/data/committee/C00848937/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 4,
     "first_date": "2023-03-23",
     "last_date": "2024-09-30",
+    "first_available_at": "2023-04-04",
+    "last_available_at": "2024-10-08",
     "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 11,
     "first_date": "2023-03-16",
     "last_date": "2024-12-20",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-01-30",
     "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 4,
     "first_date": "2023-04-18",
     "last_date": "2024-01-26",
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2024-02-20",
     "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 4,
     "first_date": "2023-04-18",
     "last_date": "2024-05-30",
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2024-06-19",
     "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
    }
   ]

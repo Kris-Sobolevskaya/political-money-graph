@@ -1,0 +1,199 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00276592",
+ "name": "INTERNATIONAL BANK OF COMMERCE COMMITTEE FOR IMPROVEMENT AND BETTERMENT OF THE COUNTRY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00276592/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "INTERNATIONAL BANK OF COMMERCE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 219214.97,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 219214.97,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 216269.49,
+  "contributions_to_candidates_and_committees": 116000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 19385.96,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 38500.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00276592",
+    "name": "INTERNATIONAL BANK OF COMMERCE COMMITTEE FOR IMPROVEMENT AND BETTERMENT OF THE COUNTRY",
+    "kind": "transfer_from_affiliate",
+    "amount": 36000.0,
+    "n_transactions": 10,
+    "first_available_at": "2023-03-16",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00276592/?cycle=2024"
+   },
+   {
+    "committee_id": "C00276592",
+    "name": "INTERNATIONAL BANK OF COMMERCE COMMITTEE FOR IMPROVEMENT AND BETTERMENT OF THE COUNTRY",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00276592/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 22000.0,
+  "n_members": 11,
+  "members": [
+   {
+    "bioguide": "B001261",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-01",
+    "last_date": "2024-10-01",
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "H001072",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-26",
+    "last_date": "2023-06-26",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14"
+   },
+   {
+    "bioguide": "J000312",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-23",
+    "last_date": "2023-06-23",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-27",
+    "last_date": "2024-03-27",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-04-18"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-12",
+    "last_date": "2023-12-12",
+    "first_available_at": "2024-01-26",
+    "last_available_at": "2024-01-26"
+   },
+   {
+    "bioguide": "S001195",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-15",
+    "last_date": "2023-06-15",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-26",
+    "last_date": "2024-08-26",
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-09-19"
+   },
+   {
+    "bioguide": "E000298",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-12",
+    "last_date": "2023-07-12",
+    "first_available_at": "2023-08-17",
+    "last_available_at": "2023-08-17"
+   },
+   {
+    "bioguide": "G000601",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-05",
+    "last_date": "2024-01-05",
+    "first_available_at": "2024-02-15",
+    "last_available_at": "2024-02-15"
+   },
+   {
+    "bioguide": "G000581",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-07",
+    "last_date": "2023-08-07",
+    "first_available_at": "2023-10-17",
+    "last_available_at": "2023-10-17"
+   },
+   {
+    "bioguide": "K000401",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-04-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

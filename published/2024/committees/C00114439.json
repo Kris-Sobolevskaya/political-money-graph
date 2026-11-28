@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00114439",
+ "name": "WASHINGTON STATE DEMOCRATIC CENTRAL COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00114439/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "DNC STATE PARTY VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 13261309.5,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2309696.16,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1089248.02,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 6528836.71,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3333528.61,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 12997511.4,
+  "contributions_to_candidates_and_committees": 5175.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 397194.48,
+  "debts_owed": 146377.21
+ },
+ "funded_by_committees": {
+  "total": 8098036.0,
+  "n_committees": 67,
+  "top": [
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3570000.0,
+    "n_transactions": 9,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 692700.0,
+    "n_transactions": 14,
+    "first_available_at": "2024-06-27",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00723189",
+    "name": "CANTWELL VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 673478.0,
+    "n_transactions": 10,
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00723189/?cycle=2024"
+   },
+   {
+    "committee_id": "C00822759",
+    "name": "MARIE GLUESENKAMP PEREZ VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 658314.0,
+    "n_transactions": 10,
+    "first_available_at": "2024-04-13",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00822759/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 427045.0,
+    "n_transactions": 27,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00345546",
+    "name": "CITIZENS TO ELECT RICK LARSEN",
+    "kind": "contribution",
+    "amount": 246200.0,
+    "n_transactions": 6,
+    "first_available_at": "2023-10-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00345546/?cycle=2024"
+   },
+   {
+    "committee_id": "C00349506",
+    "name": "FRIENDS OF MARIA",
+    "kind": "contribution",
+    "amount": 231790.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00349506/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010033",
+    "name": "MONTANA DEMOCRATIC PARTY",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-28",
+    "last_available_at": "2025-01-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00010033/?cycle=2024"
+   },
+   {
+    "committee_id": "C00853598",
+    "name": "KIM SCHRIER VICTORY 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 168000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-12-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00853598/?cycle=2024"
+   },
+   {
+    "committee_id": "C00732826",
+    "name": "STRICKLAND FOR WASHINGTON",
+    "kind": "contribution",
+    "amount": 154437.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-10-13",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00732826/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 175.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "J000298",
+    "amount": 175.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

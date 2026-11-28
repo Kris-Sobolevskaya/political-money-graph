@@ -1,0 +1,94 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00874156",
+ "name": "MISSOURI CONSERVATIVES FOR CONGRESS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00874156/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1744990.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 953500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 762480.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 29010.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1741897.02,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 1249386.37,
+  "cash_on_hand_end": 3092.98,
+  "debts_owed": 117388.77
+ },
+ "funded_by_committees": {
+  "total": 1000000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00458679",
+    "name": "MISSOURI 5 COMMITTEE",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-07-14",
+    "last_available_at": "2024-11-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00458679/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 370020.98,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "O000177",
+    "amount": 370020.98,
+    "n_expenditures": 21,
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-08-08"
+   }
+  ]
+ }
+}

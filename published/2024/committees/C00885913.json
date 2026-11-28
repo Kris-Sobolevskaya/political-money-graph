@@ -1,0 +1,160 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00885913",
+ "name": "GENBLUE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00885913/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 624309.25,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 24808.25,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 599501.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 618163.05,
+  "contributions_to_candidates_and_committees": 12000.0,
+  "independent_expenditures": 333500.0,
+  "cash_on_hand_end": 6146.2,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 40125.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00864512",
+    "name": "DUNN'S DEMOCRACY DEFENDERS",
+    "kind": "contribution",
+    "amount": 40000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00864512/?cycle=2024"
+   },
+   {
+    "committee_id": "C00792382",
+    "name": "FRIENDS OF JAZZ LEWIS",
+    "kind": "contribution",
+    "amount": 125.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-08",
+    "last_available_at": "2025-01-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00792382/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 5000.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "A000382",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "A000381",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "F000481",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "S001223",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "V000138",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

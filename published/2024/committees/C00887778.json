@@ -1,0 +1,94 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00887778",
+ "name": "MOVING MONTANA FORWARD",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00887778/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-11-25",
+  "receipts": 571075.01,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 455095.01,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 115980.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 571075.01,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 249929.55,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 100000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00887125",
+    "name": "MONTANA VOTERS PAC",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-12-31",
+    "last_available_at": "2025-12-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00887125/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 86320.0,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "S001232",
+    "amount": 86320.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-11-05"
+   }
+  ]
+ }
+}

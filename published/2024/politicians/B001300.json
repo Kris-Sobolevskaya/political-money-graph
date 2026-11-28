@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "B001300",
  "name": "Nanette Diaz Barragán",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 2,
     "first_date": "2023-06-26",
     "last_date": "2024-09-26",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-10-19",
     "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2023-06-01",
     "last_date": "2024-08-05",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2024-09-11",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-12",
     "last_date": "2024-10-31",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-12-11",
     "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 5,
     "first_date": "2023-01-19",
     "last_date": "2024-01-12",
+    "first_available_at": "2023-02-18",
+    "last_available_at": "2024-02-19",
     "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 4,
     "first_date": "2023-02-21",
     "last_date": "2024-02-21",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-03-20",
     "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 4,
     "first_date": "2023-03-27",
     "last_date": "2024-09-25",
+    "first_available_at": "2023-09-22",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-19",
     "last_date": "2024-09-12",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-11-25",
     "fec_url": "https://www.fec.gov/data/committee/C00024752/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2024-01-23",
     "last_date": "2024-10-24",
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2025-01-16",
     "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
    },
    {
@@ -171,17 +187,21 @@
     "n_transactions": 3,
     "first_date": "2023-09-13",
     "last_date": "2024-05-24",
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2024-06-18",
     "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
    },
    {
     "committee_id": "C00107235",
     "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 3,
     "first_date": "2024-02-28",
     "last_date": "2024-09-24",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00107235/?cycle=2024"
    }
   ]

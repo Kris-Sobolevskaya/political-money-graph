@@ -1,0 +1,144 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00476564",
+ "name": "CICILLINE COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00476564/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "CICILLINE VICTORY FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": -12011.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00656611",
+    "name": "CICILLINE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 2789.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00656611/?cycle=2024"
+   },
+   {
+    "committee_id": "C00160770",
+    "name": "WALGREEN CO PAC (WALGREENSPAC)",
+    "kind": "contribution",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00160770/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "kind": "contribution",
+    "amount": -2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-17",
+    "last_available_at": "2023-03-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00064766",
+    "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+    "kind": "contribution",
+    "amount": -2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2023-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00064766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "kind": "contribution",
+    "amount": -3000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-03",
+    "last_available_at": "2025-02-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00753327",
+    "name": "MORE PERFECT UNION PAC",
+    "kind": "contribution",
+    "amount": -5800.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-30",
+    "last_available_at": "2023-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00753327/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 8000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "B001318",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-21",
+    "last_date": "2023-02-21",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15"
+   },
+   {
+    "bioguide": "G000598",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-21",
+    "last_date": "2023-02-21",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15"
+   },
+   {
+    "bioguide": "T000472",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-21",
+    "last_date": "2023-02-21",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15"
+   },
+   {
+    "bioguide": "C001069",
+    "amount": -2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-22",
+    "last_date": "2023-02-22",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15"
+   },
+   {
+    "bioguide": "T000486",
+    "amount": -2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-24",
+    "last_date": "2023-03-24",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

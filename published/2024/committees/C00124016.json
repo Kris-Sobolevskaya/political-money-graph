@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00124016",
+ "name": "HECLA MINING COMPANY/HECLA LIMITED PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00124016/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "HECLA MINING COMPANY POLITICAL ACTION COMMITEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 22929.36,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 22929.36,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 24500.0,
+  "contributions_to_candidates_and_committees": 24500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 30001.55,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 22000.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "S001212",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-20",
+    "last_date": "2024-08-01",
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2024-10-11"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-30",
+    "last_date": "2024-08-30",
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-11"
+   },
+   {
+    "bioguide": "W000821",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-02",
+    "last_date": "2024-07-23",
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2024-10-11"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-06",
+    "last_date": "2023-07-06",
+    "first_available_at": "2024-01-26",
+    "last_available_at": "2024-01-26"
+   },
+   {
+    "bioguide": "B001322",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-28",
+    "last_date": "2024-03-28",
+    "first_available_at": "2024-07-02",
+    "last_available_at": "2024-07-02"
+   },
+   {
+    "bioguide": "S001148",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-02",
+    "last_date": "2023-03-02",
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2023-07-13"
+   },
+   {
+    "bioguide": "M001228",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-11",
+    "last_date": "2024-06-11",
+    "first_available_at": "2024-07-02",
+    "last_available_at": "2024-07-02"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

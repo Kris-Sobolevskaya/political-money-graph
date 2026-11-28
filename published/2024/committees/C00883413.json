@@ -1,0 +1,172 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00883413",
+ "name": "AMERICA'S MOUNTAIN PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00883413/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "CRANK"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 21533.87,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 6000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 15533.87,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": -0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 14618.86,
+  "contributions_to_candidates_and_committees": 12335.67,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 6915.01,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 21533.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00883421",
+    "name": "CRANK VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 14904.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00883421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00394957",
+    "name": "SCALISE FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00394957/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865592",
+    "name": "JEFF CRANK FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-23",
+    "last_available_at": "2024-12-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00865592/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00880369",
+    "name": "COLORADO RED WAVE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 629.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00880369/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 7300.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "L000599",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-21",
+    "last_date": "2024-10-21",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "B000825",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-17",
+    "last_date": "2024-12-17",
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31"
+   },
+   {
+    "bioguide": "E000300",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "H001100",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "N000189",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-18",
+    "last_date": "2024-10-18",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

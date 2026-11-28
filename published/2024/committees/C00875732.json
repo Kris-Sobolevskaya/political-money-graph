@@ -1,0 +1,159 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00875732",
+ "name": "ONE COUNTRY, ONE DESTINY PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00875732/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "COUGHLIN"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 39556.76,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 37036.76,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 20.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 39547.89,
+  "contributions_to_candidates_and_committees": 39300.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 8.87,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 37036.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00879395",
+    "name": "COUGHLIN VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 37036.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00879395/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 23700.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "C001133",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "K000399",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "L000598",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "N000189",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-03",
+    "last_date": "2024-10-03",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "N000193",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-31",
+    "last_date": "2024-10-31",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "B001321",
+    "amount": 2900.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "M001235",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

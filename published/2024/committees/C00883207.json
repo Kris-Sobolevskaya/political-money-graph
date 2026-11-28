@@ -1,0 +1,94 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00883207",
+ "name": "NATIONAL INTEREST PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00883207/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 863000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 38000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 825000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 858763.7,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 831874.7,
+  "cash_on_hand_end": 4236.3,
+  "debts_owed": 3500.0
+ },
+ "funded_by_committees": {
+  "total": 825000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00458679",
+    "name": "MISSOURI 5 COMMITTEE",
+    "kind": "contribution",
+    "amount": 825000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00458679/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 351914.7,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "O000177",
+    "amount": 351914.7,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-18",
+    "last_available_at": "2024-07-18"
+   }
+  ]
+ }
+}

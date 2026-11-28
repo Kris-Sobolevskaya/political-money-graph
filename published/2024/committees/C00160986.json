@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00160986",
+ "name": "KUTAK ROCK LLP POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00160986/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "W",
+   "label": "Corporation without capital stock"
+  },
+  "connected_organization": "KUTAK ROCK LLP"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 54891.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 54891.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 54357.56,
+  "contributions_to_candidates_and_committees": 20000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 124190.8,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 10500.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "D000197",
+    "amount": 3000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-18",
+    "last_date": "2024-09-13",
+    "first_available_at": "2023-06-09",
+    "last_available_at": "2024-10-02"
+   },
+   {
+    "bioguide": "B001298",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-23",
+    "last_date": "2024-09-23",
+    "first_available_at": "2024-10-02",
+    "last_available_at": "2024-10-02"
+   },
+   {
+    "bioguide": "N000191",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-18",
+    "last_date": "2024-06-06",
+    "first_available_at": "2023-06-09",
+    "last_available_at": "2024-07-01"
+   },
+   {
+    "bioguide": "E000296",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-13",
+    "last_date": "2023-09-13",
+    "first_available_at": "2023-10-09",
+    "last_available_at": "2023-10-09"
+   },
+   {
+    "bioguide": "L000585",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-08",
+    "last_date": "2024-10-08",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "P000620",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-18",
+    "last_date": "2023-05-18",
+    "first_available_at": "2023-06-09",
+    "last_available_at": "2023-06-09"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-23",
+    "last_date": "2024-02-23",
+    "first_available_at": "2024-03-05",
+    "last_available_at": "2024-03-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

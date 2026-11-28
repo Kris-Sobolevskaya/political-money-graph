@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00282038",
+ "name": "SONY PICTURES ENTERTAINMENT, INC. PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00282038/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "SONY PICTURES ENTERTAINMENT, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 53097.98,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 53097.98,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 44000.0,
+  "contributions_to_candidates_and_committees": 44000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 361263.37,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 20500.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "K000400",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-08",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "I000056",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-26",
+    "last_date": "2024-08-26",
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-09-19"
+   },
+   {
+    "bioguide": "J000288",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-23",
+    "last_date": "2024-07-23",
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-08-15"
+   },
+   {
+    "bioguide": "N000002",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-23",
+    "last_date": "2024-07-23",
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-08-15"
+   },
+   {
+    "bioguide": "O000019",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-25",
+    "last_date": "2023-09-25",
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2023-10-19"
+   },
+   {
+    "bioguide": "S001156",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-28",
+    "last_date": "2024-03-28",
+    "first_available_at": "2024-04-17",
+    "last_available_at": "2024-04-17"
+   },
+   {
+    "bioguide": "L000597",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-17",
+    "last_date": "2024-06-17",
+    "first_available_at": "2024-07-18",
+    "last_available_at": "2024-07-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

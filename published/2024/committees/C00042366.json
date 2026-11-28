@@ -1,0 +1,201 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00042366",
+ "name": "DSCC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00042366/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "COLORADO SENATE VICTORY 2016"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 275526331.39,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 173972562.17,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 21558006.37,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 20381076.54,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 59614686.31,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 272703572.38,
+  "contributions_to_candidates_and_committees": 698600.0,
+  "independent_expenditures": 43757729.31,
+  "cash_on_hand_end": 11417976.88,
+  "debts_owed": 20000000.0
+ },
+ "funded_by_committees": {
+  "total": 51555916.0,
+  "n_committees": 511,
+  "top": [
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 12500000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00777953",
+    "name": "DSCC VICE CHAIR PADILLA FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 1396300.0,
+    "n_transactions": 18,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00777953/?cycle=2024"
+   },
+   {
+    "committee_id": "C00547679",
+    "name": "TESTER VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 1187213.0,
+    "n_transactions": 25,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00547679/?cycle=2024"
+   },
+   {
+    "committee_id": "C00835264",
+    "name": "MASSACHUSETTS SENATE VICTORY 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 1141646.0,
+    "n_transactions": 10,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00835264/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540500",
+    "name": "CORY BOOKER FOR SENATE",
+    "kind": "contribution",
+    "amount": 1015000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00540500/?cycle=2024"
+   },
+   {
+    "committee_id": "C00343871",
+    "name": "SCHIFF FOR SENATE",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-09-10",
+    "last_available_at": "2025-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00343871/?cycle=2024"
+   },
+   {
+    "committee_id": "C00344473",
+    "name": "STABENOW FOR US SENATE",
+    "kind": "transfer_from_affiliate",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-27",
+    "last_available_at": "2025-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00344473/?cycle=2024"
+   },
+   {
+    "committee_id": "C00349506",
+    "name": "FRIENDS OF MARIA",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00349506/?cycle=2024"
+   },
+   {
+    "committee_id": "C00413914",
+    "name": "GILLIBRAND FOR SENATE",
+    "kind": "transfer_from_affiliate",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00413914/?cycle=2024"
+   },
+   {
+    "committee_id": "C00431353",
+    "name": "KLOBUCHAR FOR MINNESOTA",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00431353/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 57800.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "A000382",
+    "amount": 57800.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-20",
+    "last_date": "2024-09-20",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 16070403.95,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "M001243",
+    "amount": 10518407.69,
+    "n_expenditures": 37,
+    "first_available_at": "2024-08-09",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 5551996.26,
+    "n_expenditures": 38,
+    "first_available_at": "2024-08-09",
+    "last_available_at": "2024-10-30"
+   }
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "W000830",
  "name": "George Whitesides",
  "chamber": "house",
@@ -78,11 +78,13 @@
     "committee_id": "C00842369",
     "name": "WHITESIDES VICTORY FUND",
     "committee_type": "N",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 52923.0,
     "n_transactions": 2,
     "first_date": "2024-10-30",
     "last_date": "2024-11-05",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00842369/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 5,
     "first_date": "2024-02-14",
     "last_date": "2024-09-30",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 3,
     "first_date": "2024-02-01",
     "last_date": "2024-11-12",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 3,
     "first_date": "2024-02-13",
     "last_date": "2024-11-12",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00617803/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 3,
     "first_date": "2023-06-29",
     "last_date": "2024-11-08",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00633248/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-21",
     "last_date": "2024-02-21",
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-03-19",
     "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2024-01-08",
     "last_date": "2024-04-03",
+    "first_available_at": "2024-06-26",
+    "last_available_at": "2024-06-27",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-13",
     "last_date": "2024-09-26",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-12",
     "last_date": "2024-09-25",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-27",
     "last_date": "2024-03-20",
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-08-26",
     "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
    }
   ]

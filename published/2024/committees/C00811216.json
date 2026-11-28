@@ -1,0 +1,155 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00811216",
+ "name": "OUR FIGHT OUR FUTURE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00811216/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "CASAR"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 36500.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 15000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 21500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 28939.54,
+  "contributions_to_candidates_and_committees": 7500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 18022.5,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 26500.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-19",
+    "last_available_at": "2023-12-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00342907",
+    "name": "MIDWEST REGION LABORERS' POLITICAL LEAGUE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-17",
+    "last_available_at": "2024-09-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00342907/?cycle=2024"
+   },
+   {
+    "committee_id": "C00099234",
+    "name": "BROTHERHOOD OF LOCOMOTIVE ENGINEERS & TRAINMEN PAC FUND",
+    "kind": "contribution",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-05",
+    "last_available_at": "2024-03-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00099234/?cycle=2024"
+   },
+   {
+    "committee_id": "C00064766",
+    "name": "UNITED PARCEL SERVICE, INC. PAC (UPSPAC)",
+    "kind": "contribution",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-17",
+    "last_available_at": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00064766/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1500.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "D000530",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-29",
+    "last_date": "2023-03-29",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14"
+   },
+   {
+    "bioguide": "R000621",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-25",
+    "last_date": "2024-10-25",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

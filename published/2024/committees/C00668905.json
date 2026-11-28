@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00668905",
+ "name": "AMERICAN PATRIOTS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00668905/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 9696146.81,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8300000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1370188.82,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 25957.99,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 9108442.98,
+  "contributions_to_candidates_and_committees": 1059735.0,
+  "independent_expenditures": 7563135.98,
+  "cash_on_hand_end": 1051013.99,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1370188.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00812685",
+    "name": "STRONG LEADERS FUND",
+    "kind": "contribution",
+    "amount": 1320188.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00812685/?cycle=2024"
+   },
+   {
+    "committee_id": "C00772152",
+    "name": "ELECT PRINCIPLED VETERANS FUND (EPV FUND)",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00772152/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 1524017.32,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "V000138",
+    "amount": 1524017.32,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-30"
+   }
+  ]
+ }
+}

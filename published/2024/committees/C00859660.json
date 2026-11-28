@@ -1,0 +1,146 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00859660",
+ "name": "NEW DEMOCRAT MAJORITY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00859660/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 989056.75,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 784056.75,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 205000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 916262.55,
+  "contributions_to_candidates_and_committees": 15000.0,
+  "independent_expenditures": 741088.11,
+  "cash_on_hand_end": 72794.2,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 205000.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00462861",
+    "name": "KUSTER FOR CONGRESS, INC",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00462861/?cycle=2024"
+   },
+   {
+    "committee_id": "C00868679",
+    "name": "AMERICANS FOR CONTRACEPTION VICTORY FUND",
+    "kind": "contribution",
+    "amount": 70000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00868679/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844639",
+    "name": "DEMOCRATIC TURNOUT PROJECT PAC",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00844639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00409730",
+    "name": "NEW DEMOCRAT COALITION ACTION FUND",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00409730/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 235211.66,
+  "oppose_total": 117236.41,
+  "support": [
+   {
+    "bioguide": "L000607",
+    "amount": 200000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-10-26"
+   },
+   {
+    "bioguide": "S001223",
+    "amount": 35211.66,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-31"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "G000604",
+    "amount": 82024.74,
+    "n_expenditures": 2,
+    "first_available_at": "2024-08-21",
+    "last_available_at": "2024-08-27"
+   },
+   {
+    "bioguide": "E000300",
+    "amount": 35211.67,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-31"
+   }
+  ]
+ }
+}

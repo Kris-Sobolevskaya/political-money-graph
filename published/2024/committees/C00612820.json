@@ -1,0 +1,163 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00612820",
+ "name": "COMMUNITY CHANGE VOTERS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00612820/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "CENTER FOR COMMUNITY CHANGE ACTION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4592032.71,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2914785.26,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1457041.62,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 220205.83,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4523090.7,
+  "contributions_to_candidates_and_committees": 1016500.0,
+  "independent_expenditures": 2562576.47,
+  "cash_on_hand_end": 646980.4,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1350000.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00693382",
+    "name": "DEMOCRACY PAC",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00693382/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 300000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00686832",
+    "name": "WAY TO LEAD PAC",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00686832/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 504918.02,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "B001230",
+    "amount": 127740.56,
+    "n_expenditures": 9,
+    "first_available_at": "2024-07-22",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 67947.52,
+    "n_expenditures": 8,
+    "first_available_at": "2024-07-21",
+    "last_available_at": "2024-09-24"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 67721.45,
+    "n_expenditures": 6,
+    "first_available_at": "2024-07-21",
+    "last_available_at": "2024-09-24"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 67721.45,
+    "n_expenditures": 6,
+    "first_available_at": "2024-07-22",
+    "last_available_at": "2024-09-24"
+   },
+   {
+    "bioguide": "G000605",
+    "amount": 61354.45,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-11-01"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 61237.58,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-11-01"
+   },
+   {
+    "bioguide": "L000601",
+    "amount": 50040.25,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-04"
+   },
+   {
+    "bioguide": "D000530",
+    "amount": 1154.76,
+    "n_expenditures": 2,
+    "first_available_at": "2024-11-01",
+    "last_available_at": "2024-11-01"
+   }
+  ],
+  "oppose": []
+ }
+}

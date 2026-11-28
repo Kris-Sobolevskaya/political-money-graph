@@ -1,0 +1,129 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00871368",
+ "name": "PROJECT 218",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00871368/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "AMERICAN BRIDGE RESEARCH FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 17665994.36,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 15887494.36,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1391000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 387500.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 17626864.16,
+  "contributions_to_candidates_and_committees": 3195000.0,
+  "independent_expenditures": 10495997.74,
+  "cash_on_hand_end": 39130.2,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 850000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00418897",
+    "name": "VOTEVETS",
+    "kind": "contribution",
+    "amount": 850000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00418897/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 4455332.63,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "R000622",
+    "amount": 2889510.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 1326400.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "C001117",
+    "amount": 64522.54,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "F000454",
+    "amount": 62305.35,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "R000621",
+    "amount": 62024.92,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "S001218",
+    "amount": 50569.82,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   }
+  ],
+  "oppose": []
+ }
+}

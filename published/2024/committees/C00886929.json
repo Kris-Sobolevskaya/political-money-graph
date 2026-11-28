@@ -1,0 +1,90 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00886929",
+ "name": "SAFER NM COMMUNITIES",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00886929/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 178150.01,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 178150.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 177119.34,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 148988.7,
+  "cash_on_hand_end": 1030.67,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 98961.8,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "V000136",
+    "amount": 68413.82,
+    "n_expenditures": 13,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-11-02"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 30547.98,
+    "n_expenditures": 5,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-29"
+   }
+  ]
+ }
+}

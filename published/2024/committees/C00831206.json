@@ -1,0 +1,199 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00831206",
+ "name": "SPIRE INC. FEDERAL POLITICAL ACTION COMMITTEE (SPIRE FEDERAL PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00831206/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 146096.9,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 145844.94,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 251.96,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 93381.99,
+  "contributions_to_candidates_and_committees": 90500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 52714.91,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 5427.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00436386",
+    "name": "FRIENDS OF JOHN BARRASSO",
+    "kind": "contribution",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00436386/?cycle=2024"
+   },
+   {
+    "committee_id": "C00395848",
+    "name": "CLEAVER FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 2127.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00395848/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 39000.0,
+  "n_members": 11,
+  "members": [
+   {
+    "bioguide": "B001261",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_date": "2023-03-22",
+    "last_date": "2024-06-26",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "G000546",
+    "amount": 6000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-15",
+    "last_date": "2024-03-19",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "P000609",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-18",
+    "last_date": "2024-06-05",
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "S001195",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-15",
+    "last_date": "2024-05-30",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "W000812",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-28",
+    "last_date": "2024-08-09",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "A000379",
+    "amount": 2000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-22",
+    "last_date": "2024-08-09",
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "B001316",
+    "amount": 2000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-16",
+    "last_date": "2024-05-14",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "C001061",
+    "amount": 2000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-29",
+    "last_date": "2024-11-01",
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "A000055",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-21",
+    "last_date": "2024-10-21",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "B001324",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-09",
+    "last_date": "2024-08-09",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "H001066",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-11",
+    "last_date": "2024-03-11",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

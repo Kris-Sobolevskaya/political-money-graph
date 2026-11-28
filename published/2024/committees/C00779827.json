@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00779827",
+ "name": "MAX MILLER VICTORY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00779827/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "J",
+   "label": "Joint fundraiser"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1039563.28,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1008938.28,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 28500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 2125.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1016162.86,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 24900.42,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 27625.0,
+  "n_committees": 11,
+  "top": [
+   {
+    "committee_id": "C00290973",
+    "name": "CLEVELAND-CLIFFS INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00290973/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710889",
+    "name": "BLUE AND GOLD FUND",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2023-07-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00710889/?cycle=2024"
+   },
+   {
+    "committee_id": "C00493809",
+    "name": "KEEPING REPUBLICAN IDEAS STRONG TIMELY & INVENTIVE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00493809/?cycle=2024"
+   },
+   {
+    "committee_id": "C00844944",
+    "name": "DEMETRIOU FOR OHIO",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00844944/?cycle=2024"
+   },
+   {
+    "committee_id": "C00770818",
+    "name": "MAX MILLER FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 2125.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2023-04-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00770818/?cycle=2024"
+   },
+   {
+    "committee_id": "C00225342",
+    "name": "MCGUIREWOODS FEDERAL PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-15",
+    "last_available_at": "2025-01-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00225342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00382150",
+    "name": "THE GEO GROUP, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-18",
+    "last_available_at": "2023-05-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00382150/?cycle=2024"
+   },
+   {
+    "committee_id": "C00405506",
+    "name": "LOG CABIN REPUBLICANS PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00405506/?cycle=2024"
+   },
+   {
+    "committee_id": "C00690735",
+    "name": "CGCN PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00690735/?cycle=2024"
+   },
+   {
+    "committee_id": "C00783423",
+    "name": "CACI INTERNATIONAL INC POLITICAL ACTION COMMITTEE (CACI PAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00783423/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 112568.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "M001222",
+    "amount": 112568.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2023-06-30",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

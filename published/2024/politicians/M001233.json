@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "M001233",
  "name": "Mark B. Messmer",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 2,
     "first_date": "2024-04-03",
     "last_date": "2024-10-08",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-10-24",
     "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2024-04-22",
     "last_date": "2024-06-11",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-08-20",
     "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
    },
    {
@@ -105,17 +109,21 @@
     "n_transactions": 2,
     "first_date": "2024-03-12",
     "last_date": "2024-06-11",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-07-18",
     "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
    },
    {
     "committee_id": "C00165159",
     "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 2,
     "first_date": "2024-04-10",
     "last_date": "2024-09-18",
+    "first_available_at": "2025-01-30",
+    "last_available_at": "2025-01-30",
     "fec_url": "https://www.fec.gov/data/committee/C00165159/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 3,
     "first_date": "2024-08-21",
     "last_date": "2024-12-17",
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2025-01-30",
     "fec_url": "https://www.fec.gov/data/committee/C00691956/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2024-05-02",
     "last_date": "2024-06-24",
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-08-20",
     "fec_url": "https://www.fec.gov/data/committee/C00027359/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2024-04-22",
     "last_date": "2024-06-10",
+    "first_available_at": "2024-08-14",
+    "last_available_at": "2024-10-09",
     "fec_url": "https://www.fec.gov/data/committee/C00332296/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-11",
     "last_date": "2024-06-07",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-07-10",
     "fec_url": "https://www.fec.gov/data/committee/C00523381/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 1,
     "first_date": "2024-02-14",
     "last_date": "2024-02-14",
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-03-19",
     "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 1,
     "first_date": "2024-06-12",
     "last_date": "2024-06-12",
+    "first_available_at": "2024-07-18",
+    "last_available_at": "2024-07-18",
     "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
    }
   ]

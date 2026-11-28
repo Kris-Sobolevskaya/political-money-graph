@@ -1,0 +1,97 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00445817",
+ "name": "AMERICAN COLLEGE OF RADIATION ONCOLOGY, INC. POLITICAL ACTION COMMITEE (ACRO PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00445817/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "AMERICAN COLLEGE OF RADIATION ONCOLOGY (ACRO)"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 40865.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 40865.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 29853.95,
+  "contributions_to_candidates_and_committees": 28334.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 20565.47,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 20000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "B001257",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-07",
+    "last_date": "2023-03-07",
+    "first_available_at": "2023-07-24",
+    "last_available_at": "2023-07-24"
+   },
+   {
+    "bioguide": "S001200",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-11",
+    "last_date": "2024-03-11",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

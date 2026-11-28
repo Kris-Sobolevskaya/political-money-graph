@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00849844",
+ "name": "ELECTGABEEVANS.COM",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00849844/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "GROW THE MAJORITY"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 1163873.0,
+  "n_committees": 208,
+  "top": [
+   {
+    "committee_id": "C00858373",
+    "name": "GROW THE MAJORITY",
+    "kind": "transfer_from_affiliate",
+    "amount": 317228.0,
+    "n_transactions": 9,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-02-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00858373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00857144",
+    "name": "SCALISE LEADERSHIP FUND 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 133509.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00857144/?cycle=2024"
+   },
+   {
+    "committee_id": "C00859058",
+    "name": "EMMER MAJORITY BUILDERS",
+    "kind": "transfer_from_affiliate",
+    "amount": 58749.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00859058/?cycle=2024"
+   },
+   {
+    "committee_id": "C00884213",
+    "name": "EVANS VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 49810.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2025-01-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00884213/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-06-17",
+    "last_available_at": "2024-08-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504530",
+    "name": "CLF",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-06-25",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00504530/?cycle=2024"
+   },
+   {
+    "committee_id": "C00525543",
+    "name": "PROJECT WEST POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00525543/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 8250.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "E000300",
+    "amount": 8250.0,
+    "n_transactions": 5,
+    "first_date": "2024-07-22",
+    "last_date": "2024-11-19",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

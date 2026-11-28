@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00441980",
+ "name": "GLOBAL PAYMENTS, INC. PAC (GLOBAL PAYMENTS PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00441980/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "GLOBAL PAYMENTS, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 52591.5,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 50591.5,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 53500.5,
+  "contributions_to_candidates_and_committees": 38500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 24278.78,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 16000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "B000490",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-22",
+    "last_date": "2024-04-02",
+    "first_available_at": "2023-06-18",
+    "last_available_at": "2024-05-15"
+   },
+   {
+    "bioguide": "F000466",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-02",
+    "last_date": "2024-01-02",
+    "first_available_at": "2024-02-19",
+    "last_available_at": "2024-02-19"
+   },
+   {
+    "bioguide": "H001093",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-02",
+    "last_date": "2024-01-02",
+    "first_available_at": "2024-02-19",
+    "last_available_at": "2024-02-19"
+   },
+   {
+    "bioguide": "M001208",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-18",
+    "last_date": "2024-12-18",
+    "first_available_at": "2025-01-07",
+    "last_available_at": "2025-01-07"
+   },
+   {
+    "bioguide": "S001189",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-02",
+    "last_date": "2024-01-02",
+    "first_available_at": "2024-02-19",
+    "last_available_at": "2024-02-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

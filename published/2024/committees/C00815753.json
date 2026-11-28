@@ -1,0 +1,90 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00815753",
+ "name": "J STREET ACTION FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00815753/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 240923.45,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 237763.91,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3159.54,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 239895.0,
+  "contributions_to_candidates_and_committees": 6500.0,
+  "independent_expenditures": 204995.0,
+  "cash_on_hand_end": 32122.99,
+  "debts_owed": 39386.23
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 204995.0,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "M001230",
+    "amount": 104995.0,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-30"
+   },
+   {
+    "bioguide": "B001298",
+    "amount": 100000.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   }
+  ]
+ }
+}

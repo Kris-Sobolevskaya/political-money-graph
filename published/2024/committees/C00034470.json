@@ -1,0 +1,304 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00034470",
+ "name": "DIAGEO NORTH AMERICA, INC. EMPLOYEES' POLITICAL PARTICIPATION COMMITTEE (DIAGEO PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00034470/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "DIAGEO NORTH AMERICA, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 120286.34,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 119286.34,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 136942.71,
+  "contributions_to_candidates_and_committees": 113042.13,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 97835.8,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 45420.0,
+  "n_members": 25,
+  "members": [
+   {
+    "bioguide": "J000294",
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-10",
+    "last_date": "2024-07-24",
+    "first_available_at": "2023-09-11",
+    "last_available_at": "2024-08-19"
+   },
+   {
+    "bioguide": "P000610",
+    "amount": 4420.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-10",
+    "last_date": "2024-06-06",
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-07-17"
+   },
+   {
+    "bioguide": "M001220",
+    "amount": 4000.0,
+    "n_transactions": 7,
+    "first_date": "2023-03-20",
+    "last_date": "2024-07-24",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-08-19"
+   },
+   {
+    "bioguide": "P000034",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-10",
+    "last_date": "2024-06-06",
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-07-17"
+   },
+   {
+    "bioguide": "S001172",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-14",
+    "last_date": "2024-06-20",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-07-17"
+   },
+   {
+    "bioguide": "H001081",
+    "amount": 2500.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-14",
+    "last_date": "2024-03-25",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-06",
+    "last_date": "2024-06-06",
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-07-17"
+   },
+   {
+    "bioguide": "B001243",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-10",
+    "last_date": "2023-05-10",
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2023-06-20"
+   },
+   {
+    "bioguide": "C001101",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-06",
+    "last_date": "2024-06-06",
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-07-17"
+   },
+   {
+    "bioguide": "G000558",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-11",
+    "last_date": "2024-09-11",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "S001190",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-14",
+    "last_date": "2023-06-14",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2023-07-20"
+   },
+   {
+    "bioguide": "A000371",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-06",
+    "last_date": "2024-06-06",
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-07-17"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-21",
+    "last_date": "2023-03-21",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20"
+   },
+   {
+    "bioguide": "B001282",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "B001315",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-28",
+    "last_date": "2023-09-28",
+    "first_available_at": "2023-12-19",
+    "last_available_at": "2023-12-19"
+   },
+   {
+    "bioguide": "C001059",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-14",
+    "last_date": "2023-12-14",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "C001119",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-10",
+    "last_date": "2023-05-10",
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2023-06-20"
+   },
+   {
+    "bioguide": "C001130",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "E000294",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-22",
+    "last_date": "2024-04-22",
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-05-17"
+   },
+   {
+    "bioguide": "F000475",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "M001169",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "M001184",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "P000613",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "S001148",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-01",
+    "last_date": "2023-12-01",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "T000467",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-12",
+    "last_date": "2024-02-12",
+    "first_available_at": "2024-03-11",
+    "last_available_at": "2024-03-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

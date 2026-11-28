@@ -1,0 +1,144 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00278101",
+ "name": "GUN OWNERS OF AMERICA, INC. POLITICAL VICTORY FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00278101/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "GUN OWNERS OF AMERICA, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 29945.93,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 19945.93,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 58530.31,
+  "contributions_to_candidates_and_committees": 43500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 3350.25,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": -16645.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": -16645.0,
+    "n_transactions": 147,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 16000.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "S001232",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-23",
+    "last_date": "2024-09-23",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "B001323",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-11",
+    "last_date": "2024-03-11",
+    "first_available_at": "2024-05-19",
+    "last_available_at": "2024-05-19"
+   },
+   {
+    "bioguide": "J000289",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-24",
+    "last_date": "2023-10-24",
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2023-11-20"
+   },
+   {
+    "bioguide": "O000175",
+    "amount": 2500.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-20",
+    "last_date": "2024-05-22",
+    "first_available_at": "2023-09-18",
+    "last_available_at": "2024-06-19"
+   },
+   {
+    "bioguide": "M001177",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-11",
+    "last_date": "2024-09-11",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

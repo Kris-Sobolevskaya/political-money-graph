@@ -1,0 +1,209 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00468314",
+ "name": "DEMOCRACY ENGINE, INC., PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00468314/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "DEMOCRACY ENGINE, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2500752.97,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2395369.13,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 105383.84,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 2527250.29,
+  "contributions_to_candidates_and_committees": 2409963.79,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 42641.75,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 18096.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00786194",
+    "name": "CISCOMANI FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 17641.0,
+    "n_transactions": 18,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00786194/?cycle=2024"
+   },
+   {
+    "committee_id": "C00391029",
+    "name": "JIM COSTA FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 265.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-25",
+    "last_available_at": "2023-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00391029/?cycle=2024"
+   },
+   {
+    "committee_id": "C00858969",
+    "name": "EVAN LOW FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 190.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-28",
+    "last_available_at": "2025-04-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00858969/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 72441.0,
+  "n_members": 11,
+  "members": [
+   {
+    "bioguide": "B001326",
+    "amount": 52756.0,
+    "n_transactions": 218,
+    "first_date": "2024-05-23",
+    "last_date": "2024-05-29",
+    "first_available_at": "2024-06-17",
+    "last_available_at": "2024-06-17"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 10700.0,
+    "n_transactions": 4,
+    "first_date": "2023-01-30",
+    "last_date": "2023-01-30",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 5850.0,
+    "n_transactions": 4,
+    "first_date": "2023-01-17",
+    "last_date": "2023-01-30",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   },
+   {
+    "bioguide": "C001119",
+    "amount": 2900.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-23",
+    "last_date": "2023-01-23",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   },
+   {
+    "bioguide": "M001227",
+    "amount": 125.0,
+    "n_transactions": 4,
+    "first_date": "2023-01-09",
+    "last_date": "2023-01-30",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   },
+   {
+    "bioguide": "G000555",
+    "amount": 25.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-17",
+    "last_date": "2023-01-17",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   },
+   {
+    "bioguide": "R000606",
+    "amount": 25.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-02",
+    "last_available_at": "2024-12-02"
+   },
+   {
+    "bioguide": "S001215",
+    "amount": 25.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-17",
+    "last_date": "2023-01-17",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   },
+   {
+    "bioguide": "U000040",
+    "amount": 25.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-17",
+    "last_date": "2023-01-17",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   },
+   {
+    "bioguide": "J000294",
+    "amount": 6.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-09",
+    "last_date": "2023-01-09",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   },
+   {
+    "bioguide": "V000136",
+    "amount": 4.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-09",
+    "last_date": "2023-01-09",
+    "first_available_at": "2023-02-10",
+    "last_available_at": "2023-02-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

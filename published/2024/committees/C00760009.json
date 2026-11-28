@@ -1,0 +1,303 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00760009",
+ "name": "PUTTING NEW HAMPSHIRE FIRST",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00760009/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "PAPPAS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 130130.48,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 21800.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 94000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 14330.48,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 128197.96,
+  "contributions_to_candidates_and_committees": 83100.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 3270.97,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 118330.0,
+  "n_committees": 15,
+  "top": [
+   {
+    "committee_id": "C00878702",
+    "name": "CHRIS PAPPAS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 14330.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00878702/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00150045",
+    "name": "NORTH ATLANTIC STATES REGIONAL COUNCIL OF CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE, UNITED BROTHERHOOD OF CARPENTERS & JOINERS OF AMERICA",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-04",
+    "last_available_at": "2024-04-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00150045/?cycle=2024"
+   },
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-05-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00550970",
+    "name": "EQUALITY PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-02-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00550970/?cycle=2024"
+   },
+   {
+    "committee_id": "C00787317",
+    "name": "SPIKE PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00787317/?cycle=2024"
+   },
+   {
+    "committee_id": "C00696591",
+    "name": "ACROSS THE AISLE PAC",
+    "kind": "contribution",
+    "amount": 8000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00696591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-13",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 55500.0,
+  "n_members": 14,
+  "members": [
+   {
+    "bioguide": "H001090",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-01",
+    "last_date": "2024-09-23",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "L000590",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-01",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "P000614",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-20",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-08-29",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "T000468",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-01",
+    "last_date": "2024-09-23",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "S001211",
+    "amount": 5300.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-01",
+    "last_date": "2024-10-18",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "D000230",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-21",
+    "last_date": "2024-10-21",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "G000585",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "L000593",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "R000579",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "S001221",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "S001225",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "J000310",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-29",
+    "last_date": "2023-12-29",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "R000621",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-23",
+    "last_date": "2024-07-23",
+    "first_available_at": "2024-08-29",
+    "last_available_at": "2024-08-29"
+   },
+   {
+    "bioguide": "S001226",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

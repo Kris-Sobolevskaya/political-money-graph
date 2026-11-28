@@ -1,0 +1,269 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00487470",
+ "name": "CLUB FOR GROWTH ACTION",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00487470/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 88619558.43,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 76578639.09,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 9550912.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 13650.33,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2476357.01,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 89787608.27,
+  "contributions_to_candidates_and_committees": 58106500.0,
+  "independent_expenditures": 18476694.08,
+  "cash_on_hand_end": 195662.28,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 7963186.0,
+  "n_committees": 14,
+  "top": [
+   {
+    "committee_id": "C00796045",
+    "name": "TRUTH AND COURAGE PAC",
+    "kind": "contribution",
+    "amount": 6000000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00796045/?cycle=2024"
+   },
+   {
+    "committee_id": "C00838169",
+    "name": "REPUBLICAN LEADERSHIP FUND INC.",
+    "kind": "contribution",
+    "amount": 750000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00838169/?cycle=2024"
+   },
+   {
+    "committee_id": "C00657866",
+    "name": "PROTECT FREEDOM POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-08-19",
+    "last_available_at": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00657866/?cycle=2024"
+   },
+   {
+    "committee_id": "C00693838",
+    "name": "MORE JOBS, LESS GOVERNMENT",
+    "kind": "contribution",
+    "amount": 375000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00693838/?cycle=2024"
+   },
+   {
+    "committee_id": "C00764209",
+    "name": "LEADERSHIP IN ACTION",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00764209/?cycle=2024"
+   },
+   {
+    "committee_id": "C00710889",
+    "name": "BLUE AND GOLD FUND",
+    "kind": "contribution",
+    "amount": 70000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-02",
+    "last_available_at": "2024-05-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00710889/?cycle=2024"
+   },
+   {
+    "committee_id": "C00866954",
+    "name": "BRANDON GILL VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 7763.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00866954/?cycle=2024"
+   },
+   {
+    "committee_id": "C00828483",
+    "name": "TEAM MOONEY",
+    "kind": "transfer_from_affiliate",
+    "amount": 5886.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-10-26",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00828483/?cycle=2024"
+   },
+   {
+    "committee_id": "C00500173",
+    "name": "MADISON PAC FOR CONSITUTIONAL LIMITED GOVERNMENT",
+    "kind": "contribution",
+    "amount": 4200.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-08-15",
+    "last_available_at": "2023-08-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00500173/?cycle=2024"
+   },
+   {
+    "committee_id": "C00566182",
+    "name": "LEADERSHIP PROJECT FOR AMERICA PAC",
+    "kind": "contribution",
+    "amount": 1416.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-29",
+    "last_available_at": "2025-01-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00566182/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 3121733.86,
+  "oppose_total": 5199711.09,
+  "support": [
+   {
+    "bioguide": "O000177",
+    "amount": 1248619.24,
+    "n_expenditures": 17,
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-08-01"
+   },
+   {
+    "bioguide": "G000603",
+    "amount": 491384.77,
+    "n_expenditures": 23,
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2024-03-04"
+   },
+   {
+    "bioguide": "M000194",
+    "amount": 485249.07,
+    "n_expenditures": 13,
+    "first_available_at": "2024-04-22",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "J000311",
+    "amount": 430698.74,
+    "n_expenditures": 10,
+    "first_available_at": "2024-05-02",
+    "last_available_at": "2024-06-09"
+   },
+   {
+    "bioguide": "B001299",
+    "amount": 293613.32,
+    "n_expenditures": 8,
+    "first_available_at": "2023-08-25",
+    "last_available_at": "2023-10-05"
+   },
+   {
+    "bioguide": "C001132",
+    "amount": 107545.87,
+    "n_expenditures": 9,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-21"
+   },
+   {
+    "bioguide": "L000596",
+    "amount": 64622.85,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "J000312",
+    "amount": 2106037.79,
+    "n_expenditures": 43,
+    "first_available_at": "2023-05-02",
+    "last_available_at": "2023-12-15"
+   },
+   {
+    "bioguide": "M001241",
+    "amount": 2105431.31,
+    "n_expenditures": 29,
+    "first_available_at": "2024-09-04",
+    "last_available_at": "2024-10-25"
+   },
+   {
+    "bioguide": "F000482",
+    "amount": 463211.3,
+    "n_expenditures": 8,
+    "first_available_at": "2024-05-22",
+    "last_available_at": "2024-05-30"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 250262.09,
+    "n_expenditures": 2,
+    "first_available_at": "2024-08-14",
+    "last_available_at": "2024-08-14"
+   },
+   {
+    "bioguide": "V000136",
+    "amount": 185953.96,
+    "n_expenditures": 8,
+    "first_available_at": "2024-09-04",
+    "last_available_at": "2024-10-04"
+   },
+   {
+    "bioguide": "K000009",
+    "amount": 88814.64,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-04"
+   }
+  ]
+ }
+}

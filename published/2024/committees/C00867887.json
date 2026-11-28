@@ -1,0 +1,130 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00867887",
+ "name": "YOUTH FOR COMMON SENSE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00867887/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 8624.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8624.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 7800.97,
+  "contributions_to_candidates_and_committees": 6900.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 823.03,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 4200.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "F000466",
+    "amount": 1150.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-21",
+    "last_date": "2024-10-18",
+    "first_available_at": "2024-11-22",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 750.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-17",
+    "last_date": "2024-10-17",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "L000590",
+    "amount": 750.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-12",
+    "last_date": "2024-12-12",
+    "first_available_at": "2025-01-14",
+    "last_available_at": "2025-01-14"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 750.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-10",
+    "last_date": "2024-10-10",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "D000230",
+    "amount": 400.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-19",
+    "last_date": "2024-08-19",
+    "first_available_at": "2024-11-22",
+    "last_available_at": "2024-11-22"
+   },
+   {
+    "bioguide": "G000592",
+    "amount": 400.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-31",
+    "last_date": "2024-05-31",
+    "first_available_at": "2024-11-22",
+    "last_available_at": "2024-11-22"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

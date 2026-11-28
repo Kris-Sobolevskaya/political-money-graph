@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00834028",
+ "name": "GEORGE WHITESIDES FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00834028/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "314 ACTION IMPACT SLATE"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 1277850.0,
+  "n_committees": 207,
+  "top": [
+   {
+    "committee_id": "C00842369",
+    "name": "WHITESIDES VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 245000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00842369/?cycle=2024"
+   },
+   {
+    "committee_id": "C00846303",
+    "name": "CALIFORNIA HOUSE MAJORITY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 135159.0,
+    "n_transactions": 7,
+    "first_available_at": "2024-07-14",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00846303/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837021",
+    "name": "314 ACTION IMPACT SLATE",
+    "kind": "transfer_from_affiliate",
+    "amount": 61248.0,
+    "n_transactions": 11,
+    "first_available_at": "2023-11-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837021/?cycle=2024"
+   },
+   {
+    "committee_id": "C00842369",
+    "name": "WHITESIDES VICTORY FUND",
+    "kind": "contribution",
+    "amount": 52923.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00842369/?cycle=2024"
+   },
+   {
+    "committee_id": "C00885780",
+    "name": "GRAY SALAS WHITESIDES VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 24604.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-06",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00885780/?cycle=2024"
+   },
+   {
+    "committee_id": "C00879445",
+    "name": "DEMOCRACY SUMMER MAJORITY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 23600.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-08",
+    "last_available_at": "2024-10-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00879445/?cycle=2024"
+   },
+   {
+    "committee_id": "C00805556",
+    "name": "SERVE AMERICA VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 22045.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-08-29",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00805556/?cycle=2024"
+   },
+   {
+    "committee_id": "C00422774",
+    "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
+    "kind": "contribution",
+    "amount": 16950.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00271338",
+    "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00617803",
+    "name": "JOBS, EDUCATION, & FAMILIES FIRST  JEFF PAC",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00617803/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 387.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000606",
+    "amount": 387.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-05",
+    "last_date": "2024-06-05",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

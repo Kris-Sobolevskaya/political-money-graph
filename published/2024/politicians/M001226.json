@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "M001226",
  "name": "Robert Menendez",
  "chamber": "house",
@@ -78,11 +78,13 @@
     "committee_id": "C00247403",
     "name": "NORPAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 14048.0,
     "n_transactions": 2,
     "first_date": "2024-05-28",
     "last_date": "2024-05-30",
+    "first_available_at": "2024-06-11",
+    "last_available_at": "2024-06-11",
     "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-06",
     "last_date": "2024-10-16",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-10-23",
     "fec_url": "https://www.fec.gov/data/committee/C00000885/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-05",
     "last_date": "2023-12-05",
+    "first_available_at": "2024-01-28",
+    "last_available_at": "2024-01-28",
     "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2023-04-20",
     "last_date": "2024-07-01",
+    "first_available_at": "2023-05-05",
+    "last_available_at": "2024-08-07",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 5,
     "first_date": "2023-08-23",
     "last_date": "2024-09-04",
+    "first_available_at": "2023-09-19",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2023-06-22",
     "last_date": "2023-10-13",
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2023-11-13",
     "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2024-04-18",
     "last_date": "2024-08-16",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-09-20",
     "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 4,
     "first_date": "2023-06-26",
     "last_date": "2024-01-30",
+    "first_available_at": "2023-07-18",
+    "last_available_at": "2024-02-20",
     "fec_url": "https://www.fec.gov/data/committee/C00008268/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 4,
     "first_date": "2023-06-13",
     "last_date": "2024-09-25",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 3,
     "first_date": "2023-11-02",
     "last_date": "2024-09-24",
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-10-14",
     "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
    }
   ]

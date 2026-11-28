@@ -1,0 +1,176 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00018929",
+ "name": "NORTH DAKOTA REPUBLICAN PARTY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00018929/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "NRSC VICTORY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2127361.9,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 467470.16,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 48427.17,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 1301494.57,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 309970.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 2296680.29,
+  "contributions_to_candidates_and_committees": 1000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 55195.37,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1623885.0,
+  "n_committees": 15,
+  "top": [
+   {
+    "committee_id": "C00837518",
+    "name": "NRSC VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 696446.0,
+    "n_transactions": 12,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837518/?cycle=2024"
+   },
+   {
+    "committee_id": "C00867937",
+    "name": "TRUMP 47 COMMITTEE, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 635968.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00867937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003418",
+    "name": "REPUBLICAN NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 80550.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00003418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00833392",
+    "name": "SFA ACTION",
+    "kind": "contribution",
+    "amount": 60000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00833392/?cycle=2024"
+   },
+   {
+    "committee_id": "C00504704",
+    "name": "CRAMER FOR SENATE",
+    "kind": "contribution",
+    "amount": 40721.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-05-22",
+    "last_available_at": "2024-08-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00504704/?cycle=2024"
+   },
+   {
+    "committee_id": "C00828541",
+    "name": "NEVER SURRENDER, INC.",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00828541/?cycle=2024"
+   },
+   {
+    "committee_id": "C00836544",
+    "name": "BINKLEY FOR PRESIDENT 2024",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-12",
+    "last_available_at": "2024-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00836544/?cycle=2024"
+   },
+   {
+    "committee_id": "C00841130",
+    "name": "RESTORE OUR NATION (RON PAC)",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00841130/?cycle=2024"
+   },
+   {
+    "committee_id": "C00842302",
+    "name": "DOUG BURGUM FOR AMERICA, INC.",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00842302/?cycle=2024"
+   },
+   {
+    "committee_id": "C00493072",
+    "name": "DAKOTA PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00493072/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 2459.52,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

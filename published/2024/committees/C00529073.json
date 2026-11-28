@@ -1,0 +1,178 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00529073",
+ "name": "MONDELEZ INTERNATIONAL, INC. PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00529073/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "MONDELEZ INTERNATIONAL INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 91291.38,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 91291.38,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 95781.97,
+  "contributions_to_candidates_and_committees": 95500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 132779.48,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 34000.0,
+  "n_members": 11,
+  "members": [
+   {
+    "bioguide": "D000096",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-08",
+    "last_date": "2023-11-08",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "K000009",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-28",
+    "last_date": "2023-06-28",
+    "first_available_at": "2023-07-25",
+    "last_available_at": "2023-07-25"
+   },
+   {
+    "bioguide": "M001227",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-03",
+    "last_date": "2023-07-03",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-01",
+    "last_date": "2024-10-01",
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "F000475",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-12",
+    "last_date": "2023-10-12",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "N000189",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-01",
+    "last_date": "2024-10-01",
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "P000034",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-19",
+    "last_date": "2024-06-19",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "S000168",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-19",
+    "last_date": "2024-06-19",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "S001148",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-28",
+    "last_date": "2024-02-28",
+    "first_available_at": "2024-04-09",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "T000482",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "H001093",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-11",
+    "last_date": "2023-05-11",
+    "first_available_at": "2023-07-25",
+    "last_available_at": "2023-07-25"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00722876",
+ "name": "TRICIA ZUNKER FOR WISCONSIN",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00722876/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 3500.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "B001230",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-18",
+    "last_date": "2023-03-31",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15"
+   },
+   {
+    "bioguide": "D000629",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-30",
+    "last_date": "2023-03-30",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15"
+   },
+   {
+    "bioguide": "S001221",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-29",
+    "last_date": "2023-03-29",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

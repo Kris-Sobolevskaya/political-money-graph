@@ -1,0 +1,189 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00782268",
+ "name": "NATIONAL ENERGY AND FUELS INSTITUTE INC. HOME COMFORT PAC / NEFI HOME COMFORT PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00782268/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "NATIONAL ENERGY & FUEL INSTITUTE INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 42179.74,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 37581.48,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 4598.26,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": -0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 25279.74,
+  "contributions_to_candidates_and_committees": 21500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 18200.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 4598.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00323444",
+    "name": "NEW YORK STATE ENERGY COALITION INC FEC PAC",
+    "kind": "contribution",
+    "amount": 4598.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00323444/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 19000.0,
+  "n_members": 11,
+  "members": [
+   {
+    "bioguide": "L000600",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-13",
+    "last_date": "2024-01-30",
+    "first_available_at": "2025-06-24",
+    "last_available_at": "2025-07-02"
+   },
+   {
+    "bioguide": "G000597",
+    "amount": 2500.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-17",
+    "last_date": "2024-06-27",
+    "first_available_at": "2025-06-24",
+    "last_available_at": "2025-07-02"
+   },
+   {
+    "bioguide": "L000557",
+    "amount": 2500.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-13",
+    "last_date": "2024-05-08",
+    "first_available_at": "2025-06-24",
+    "last_available_at": "2025-07-02"
+   },
+   {
+    "bioguide": "N000015",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-17",
+    "last_date": "2024-09-17",
+    "first_available_at": "2025-07-02",
+    "last_available_at": "2025-07-02"
+   },
+   {
+    "bioguide": "G000592",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-24",
+    "last_date": "2024-09-24",
+    "first_available_at": "2025-07-02",
+    "last_available_at": "2025-07-02"
+   },
+   {
+    "bioguide": "T000469",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-11",
+    "last_date": "2024-10-11",
+    "first_available_at": "2025-07-02",
+    "last_available_at": "2025-07-02"
+   },
+   {
+    "bioguide": "G000555",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-24",
+    "last_date": "2024-09-24",
+    "first_available_at": "2025-07-02",
+    "last_available_at": "2025-07-02"
+   },
+   {
+    "bioguide": "M000317",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-17",
+    "last_date": "2023-04-17",
+    "first_available_at": "2025-06-24",
+    "last_available_at": "2025-06-24"
+   },
+   {
+    "bioguide": "M001223",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-17",
+    "last_date": "2024-04-17",
+    "first_available_at": "2025-07-02",
+    "last_available_at": "2025-07-02"
+   },
+   {
+    "bioguide": "M001230",
+    "amount": 1000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-15",
+    "last_date": "2024-09-24",
+    "first_available_at": "2025-07-02",
+    "last_available_at": "2025-07-02"
+   },
+   {
+    "bioguide": "T000478",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-26",
+    "last_date": "2024-09-26",
+    "first_available_at": "2025-07-02",
+    "last_available_at": "2025-07-02"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

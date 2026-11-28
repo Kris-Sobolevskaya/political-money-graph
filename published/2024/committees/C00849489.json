@@ -1,0 +1,164 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00849489",
+ "name": "KEYSTONE RENEWAL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00849489/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 61995153.12,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 54858475.09,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 5210000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1926678.03,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 61721197.04,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 54394982.49,
+  "cash_on_hand_end": 273956.08,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 4818000.0,
+  "n_committees": 8,
+  "top": [
+   {
+    "committee_id": "C00876409",
+    "name": "NHA ACTION",
+    "kind": "contribution",
+    "amount": 1250000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00876409/?cycle=2024"
+   },
+   {
+    "committee_id": "C00528554",
+    "name": "RJC VICTORY FUND",
+    "kind": "contribution",
+    "amount": 1008000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-10-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00528554/?cycle=2024"
+   },
+   {
+    "committee_id": "C00668905",
+    "name": "AMERICAN PATRIOTS PAC",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00668905/?cycle=2024"
+   },
+   {
+    "committee_id": "C00884262",
+    "name": "CONSERVATIVE MAJORITY PROJECT SUPER PAC",
+    "kind": "contribution",
+    "amount": 800000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00884262/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571703",
+    "name": "SLF PAC",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00571703/?cycle=2024"
+   },
+   {
+    "committee_id": "C00874370",
+    "name": "MISSION IOWA",
+    "kind": "contribution",
+    "amount": 225000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00874370/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489856",
+    "name": "ESAFUND",
+    "kind": "contribution",
+    "amount": 30000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00489856/?cycle=2024"
+   },
+   {
+    "committee_id": "C00828608",
+    "name": "HARDWORKING AMERICANS INC.",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-16",
+    "last_available_at": "2024-01-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00828608/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 13061838.14,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "M001243",
+    "amount": 13061838.14,
+    "n_expenditures": 40,
+    "first_available_at": "2023-09-24",
+    "last_available_at": "2024-11-03"
+   }
+  ],
+  "oppose": []
+ }
+}

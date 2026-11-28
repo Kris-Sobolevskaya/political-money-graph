@@ -1,0 +1,339 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00489336",
+ "name": "WILD AND WONDERFUL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00489336/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "CAPITO"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1083197.95,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 198255.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 795600.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 89342.95,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1039749.82,
+  "contributions_to_candidates_and_committees": 434000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 238426.26,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 971692.0,
+  "n_committees": 152,
+  "top": [
+   {
+    "committee_id": "C00874859",
+    "name": "DAKOTA-WILD AND WONDERFUL 2024 COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 35825.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00874859/?cycle=2024"
+   },
+   {
+    "committee_id": "C00838235",
+    "name": "DAKOTA-WILD AND WONDERFUL 2023 COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 31090.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-11",
+    "last_available_at": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00838235/?cycle=2024"
+   },
+   {
+    "committee_id": "C00873224",
+    "name": "SENATE WOMEN LEADERSHIP COUNCIL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 22427.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-11-26",
+    "last_available_at": "2024-11-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00873224/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002881",
+    "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2024-06-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00002881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-18",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004812",
+    "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-08-19",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007922",
+    "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA (LIUNA) PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00007922/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009282",
+    "name": "NORFOLK SOUTHERN CORPORATION GOOD GOVERNMENT FUND",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00009282/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010470",
+    "name": "UNION PACIFIC CORP. FUND FOR EFFECTIVE GOVERNMENT",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-11-15",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00010470/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 123000.0,
+  "n_members": 18,
+  "members": [
+   {
+    "bioguide": "B001243",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-02",
+    "last_date": "2023-06-02",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2023-08-08"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-02",
+    "last_date": "2023-06-02",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2023-08-08"
+   },
+   {
+    "bioguide": "B001299",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-02",
+    "last_date": "2024-02-18",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2024-04-11"
+   },
+   {
+    "bioguide": "C001096",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-28",
+    "last_date": "2024-06-01",
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-07-20"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-02",
+    "last_date": "2023-06-02",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2023-08-08"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-02",
+    "last_date": "2023-06-02",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2023-08-08"
+   },
+   {
+    "bioguide": "J000312",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-09",
+    "last_date": "2023-05-09",
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2023-06-20"
+   },
+   {
+    "bioguide": "S001217",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-20",
+    "last_date": "2023-10-20",
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2023-11-20"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-12",
+    "last_date": "2024-06-01",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-20"
+   },
+   {
+    "bioguide": "C001053",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-13",
+    "last_date": "2024-06-13",
+    "first_available_at": "2024-07-20",
+    "last_available_at": "2024-07-20"
+   },
+   {
+    "bioguide": "C001103",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-28",
+    "last_date": "2024-10-28",
+    "first_available_at": "2025-01-15",
+    "last_available_at": "2025-01-15"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-01",
+    "last_date": "2024-06-01",
+    "first_available_at": "2024-07-20",
+    "last_available_at": "2024-07-20"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-02",
+    "last_date": "2023-06-02",
+    "first_available_at": "2023-08-08",
+    "last_available_at": "2023-08-08"
+   },
+   {
+    "bioguide": "W000812",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-25",
+    "last_date": "2024-03-25",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20"
+   },
+   {
+    "bioguide": "F000482",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-13",
+    "last_date": "2024-03-13",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20"
+   },
+   {
+    "bioguide": "M001235",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-17",
+    "last_date": "2023-02-17",
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2023-03-20"
+   },
+   {
+    "bioguide": "M000317",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-28",
+    "last_date": "2024-10-28",
+    "first_available_at": "2025-01-15",
+    "last_available_at": "2025-01-15"
+   },
+   {
+    "bioguide": "B001298",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2025-01-15",
+    "last_available_at": "2025-01-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

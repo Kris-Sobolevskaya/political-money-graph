@@ -1,0 +1,126 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00811166",
+ "name": "THE SENTINEL ACTION FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00811166/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 37122617.11,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 36936865.67,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 185751.44,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 35337454.97,
+  "contributions_to_candidates_and_committees": 1035000.0,
+  "independent_expenditures": 11828541.98,
+  "cash_on_hand_end": 1976864.54,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 100150.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00874370",
+    "name": "MISSION IOWA",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00874370/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": 150.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 5784740.09,
+  "oppose_total": 5000.0,
+  "support": [
+   {
+    "bioguide": "M001242",
+    "amount": 2940700.75,
+    "n_expenditures": 29,
+    "first_available_at": "2024-06-06",
+    "last_available_at": "2024-11-01"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 2017518.7,
+    "n_expenditures": 52,
+    "first_available_at": "2024-06-14",
+    "last_available_at": "2024-11-02"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 826520.64,
+    "n_expenditures": 8,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-30"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "R000608",
+    "amount": 5000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-07-25",
+    "last_available_at": "2024-07-25"
+   }
+  ]
+ }
+}

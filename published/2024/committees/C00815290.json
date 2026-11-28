@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00815290",
+ "name": "PAT RYAN FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00815290/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "PATRIOT PAC FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 1896679.0,
+  "n_committees": 338,
+  "top": [
+   {
+    "committee_id": "C00821546",
+    "name": "PATRIOT PAC FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 204760.0,
+    "n_transactions": 25,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-12-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00821546/?cycle=2024"
+   },
+   {
+    "committee_id": "C00865402",
+    "name": "EMPIRE STATE STRIKES BACK",
+    "kind": "transfer_from_affiliate",
+    "amount": 148839.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00865402/?cycle=2024"
+   },
+   {
+    "committee_id": "C00805556",
+    "name": "SERVE AMERICA VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 66887.0,
+    "n_transactions": 9,
+    "first_available_at": "2024-08-29",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00805556/?cycle=2024"
+   },
+   {
+    "committee_id": "C00845289",
+    "name": "DEMOCRATIC FUTURE LEADERSHIP FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 59370.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00845289/?cycle=2024"
+   },
+   {
+    "committee_id": "C00885210",
+    "name": "UPSTATE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 52571.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00885210/?cycle=2024"
+   },
+   {
+    "committee_id": "C00889766",
+    "name": "WIN NEW YORK VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 28827.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00889766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00886853",
+    "name": "DEMOCRACY ACTION NOW NEW YORK",
+    "kind": "transfer_from_affiliate",
+    "amount": 24518.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00886853/?cycle=2024"
+   },
+   {
+    "committee_id": "C00863639",
+    "name": "DEMOCRACY SUMMER 2024",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-06",
+    "last_available_at": "2024-04-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00863639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00842724",
+    "name": "END CITIZENS UNITED - PRIORITY 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 18061.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-07-03",
+    "last_available_at": "2024-11-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00842724/?cycle=2024"
+   },
+   {
+    "committee_id": "C00573261",
+    "name": "END CITIZENS UNITED",
+    "kind": "contribution",
+    "amount": 16600.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-06-19",
+    "last_available_at": "2025-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00573261/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 237.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000606",
+    "amount": 237.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-12",
+    "last_date": "2023-06-14",
+    "first_available_at": "2023-11-14",
+    "last_available_at": "2023-11-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00610956",
+ "name": "MEMORIALHEALTHPAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00610956/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 146483.13,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 138983.13,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 7500.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 134847.0,
+  "contributions_to_candidates_and_committees": 42850.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 32858.99,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 15600.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "M001242",
+    "amount": 8500.0,
+    "n_transactions": 3,
+    "first_date": "2023-08-09",
+    "last_date": "2024-09-26",
+    "first_available_at": "2024-06-27",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "R000619",
+    "amount": 6600.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-19",
+    "last_date": "2024-02-19",
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-04-11"
+   },
+   {
+    "bioguide": "M001235",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-12",
+    "last_date": "2024-08-12",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

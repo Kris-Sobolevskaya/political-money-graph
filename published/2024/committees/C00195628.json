@@ -1,0 +1,85 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00195628",
+ "name": "PRICE FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00195628/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": -1000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00023580",
+    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+    "kind": "contribution",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 8000.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "A000370",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-03",
+    "last_date": "2024-06-03",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "D000230",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-03",
+    "last_date": "2024-06-03",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "F000477",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-03",
+    "last_date": "2024-06-03",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "R000305",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-03",
+    "last_date": "2024-06-03",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

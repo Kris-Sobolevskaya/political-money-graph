@@ -1,0 +1,285 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00832147",
+ "name": "MITTEN PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00832147/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "SLOTKIN"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 580421.75,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 97388.5,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 45000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 438033.25,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 355688.15,
+  "contributions_to_candidates_and_committees": 260250.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 224733.6,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 483033.0,
+  "n_committees": 10,
+  "top": [
+   {
+    "committee_id": "C00834226",
+    "name": "SLOTKIN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 438033.0,
+    "n_transactions": 8,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00834226/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001198",
+    "name": "AMERICAN HOTEL AND LODGING ASSOCIATION POLITICAL ACTION COMMITTEE ('HOTELPAC')",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-19",
+    "last_available_at": "2025-02-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00001198/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002089",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-03",
+    "last_available_at": "2025-02-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007880",
+    "name": "AMERICA'S CREDIT UNIONS PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00007880/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029504",
+    "name": "ENGINEERS POLITICAL EDUCATION COMMITTEE (EPEC)/INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2024-05-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
+   },
+   {
+    "committee_id": "C00724781",
+    "name": "STAND UP FOR WORKERS PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-26",
+    "last_available_at": "2024-02-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00724781/?cycle=2024"
+   },
+   {
+    "committee_id": "C00864785",
+    "name": "IN THIS TOGETHER PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00864785/?cycle=2024"
+   },
+   {
+    "committee_id": "C00024521",
+    "name": "AMERICAN ASSOCIATION FOR JUSTICE POLITICAL ACTION COMMITTEE (AAJ PAC)",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-24",
+    "last_available_at": "2025-01-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00024521/?cycle=2024"
+   },
+   {
+    "committee_id": "C00418897",
+    "name": "VOTEVETS",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00418897/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 117500.0,
+  "n_members": 12,
+  "members": [
+   {
+    "bioguide": "A000382",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-14",
+    "last_date": "2024-05-14",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-06-20"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-27",
+    "last_date": "2023-09-26",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "B001303",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-15",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "G000555",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-21",
+    "last_date": "2023-09-25",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-19",
+    "last_date": "2024-03-19",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "K000367",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-09-21",
+    "last_date": "2024-01-19",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "K000384",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-27",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "M001237",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-01",
+    "last_date": "2024-08-01",
+    "first_available_at": "2024-10-31",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-06",
+    "last_date": "2024-06-06",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "S001221",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-15",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "W000802",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-08",
+    "last_date": "2023-09-26",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "S001215",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-15",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

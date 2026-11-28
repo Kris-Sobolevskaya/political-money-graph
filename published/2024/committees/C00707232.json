@@ -1,0 +1,321 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00707232",
+ "name": "BLUE NEVADA PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00707232/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "HORSFORD"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 543178.6,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 136610.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 400637.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5931.6,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 559259.3,
+  "contributions_to_candidates_and_committees": 138494.43,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 12880.88,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 408637.0,
+  "n_committees": 75,
+  "top": [
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007542",
+    "name": "INTERNATIONAL ASSOCIATION OF SHEET METAL, AIR, RAIL AND TRANSPORTATION WORKERS POLITICAL ACTION LEAGUE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-16",
+    "last_available_at": "2024-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009985",
+    "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2026-06-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00009985/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-17",
+    "last_available_at": "2024-04-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-16",
+    "last_available_at": "2024-09-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00089136",
+    "name": "ALTRIA GROUP,  INC. POLITICAL ACTION COMMITTEE (ALTRIAPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-02-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00089136/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00105981",
+    "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-17",
+    "last_available_at": "2024-04-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00105981/?cycle=2024"
+   },
+   {
+    "committee_id": "C00128512",
+    "name": "JPMORGAN CHASE & CO. PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00128512/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 84800.0,
+  "n_members": 16,
+  "members": [
+   {
+    "bioguide": "D000230",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-28",
+    "last_date": "2024-10-10",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "H001081",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-31",
+    "last_date": "2024-10-10",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-04-18"
+   },
+   {
+    "bioguide": "S001223",
+    "amount": 10000.0,
+    "n_transactions": 6,
+    "first_date": "2023-03-28",
+    "last_date": "2024-10-10",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "B001326",
+    "amount": 7500.0,
+    "n_transactions": 5,
+    "first_date": "2023-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "L000590",
+    "amount": 6300.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-25",
+    "last_date": "2024-10-25",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "F000462",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-05",
+    "last_date": "2024-11-05",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "F000481",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-28",
+    "last_date": "2024-09-24",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-29",
+    "last_date": "2024-10-29",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "T000468",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-28",
+    "last_date": "2024-10-28",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "A000380",
+    "amount": 2500.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-28",
+    "last_date": "2023-09-28",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2024-01-25"
+   },
+   {
+    "bioguide": "B001303",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-21",
+    "last_date": "2023-06-21",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2023-07-19"
+   },
+   {
+    "bioguide": "L000602",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-19",
+    "last_date": "2024-04-19",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "M001227",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-23",
+    "last_date": "2023-01-23",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2023-07-19"
+   },
+   {
+    "bioguide": "B000490",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-23",
+    "last_date": "2023-05-23",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2023-07-19"
+   },
+   {
+    "bioguide": "S001201",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-29",
+    "last_date": "2023-12-29",
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-01-25"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

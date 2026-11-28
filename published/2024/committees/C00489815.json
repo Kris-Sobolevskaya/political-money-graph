@@ -1,0 +1,125 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00489815",
+ "name": "NEA ADVOCACY FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "NATIONAL EDUCATION ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 27882448.07,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 27837048.15,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 45399.92,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 29360530.58,
+  "contributions_to_candidates_and_committees": 18820000.0,
+  "independent_expenditures": 373597.96,
+  "cash_on_hand_end": 133932.46,
+  "debts_owed": 31364.38
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 484124.77,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "H001081",
+    "amount": 314727.0,
+    "n_expenditures": 2,
+    "first_available_at": "2023-05-02",
+    "last_available_at": "2023-05-02"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 149992.88,
+    "n_expenditures": 7,
+    "first_available_at": "2024-09-10",
+    "last_available_at": "2024-09-10"
+   },
+   {
+    "bioguide": "A000382",
+    "amount": 8065.81,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-03"
+   },
+   {
+    "bioguide": "M001232",
+    "amount": 3910.33,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-03"
+   },
+   {
+    "bioguide": "R000606",
+    "amount": 3641.39,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27"
+   },
+   {
+    "bioguide": "H000874",
+    "amount": 2140.65,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27"
+   },
+   {
+    "bioguide": "E000301",
+    "amount": 1646.71,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-10-27"
+   }
+  ],
+  "oppose": []
+ }
+}

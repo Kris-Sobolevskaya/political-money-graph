@@ -1,0 +1,67 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00498212",
+ "name": "ALAN LOWENTHAL FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00498212/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "GHLM JOINT FUNDRAISING COMMITTEE"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 10000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-02-07",
+    "last_available_at": "2025-02-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "S001150",
+    "amount": 3000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-21",
+    "last_date": "2024-08-08",
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-08",
+    "last_date": "2024-08-08",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

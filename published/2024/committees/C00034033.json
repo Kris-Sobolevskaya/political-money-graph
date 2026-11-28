@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00034033",
+ "name": "SOUTH CAROLINA REPUBLICAN PARTY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00034033/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "TEAM DUNCAN"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4361045.68,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1220588.85,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 704692.46,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 2435644.37,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 120.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4293400.07,
+  "contributions_to_candidates_and_committees": 7000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 143728.9,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 2878542.0,
+  "n_committees": 22,
+  "top": [
+   {
+    "committee_id": "C00867937",
+    "name": "TRUMP 47 COMMITTEE, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 1697196.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00867937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837518",
+    "name": "NRSC VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 632841.0,
+    "n_transactions": 10,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837518/?cycle=2024"
+   },
+   {
+    "committee_id": "C00833392",
+    "name": "SFA ACTION",
+    "kind": "contribution",
+    "amount": 150000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00833392/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003418",
+    "name": "REPUBLICAN NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 105600.0,
+    "n_transactions": 25,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00003418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00828541",
+    "name": "NEVER SURRENDER, INC.",
+    "kind": "contribution",
+    "amount": 60000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-21",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00828541/?cycle=2024"
+   },
+   {
+    "committee_id": "C00841130",
+    "name": "RESTORE OUR NATION (RON PAC)",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00841130/?cycle=2024"
+   },
+   {
+    "committee_id": "C00842302",
+    "name": "DOUG BURGUM FOR AMERICA, INC.",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00842302/?cycle=2024"
+   },
+   {
+    "committee_id": "C00786657",
+    "name": "FRY FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 44000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-10-13",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00786657/?cycle=2024"
+   },
+   {
+    "committee_id": "C00866426",
+    "name": "SHERI BIGGS FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 26656.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-11-03",
+    "last_available_at": "2025-03-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00866426/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034033",
+    "name": "SOUTH CAROLINA REPUBLICAN PARTY",
+    "kind": "transfer_from_affiliate",
+    "amount": 19323.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00034033/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "M000194",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-03",
+    "last_date": "2024-09-03",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

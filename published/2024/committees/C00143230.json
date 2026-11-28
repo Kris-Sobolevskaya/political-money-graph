@@ -1,0 +1,204 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00143230",
+ "name": "NEW YORK STATE DEMOCRATIC COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00143230/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "DEMOCRATIC GRASSROOTS VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 21462106.8,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 547328.02,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1553155.78,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 13797856.36,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5563766.64,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 21162661.82,
+  "contributions_to_candidates_and_committees": 5000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 1313318.86,
+  "debts_owed": 216388.55
+ },
+ "funded_by_committees": {
+  "total": 15116094.0,
+  "n_committees": 42,
+  "top": [
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 4366870.0,
+    "n_transactions": 26,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3590000.0,
+    "n_transactions": 10,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831164",
+    "name": "NEW YORK MAJORITY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 1425679.0,
+    "n_transactions": 40,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-01-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00831164/?cycle=2024"
+   },
+   {
+    "committee_id": "C00880708",
+    "name": "JOHN AVLON VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 830150.0,
+    "n_transactions": 18,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-11-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00880708/?cycle=2024"
+   },
+   {
+    "committee_id": "C00849216",
+    "name": "JONES VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 730000.0,
+    "n_transactions": 14,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00849216/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837997",
+    "name": "EMPIRE STATE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 471350.0,
+    "n_transactions": 9,
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00837997/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 462577.0,
+    "n_transactions": 25,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00860270",
+    "name": "JOSH RILEY VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 410434.0,
+    "n_transactions": 12,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00860270/?cycle=2024"
+   },
+   {
+    "committee_id": "C00503052",
+    "name": "JEFFRIES FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 375000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00503052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00821546",
+    "name": "PATRIOT PAC FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 327985.0,
+    "n_transactions": 15,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00821546/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 25500.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "E000297",
+    "amount": 8500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-06",
+    "last_date": "2024-03-06",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "M001206",
+    "amount": 8500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-20",
+    "last_date": "2024-03-20",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 8500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-14",
+    "last_date": "2024-03-14",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

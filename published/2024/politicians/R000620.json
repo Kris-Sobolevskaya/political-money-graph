@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "R000620",
  "name": "Luz M. Rivas",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-12",
     "last_date": "2024-06-28",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-07-20",
     "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-18",
     "last_date": "2024-06-27",
+    "first_available_at": "2024-01-17",
+    "last_available_at": "2024-07-20",
     "fec_url": "https://www.fec.gov/data/committee/C00007542/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 2,
     "first_date": "2024-01-05",
     "last_date": "2024-04-10",
+    "first_available_at": "2024-02-15",
+    "last_available_at": "2024-05-13",
     "fec_url": "https://www.fec.gov/data/committee/C00012476/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2024-01-18",
     "last_date": "2024-03-22",
+    "first_available_at": "2024-02-16",
+    "last_available_at": "2024-04-20",
     "fec_url": "https://www.fec.gov/data/committee/C00029447/?cycle=2024"
    },
    {
@@ -127,17 +135,21 @@
     "n_transactions": 5,
     "first_date": "2024-02-27",
     "last_date": "2024-09-12",
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-10-15",
     "fec_url": "https://www.fec.gov/data/committee/C00032995/?cycle=2024"
    },
    {
     "committee_id": "C00188193",
     "name": "WOMEN'S POLITICAL COMMITTEE FEDERAL",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 2,
     "first_date": "2024-02-15",
     "last_date": "2024-04-10",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-10-08",
     "fec_url": "https://www.fec.gov/data/committee/C00188193/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-01",
     "last_date": "2024-03-29",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
     "fec_url": "https://www.fec.gov/data/committee/C00219568/?cycle=2024"
    },
    {
@@ -160,17 +174,21 @@
     "n_transactions": 2,
     "first_date": "2023-12-26",
     "last_date": "2024-03-29",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-04-25",
     "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
    },
    {
     "committee_id": "C00452276",
     "name": "PODER PAC",
     "committee_type": "W",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 2,
     "first_date": "2024-02-15",
     "last_date": "2024-09-27",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-10-19",
     "fec_url": "https://www.fec.gov/data/committee/C00452276/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-07",
     "last_date": "2024-03-21",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-04-19",
     "fec_url": "https://www.fec.gov/data/committee/C00685297/?cycle=2024"
    }
   ]

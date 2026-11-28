@@ -1,0 +1,105 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00624049",
+ "name": "LOFGREN VICTORY FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00624049/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "J",
+   "label": "Joint fundraiser"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 164205.66,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 157461.5,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 6744.16,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 163511.13,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 946.23,
+  "debts_owed": 756.0
+ },
+ "funded_by_committees": {
+  "total": 5070.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00289603",
+    "name": "LOFGREN FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 5070.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00289603/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": -6744.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "H001090",
+    "amount": -1674.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-15",
+    "last_date": "2023-12-15",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "L000397",
+    "amount": -5070.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-15",
+    "last_date": "2023-12-15",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

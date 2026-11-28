@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00105668",
+ "name": "CALIFORNIA DEMOCRATIC PARTY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00105668/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "RUIZ VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 21910575.54,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3058429.49,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2232150.63,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 11425796.28,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5194199.14,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 21695625.56,
+  "contributions_to_candidates_and_committees": 548750.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 2639798.62,
+  "debts_owed": 101760.77
+ },
+ "funded_by_committees": {
+  "total": 12822382.0,
+  "n_committees": 111,
+  "top": [
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 3652590.0,
+    "n_transactions": 24,
+    "first_available_at": "2024-06-27",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3387500.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00850933",
+    "name": "ROLLINS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 626381.0,
+    "n_transactions": 10,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00850933/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 391876.0,
+    "n_transactions": 31,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00842369",
+    "name": "WHITESIDES VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 377323.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00842369/?cycle=2024"
+   },
+   {
+    "committee_id": "C00476523",
+    "name": "KAREN BASS FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 375000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00476523/?cycle=2024"
+   },
+   {
+    "committee_id": "C00723114",
+    "name": "MIKE LEVIN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 334850.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00723114/?cycle=2024"
+   },
+   {
+    "committee_id": "C00842369",
+    "name": "WHITESIDES VICTORY FUND",
+    "kind": "contribution",
+    "amount": 305000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00842369/?cycle=2024"
+   },
+   {
+    "committee_id": "C00876524",
+    "name": "TRAN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 298000.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00876524/?cycle=2024"
+   },
+   {
+    "committee_id": "C00878850",
+    "name": "JESSICA MORSE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 295506.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00878850/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 250.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B001287",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2025-04-29",
+    "last_available_at": "2025-04-29"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

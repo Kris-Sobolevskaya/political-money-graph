@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "R000621",
  "name": "Emily Randall",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 6,
     "first_date": "2024-01-17",
     "last_date": "2024-11-18",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00785899/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2024-07-23",
     "last_date": "2024-09-11",
+    "first_available_at": "2024-08-07",
+    "last_available_at": "2024-10-09",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 2,
     "first_date": "2024-06-14",
     "last_date": "2024-06-14",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
     "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2024-06-21",
     "last_date": "2024-09-24",
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00011114/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 2,
     "first_date": "2024-03-18",
     "last_date": "2024-06-25",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00365270/?cycle=2024"
    },
    {
@@ -138,17 +148,21 @@
     "n_transactions": 2,
     "first_date": "2024-02-26",
     "last_date": "2024-08-27",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
    },
    {
     "committee_id": "C00519413",
     "name": "L PAC",
     "committee_type": "W",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 3,
     "first_date": "2023-12-18",
     "last_date": "2024-09-30",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00519413/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 3,
     "first_date": "2024-04-04",
     "last_date": "2024-09-24",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-10-13",
     "fec_url": "https://www.fec.gov/data/committee/C00547356/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-27",
     "last_date": "2024-03-26",
+    "first_available_at": "2025-02-06",
+    "last_available_at": "2025-02-06",
     "fec_url": "https://www.fec.gov/data/committee/C00550970/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-24",
     "last_date": "2024-02-15",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-03-19",
     "fec_url": "https://www.fec.gov/data/committee/C00753947/?cycle=2024"
    }
   ]

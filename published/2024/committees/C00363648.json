@@ -1,0 +1,231 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00363648",
+ "name": "FIRST STATE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00363648/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "CARPER"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 151300.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 13300.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 138000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 282298.65,
+  "contributions_to_candidates_and_committees": 97500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 20436.45,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 130000.0,
+  "n_committees": 31,
+  "top": [
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-03-15",
+    "last_available_at": "2024-02-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-02-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00279455",
+    "name": "ZENECA INC. POLITICAL ACTION COMMITTEE (AZPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-09-13",
+    "last_available_at": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00279455/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365122",
+    "name": "VISA, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-09",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00365122/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002881",
+    "name": "TRUCKING POLITICAL ACTION COMMITTEE OF THE AMERICAN TRUCKING ASSOCIATIONS INC.",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2025-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00002881/?cycle=2024"
+   },
+   {
+    "committee_id": "C00325332",
+    "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-14",
+    "last_available_at": "2024-09-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00325332/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000901",
+    "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034272",
+    "name": "NATIONAL CHICKEN COUNCIL POLITICAL ACTION COMMITTEE (FKA) NATIONAL BROILER COUNCIL PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-06",
+    "last_available_at": "2023-10-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00034272/?cycle=2024"
+   },
+   {
+    "committee_id": "C00082792",
+    "name": "ELI LILLY AND COMPANY POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-16",
+    "last_available_at": "2023-03-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00082792/?cycle=2024"
+   },
+   {
+    "committee_id": "C00105981",
+    "name": "INVESTMENT COMPANY INSTITUTE POLITICAL ACTION COMMITTEE (ICI PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-23",
+    "last_available_at": "2024-04-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00105981/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 40000.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "B001303",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-22",
+    "last_date": "2023-06-22",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "G000555",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-10",
+    "last_date": "2023-02-10",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-10",
+    "last_date": "2023-09-29",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "K000384",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-27",
+    "last_date": "2023-12-27",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "K000383",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-16",
+    "last_date": "2024-10-16",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

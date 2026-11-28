@@ -1,0 +1,195 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00108613",
+ "name": "INDIANA DEMOCRATIC CONGRESSIONAL VICTORY COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00108613/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 7459519.66,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 970966.02,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 82110.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 4921033.4,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1485410.24,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 7457353.18,
+  "contributions_to_candidates_and_committees": 14671.83,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 286448.89,
+  "debts_owed": 35084.86
+ },
+ "funded_by_committees": {
+  "total": 4893251.0,
+  "n_committees": 18,
+  "top": [
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3543800.0,
+    "n_transactions": 11,
+    "first_available_at": "2023-10-15",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 553150.0,
+    "n_transactions": 13,
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 517235.0,
+    "n_transactions": 34,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00820969",
+    "name": "MRVAN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 130000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00820969/?cycle=2024"
+   },
+   {
+    "committee_id": "C00658476",
+    "name": "DEMOCRATIC GRASSROOTS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 83756.0,
+    "n_transactions": 6,
+    "first_available_at": "2023-02-20",
+    "last_available_at": "2023-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00658476/?cycle=2024"
+   },
+   {
+    "committee_id": "C00019380",
+    "name": "KANSAS DEMOCRATIC PARTY- FEDERAL",
+    "kind": "transfer_from_affiliate",
+    "amount": 12500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-20",
+    "last_available_at": "2025-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00019380/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-16",
+    "last_available_at": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00333534",
+    "name": "CENTERPOINT ENERGY, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00333534/?cycle=2024"
+   },
+   {
+    "committee_id": "C00638320",
+    "name": "DAGA PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-15",
+    "last_available_at": "2025-01-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00638320/?cycle=2024"
+   },
+   {
+    "committee_id": "C00789081",
+    "name": "FRIENDS OF STATE DEMOCRATIC PARTIES",
+    "kind": "transfer_from_affiliate",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-11-16",
+    "last_available_at": "2024-11-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00789081/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2168.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "M001214",
+    "amount": 1750.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-20",
+    "last_date": "2024-03-20",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20"
+   },
+   {
+    "bioguide": "C001072",
+    "amount": 418.0,
+    "n_transactions": 3,
+    "first_date": "2023-07-03",
+    "last_date": "2023-07-07",
+    "first_available_at": "2023-09-19",
+    "last_available_at": "2023-09-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00833103",
+ "name": "VOTERS OF TOMORROW PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00833103/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "2024 VOTER MOBILIZATION FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1141216.23,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 995920.9,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 35250.19,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 110045.14,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1016159.2,
+  "contributions_to_candidates_and_committees": 9290.26,
+  "independent_expenditures": 28000.0,
+  "cash_on_hand_end": 125057.03,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 92854.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00835587",
+    "name": "VOTE SAVE AMERICA",
+    "kind": "contribution",
+    "amount": 57604.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00835587/?cycle=2024"
+   },
+   {
+    "committee_id": "C00887471",
+    "name": "2026 VOTER MOBILIZATION FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 35250.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00887471/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 300.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "F000476",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2025-04-02",
+    "last_available_at": "2025-04-02"
+   },
+   {
+    "bioguide": "L000602",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2025-04-02",
+    "last_available_at": "2025-04-02"
+   },
+   {
+    "bioguide": "O000172",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2025-04-02",
+    "last_available_at": "2025-04-02"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

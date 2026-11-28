@@ -1,0 +1,106 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00763359",
+ "name": "DIRT ROAD DEMOCRATS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00763359/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "GROUNDWORK - DIRT ROAD VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1066304.39,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 385653.48,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 10000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 22752.31,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 647898.6,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1126971.86,
+  "contributions_to_candidates_and_committees": 23520.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 6905.58,
+  "debts_owed": 5479.66
+ },
+ "funded_by_committees": {
+  "total": 792751.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00696153",
+    "name": "JAIME HARRISON FOR US SENATE",
+    "kind": "contribution",
+    "amount": 770000.0,
+    "n_transactions": 10,
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00696153/?cycle=2024"
+   },
+   {
+    "committee_id": "C00881854",
+    "name": "GROUNDWORK-DIRT ROAD VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 22751.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00881854/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3300.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "T000193",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-09",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

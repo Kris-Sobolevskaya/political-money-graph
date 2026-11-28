@@ -1,0 +1,67 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00787135",
+ "name": "LAXALT FOR SENATE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00787135/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "S",
+   "label": "Senate"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "RECLAIM THE SENATE 2022 (RTS 2022)"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 134.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": 134.0,
+    "n_transactions": 17,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3500.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "A000369",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-16",
+    "last_date": "2024-05-16",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

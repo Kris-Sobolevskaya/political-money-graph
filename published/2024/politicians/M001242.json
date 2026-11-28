@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "M001242",
  "name": "Bernie Moreno",
  "chamber": "senate",
@@ -78,11 +78,13 @@
     "committee_id": "C00448696",
     "name": "SENATE CONSERVATIVES FUND",
     "committee_type": "W",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 66210.0,
     "n_transactions": 10,
     "first_date": "2024-03-14",
     "last_date": "2024-05-29",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-06-20",
     "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 1,
     "first_date": "2024-06-24",
     "last_date": "2024-06-24",
+    "first_available_at": "2025-05-08",
+    "last_available_at": "2025-05-08",
     "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 112,
     "first_date": "2024-02-02",
     "last_date": "2024-11-05",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2025-01-24",
     "fec_url": "https://www.fec.gov/data/committee/C00432260/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 75,
     "first_date": "2024-05-29",
     "last_date": "2024-11-03",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 37,
     "first_date": "2024-05-09",
     "last_date": "2024-10-16",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-03",
     "fec_url": "https://www.fec.gov/data/committee/C00332296/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2024-12-11",
     "last_date": "2024-12-11",
+    "first_available_at": "2025-01-27",
+    "last_available_at": "2025-01-27",
     "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-19",
     "last_date": "2024-06-20",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2024-11-25",
     "last_date": "2024-11-25",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00024869/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 2,
     "first_date": "2024-12-12",
     "last_date": "2024-12-12",
+    "first_available_at": "2025-03-28",
+    "last_available_at": "2025-03-28",
     "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2024-08-07",
     "last_date": "2024-12-12",
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2025-01-30",
     "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
    }
   ]

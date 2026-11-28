@@ -1,0 +1,165 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00752287",
+ "name": "CONSERVATIVE AMERICAN REPUBLICAN LEADERSHIP PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00752287/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "JERRY CARL VICTORY COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 122414.79,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 10000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 13500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 98914.79,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 120257.31,
+  "contributions_to_candidates_and_committees": 8500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 4982.99,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 112412.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00753400",
+    "name": "JERRY CARL VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 97581.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00753400/?cycle=2024"
+   },
+   {
+    "committee_id": "C00077305",
+    "name": "ALABAMA POWER CO EMPLOYEES FEDERAL POLITICAL ACTION CMTE (APC EMPLOYEES FEDERAL PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-02-20",
+    "last_available_at": "2023-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00077305/?cycle=2024"
+   },
+   {
+    "committee_id": "C00272724",
+    "name": "MAYNARD NEXSEN PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-18",
+    "last_available_at": "2024-01-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00272724/?cycle=2024"
+   },
+   {
+    "committee_id": "C00303024",
+    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2023-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00303024/?cycle=2024"
+   },
+   {
+    "committee_id": "C00753400",
+    "name": "JERRY CARL VICTORY COMMITTEE",
+    "kind": "contribution",
+    "amount": 1330.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00753400/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00821678",
+    "name": "JERRY CARL CANDIDATE FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 1.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-09",
+    "last_available_at": "2023-03-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00821678/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "E000235",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-28",
+    "last_date": "2023-08-28",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "S000168",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-29",
+    "last_date": "2023-12-29",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

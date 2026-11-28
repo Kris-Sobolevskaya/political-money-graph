@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00878389",
+ "name": "HEAL AMERICA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00878389/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "KENNEDY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 16500.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 14500.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 15300.0,
+  "contributions_to_candidates_and_committees": 12600.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 1200.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 15500.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00878348",
+    "name": "MIKE KENNEDY VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 14500.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00878348/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3000.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "B001321",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-25",
+    "last_date": "2024-10-25",
+    "first_available_at": "2024-12-10",
+    "last_available_at": "2024-12-10"
+   },
+   {
+    "bioguide": "B001323",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-25",
+    "last_date": "2024-10-25",
+    "first_available_at": "2024-12-10",
+    "last_available_at": "2024-12-10"
+   },
+   {
+    "bioguide": "V000135",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-25",
+    "last_date": "2024-10-25",
+    "first_available_at": "2024-12-10",
+    "last_available_at": "2024-12-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

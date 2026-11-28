@@ -1,0 +1,68 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00839449",
+ "name": "WILL JAWANDO FOR MARYLAND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00839449/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "S",
+   "label": "Senate"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 8320.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00482570",
+    "name": "JACKSON LEWIS P.C. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 7800.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-06",
+    "last_available_at": "2023-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00482570/?cycle=2024"
+   },
+   {
+    "committee_id": "C00539866",
+    "name": "ROBIN KELLY FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 520.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00539866/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "A000382",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-06",
+    "last_date": "2024-02-06",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

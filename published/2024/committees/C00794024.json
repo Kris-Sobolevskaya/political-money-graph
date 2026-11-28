@@ -1,0 +1,134 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00794024",
+ "name": "BETTER PATH FORWARD PAC, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00794024/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "HOGAN"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 431666.16,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 69300.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 5000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 357187.71,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 178.45,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 781789.9,
+  "contributions_to_candidates_and_committees": 250000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 16309.97,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 427298.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00869024",
+    "name": "HOGAN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 402308.0,
+    "n_transactions": 13,
+    "first_available_at": "2025-01-29",
+    "last_available_at": "2025-03-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00869024/?cycle=2024"
+   },
+   {
+    "committee_id": "C00718296",
+    "name": "FRIENDS OF MITT JOINT FUNDRAISING COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 19990.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00718296/?cycle=2024"
+   },
+   {
+    "committee_id": "C00166553",
+    "name": "STEPHENS INC. FEDERAL POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00166553/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 15000.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "B001298",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-06",
+    "last_date": "2024-04-06",
+    "first_available_at": "2024-05-02",
+    "last_available_at": "2024-05-02"
+   },
+   {
+    "bioguide": "C001114",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-27",
+    "last_date": "2024-08-27",
+    "first_available_at": "2024-11-25",
+    "last_available_at": "2024-11-25"
+   },
+   {
+    "bioguide": "H001100",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-29",
+    "last_date": "2023-12-29",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

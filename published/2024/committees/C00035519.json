@@ -1,0 +1,106 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00035519",
+ "name": "BIPARTISAN VOLUNTARY PUBLIC AFFAIRS COMMITTEE OF THE PNC FINANCIAL SERVICES GROUP, INC. (PNC PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00035519/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "THE PNC FINANCIAL SERVICES GROUP, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 924575.64,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 919509.64,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5066.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1078698.6,
+  "contributions_to_candidates_and_committees": 828000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 432288.16,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 4500.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "S001213",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-11",
+    "last_date": "2024-04-11",
+    "first_available_at": "2024-05-07",
+    "last_available_at": "2024-05-07"
+   },
+   {
+    "bioguide": "D000634",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-26",
+    "last_date": "2024-02-26",
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-03-19"
+   },
+   {
+    "bioguide": "E000300",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-20",
+    "last_date": "2024-03-20",
+    "first_available_at": "2024-04-17",
+    "last_available_at": "2024-04-17"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

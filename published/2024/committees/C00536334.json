@@ -1,0 +1,88 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00536334",
+ "name": "GCE POLITICAL ACTION COMMITTEE (GCE PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00536334/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "GRAND CANYON EDUCATION, INC"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2123.07,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2123.07,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4500.0,
+  "contributions_to_candidates_and_committees": 4500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 61059.9,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 2500.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "P000609",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-10",
+    "last_date": "2023-05-10",
+    "first_available_at": "2023-07-25",
+    "last_available_at": "2023-07-25"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

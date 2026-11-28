@@ -1,0 +1,114 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00740126",
+ "name": "UNITEDEMOCRATS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00740126/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "VOTER PROTECTION PROJECT"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 696105.77,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 617521.5,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 10676.18,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 67908.09,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 707446.71,
+  "contributions_to_candidates_and_committees": 24500.0,
+  "independent_expenditures": 52880.53,
+  "cash_on_hand_end": 88324.38,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 10676.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00769844",
+    "name": "STOP SENATE REPUBLICANS PAC",
+    "kind": "transfer_from_affiliate",
+    "amount": 10676.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-01",
+    "last_available_at": "2023-05-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00769844/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3500.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "C001091",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-27",
+    "last_date": "2023-04-27",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "D000629",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-18",
+    "last_date": "2023-04-18",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "E000299",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-28",
+    "last_date": "2023-06-28",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

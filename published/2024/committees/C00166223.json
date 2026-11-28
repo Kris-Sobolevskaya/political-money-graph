@@ -1,0 +1,169 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00166223",
+ "name": "ASSOCIATION OF PROGRESSIVE RENTAL ORGANIZATIONS POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00166223/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "ASSOCIATION OF PROGRESSIVE RENTAL ORGANIZATIONS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 48286.95,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 48150.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 136.95,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 29230.66,
+  "contributions_to_candidates_and_committees": 27000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 49878.05,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 20500.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "H001072",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-27",
+    "last_date": "2024-09-25",
+    "first_available_at": "2023-05-09",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "B001282",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-17",
+    "last_date": "2024-09-24",
+    "first_available_at": "2023-11-07",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "M001137",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-17",
+    "last_date": "2023-10-17",
+    "first_available_at": "2023-11-07",
+    "last_available_at": "2023-11-07"
+   },
+   {
+    "bioguide": "C001114",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "D000032",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-24",
+    "last_date": "2024-09-24",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "D000594",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-24",
+    "last_date": "2024-09-24",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "L000583",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-31",
+    "last_date": "2024-01-31",
+    "first_available_at": "2024-02-01",
+    "last_available_at": "2024-02-01"
+   },
+   {
+    "bioguide": "M001204",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-24",
+    "last_date": "2024-09-24",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "S000344",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-20",
+    "last_date": "2023-01-20",
+    "first_available_at": "2023-02-08",
+    "last_available_at": "2023-02-08"
+   },
+   {
+    "bioguide": "W000812",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-20",
+    "last_date": "2024-05-20",
+    "first_available_at": "2024-06-07",
+    "last_available_at": "2024-06-07"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

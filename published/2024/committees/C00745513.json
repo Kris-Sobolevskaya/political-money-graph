@@ -1,0 +1,133 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00745513",
+ "name": "WEST VIRGINIANS FOR COAL",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00745513/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 41427.65,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 31427.65,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 10000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 42254.2,
+  "contributions_to_candidates_and_committees": 8600.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 1011.31,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 10000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00167668",
+    "name": "ARCH RESOURCES INC. POLITICAL ACTION COMMITTEE (ARCHPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-24",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00167668/?cycle=2024"
+   },
+   {
+    "committee_id": "C00330233",
+    "name": "ALLIANCE COAL, LLC PAC",
+    "kind": "contribution",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-03-04",
+    "last_available_at": "2024-09-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00330233/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 8600.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "J000312",
+    "amount": 7000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-27",
+    "last_date": "2023-11-01",
+    "first_available_at": "2024-12-20",
+    "last_available_at": "2024-12-20"
+   },
+   {
+    "bioguide": "M001205",
+    "amount": 800.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-22",
+    "last_date": "2024-03-14",
+    "first_available_at": "2024-12-20",
+    "last_available_at": "2024-12-20"
+   },
+   {
+    "bioguide": "M001235",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2024-12-20",
+    "last_available_at": "2024-12-20"
+   },
+   {
+    "bioguide": "C001126",
+    "amount": 300.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-14",
+    "last_date": "2024-03-14",
+    "first_available_at": "2024-12-20",
+    "last_available_at": "2024-12-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

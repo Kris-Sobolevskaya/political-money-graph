@@ -1,0 +1,169 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00358812",
+ "name": "AMERICAN COLLEGE OF NURSE-MIDWIVES MIDWIVES-PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00358812/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "AMERICAN COLLEGE OF NURSE-MIDWIVES"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 23553.14,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 23553.14,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 109340.12,
+  "contributions_to_candidates_and_committees": 39500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 234823.69,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 32000.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "H001046",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-02",
+    "last_date": "2024-08-02",
+    "first_available_at": "2024-09-12",
+    "last_available_at": "2024-09-12"
+   },
+   {
+    "bioguide": "J000294",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-01",
+    "last_date": "2024-07-01",
+    "first_available_at": "2025-01-21",
+    "last_available_at": "2025-01-21"
+   },
+   {
+    "bioguide": "U000040",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-02",
+    "last_date": "2024-08-02",
+    "first_available_at": "2024-09-12",
+    "last_available_at": "2024-09-12"
+   },
+   {
+    "bioguide": "S001145",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2024-01-05",
+    "last_date": "2024-07-01",
+    "first_available_at": "2024-02-13",
+    "last_available_at": "2025-01-21"
+   },
+   {
+    "bioguide": "B001278",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-15",
+    "last_date": "2024-02-15",
+    "first_available_at": "2024-03-11",
+    "last_available_at": "2024-03-11"
+   },
+   {
+    "bioguide": "C001066",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-14",
+    "last_date": "2023-08-14",
+    "first_available_at": "2023-09-20",
+    "last_available_at": "2023-09-20"
+   },
+   {
+    "bioguide": "K000399",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-01",
+    "last_date": "2024-06-01",
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-07-17"
+   },
+   {
+    "bioguide": "M000312",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-22",
+    "last_date": "2024-01-22",
+    "first_available_at": "2024-02-13",
+    "last_available_at": "2024-02-13"
+   },
+   {
+    "bioguide": "S001172",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-22",
+    "last_date": "2024-01-22",
+    "first_available_at": "2024-02-13",
+    "last_available_at": "2024-02-13"
+   },
+   {
+    "bioguide": "J000302",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-01",
+    "last_date": "2024-06-01",
+    "first_available_at": "2024-07-17",
+    "last_available_at": "2024-07-17"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

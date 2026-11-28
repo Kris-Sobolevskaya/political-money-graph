@@ -1,0 +1,183 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00687020",
+ "name": "STRENGTHENING THE AMERICAN REPUBLIC (STAR) PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00687020/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "RUTHERFORD VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 93446.53,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 13499.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 32000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 47947.53,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 80002.0,
+  "contributions_to_candidates_and_committees": 22000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 13978.14,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 79946.0,
+  "n_committees": 7,
+  "top": [
+   {
+    "committee_id": "C00741413",
+    "name": "RUTHERFORD VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 47946.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-01-10",
+    "last_available_at": "2024-08-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00741413/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2025-03-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00088591",
+    "name": "EMPLOYEES OF NORTHROP GRUMMAN CORPORATION PAC",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00088591/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075341",
+    "name": "MOTOROLA SOLUTIONS, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00075341/?cycle=2024"
+   },
+   {
+    "committee_id": "C00303024",
+    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2023-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00303024/?cycle=2024"
+   },
+   {
+    "committee_id": "C00215285",
+    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00215285/?cycle=2024"
+   },
+   {
+    "committee_id": "C00165159",
+    "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00165159/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 12500.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "C001133",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-16",
+    "last_date": "2024-10-16",
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "C000059",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-01",
+    "last_date": "2024-10-01",
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-10-21"
+   },
+   {
+    "bioguide": "C001053",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-18",
+    "last_date": "2024-06-18",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   },
+   {
+    "bioguide": "J000311",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-31",
+    "last_date": "2024-05-31",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-07-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

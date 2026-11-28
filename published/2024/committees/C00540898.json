@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00540898",
+ "name": "TEA PARTY PATRIOTS CITIZENS FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00540898/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2018450.5,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 729640.79,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1283332.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5477.71,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1991238.11,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 615578.62,
+  "cash_on_hand_end": 52464.01,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1483302.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00571588",
+    "name": "RESTORATION OF AMERICA PAC",
+    "kind": "contribution",
+    "amount": 1483332.0,
+    "n_transactions": 6,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00571588/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": -30.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 4413.11,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "P000605",
+    "amount": 4413.11,
+    "n_expenditures": 1,
+    "first_available_at": "2024-11-04",
+    "last_available_at": "2024-11-04"
+   }
+  ],
+  "oppose": []
+ }
+}

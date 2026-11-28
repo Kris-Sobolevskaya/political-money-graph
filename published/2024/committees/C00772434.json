@@ -1,0 +1,249 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00772434",
+ "name": "PAC FOR AMERICA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00772434/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "PAC FOR AMERICA 2"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 291255.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 62750.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 228505.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 238076.91,
+  "contributions_to_candidates_and_committees": 123000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 151655.74,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 227670.0,
+  "n_committees": 49,
+  "top": [
+   {
+    "committee_id": "C00012245",
+    "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
+   },
+   {
+    "committee_id": "C00034157",
+    "name": "AFLAC POLITICAL ACTION COMMITTEE (AFLAC PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00034157/?cycle=2024"
+   },
+   {
+    "committee_id": "C00083832",
+    "name": "IDA-PAC POLITICAL ACTION COMMITTEE (IDACORP, INC. EMPLOYEE PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-10",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00083832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00104802",
+    "name": "DELTA AIR LINES PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00104802/?cycle=2024"
+   },
+   {
+    "committee_id": "C00142711",
+    "name": "THE BOEING COMPANY PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-11-07",
+    "last_available_at": "2024-09-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00142711/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144774",
+    "name": "SOUTHERN COMPANY EMPLOYEES PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00144774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00194746",
+    "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-26",
+    "last_available_at": "2024-07-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00194746/?cycle=2024"
+   },
+   {
+    "committee_id": "C00196725",
+    "name": "HEWLETT PACKARD ENTERPRISE COMPANY PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00196725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00215285",
+    "name": "GENERAL ATOMICS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-16",
+    "last_available_at": "2024-07-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00215285/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 56000.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "F000463",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-29",
+    "last_date": "2024-09-19",
+    "first_available_at": "2024-06-10",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-25",
+    "last_date": "2024-07-01",
+    "first_available_at": "2024-06-10",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "R000618",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-12-20",
+    "last_date": "2024-12-20",
+    "first_available_at": "2025-04-22",
+    "last_available_at": "2025-04-22"
+   },
+   {
+    "bioguide": "S001148",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-29",
+    "last_date": "2024-04-01",
+    "first_available_at": "2024-06-10",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "B001243",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-06",
+    "last_date": "2023-04-06",
+    "first_available_at": "2024-06-10",
+    "last_available_at": "2024-06-10"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-06",
+    "last_date": "2023-04-06",
+    "first_available_at": "2024-06-10",
+    "last_available_at": "2024-06-10"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-19",
+    "last_date": "2024-09-19",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-09",
+    "last_date": "2024-07-09",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

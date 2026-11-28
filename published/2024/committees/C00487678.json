@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00487678",
+ "name": "HOUSE REPUBLICAN CAMPAIGN COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00487678/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "X",
+   "label": "Party - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 188425.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 137425.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 51000.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 200626.0,
+  "contributions_to_candidates_and_committees": 32500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 7531.37,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 200575.0,
+  "n_committees": 35,
+  "top": [
+   {
+    "committee_id": "C00380873",
+    "name": "SEVENTH CONGRESSIONAL DISTRICT REPUBLICAN PARTY OF MINNESOTA",
+    "kind": "transfer_from_affiliate",
+    "amount": 26000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-14",
+    "last_available_at": "2025-04-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00380873/?cycle=2024"
+   },
+   {
+    "committee_id": "C00545749",
+    "name": "EMMER FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00545749/?cycle=2024"
+   },
+   {
+    "committee_id": "C00495846",
+    "name": "ANN WAGNER FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-25",
+    "last_available_at": "2024-07-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00495846/?cycle=2024"
+   },
+   {
+    "committee_id": "C00235739",
+    "name": "BNSF RAILWAY COMPANY RAILPAC (BNSF RAILPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-11-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00235739/?cycle=2024"
+   },
+   {
+    "committee_id": "C00807743",
+    "name": "FINSTAD FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-15",
+    "last_available_at": "2025-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00807743/?cycle=2024"
+   },
+   {
+    "committee_id": "C00085316",
+    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 9500.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00085316/?cycle=2024"
+   },
+   {
+    "committee_id": "C00243659",
+    "name": "HY-VEE INC EMPLOYEES' POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 8000.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-11-09",
+    "last_available_at": "2025-02-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00243659/?cycle=2024"
+   },
+   {
+    "committee_id": "C00274431",
+    "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+    "kind": "contribution",
+    "amount": 8000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00274431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00197103",
+    "name": "AUTOMOBILE CLUB OF MICHIGAN POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 6750.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-01-26",
+    "last_available_at": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00197103/?cycle=2024"
+   },
+   {
+    "committee_id": "C00016683",
+    "name": "PFIZER INC. PAC",
+    "kind": "contribution",
+    "amount": 6000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-11-14",
+    "last_available_at": "2025-02-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00016683/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2500.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "F000475",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-12",
+    "last_date": "2024-12-12",
+    "first_available_at": "2025-02-23",
+    "last_available_at": "2025-02-23"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

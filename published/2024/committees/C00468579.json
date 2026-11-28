@@ -1,0 +1,98 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00468579",
+ "name": "WALORSKI FOR CONGRESS INC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00468579/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "TAKE BACK THE HOUSE 2020"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": -9500.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00040923",
+    "name": "METLIFE INC. EMPLOYEES' POLITICAL PARTICIPATION FUND A",
+    "kind": "contribution",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-17",
+    "last_available_at": "2023-03-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00040923/?cycle=2024"
+   },
+   {
+    "committee_id": "C00432252",
+    "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-07",
+    "last_available_at": "2023-04-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00432252/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010421",
+    "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
+    "kind": "contribution",
+    "amount": -2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": -2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-02-17",
+    "last_available_at": "2023-02-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00283135",
+    "name": "NATIONAL ASSOCIATION OF BENEFITS AND INSURANCE PROFESSIONALS PAC (NABIP PAC)",
+    "kind": "contribution",
+    "amount": -2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-18",
+    "last_available_at": "2023-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00283135/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "Y000067",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-20",
+    "last_date": "2023-01-20",
+    "first_available_at": "2023-04-13",
+    "last_available_at": "2023-04-13"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00508440",
+ "name": "HUMAN RIGHTS CAMPAIGN EQUALITY VOTES PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00508440/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2070138.25,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1802832.52,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 225000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 42305.73,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 2035648.79,
+  "contributions_to_candidates_and_committees": 50000.0,
+  "independent_expenditures": 1437320.66,
+  "cash_on_hand_end": 131623.03,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 225000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00235853",
+    "name": "HUMAN RIGHTS CAMPAIGN PAC",
+    "kind": "contribution",
+    "amount": 225000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00235853/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 3074.4,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "G000574",
+    "amount": 2694.42,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "S001223",
+    "amount": 125.77,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25"
+   },
+   {
+    "bioguide": "W000830",
+    "amount": 121.74,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "C001119",
+    "amount": 57.39,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26"
+   },
+   {
+    "bioguide": "M001241",
+    "amount": 23.35,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26"
+   },
+   {
+    "bioguide": "T000491",
+    "amount": 23.35,
+    "n_expenditures": 1,
+    "first_available_at": "2024-09-26",
+    "last_available_at": "2024-09-26"
+   },
+   {
+    "bioguide": "J000310",
+    "amount": 15.2,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-16",
+    "last_available_at": "2024-08-16"
+   },
+   {
+    "bioguide": "W000788",
+    "amount": 13.18,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25"
+   }
+  ],
+  "oppose": []
+ }
+}

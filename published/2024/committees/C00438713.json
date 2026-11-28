@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00438713",
+ "name": "FRIENDS OF MARK WARNER",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00438713/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "S",
+   "label": "Senate"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "ONE VIRGINIA FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 1910932.0,
+  "n_committees": 242,
+  "top": [
+   {
+    "committee_id": "C00775841",
+    "name": "ONE VIRGINIA FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 1165132.0,
+    "n_transactions": 13,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2025-05-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00775841/?cycle=2024"
+   },
+   {
+    "committee_id": "C00847491",
+    "name": "BENNET WARNER VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 17900.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00847491/?cycle=2024"
+   },
+   {
+    "committee_id": "C00247403",
+    "name": "NORPAC",
+    "kind": "contribution",
+    "amount": 15700.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-03-05",
+    "last_available_at": "2025-01-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
+   },
+   {
+    "committee_id": "C00477299",
+    "name": "VMWARE LLC POLITICAL ACTION COMMITTEE (VMWARE PAC)",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-08-09",
+    "last_available_at": "2024-04-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00477299/?cycle=2024"
+   },
+   {
+    "committee_id": "C00171330",
+    "name": "HOLLAND & KNIGHT COMMITTEE FOR EFFECTIVE GOVERNMENT",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00171330/?cycle=2024"
+   },
+   {
+    "committee_id": "C00348607",
+    "name": "IMPACT",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00348607/?cycle=2024"
+   },
+   {
+    "committee_id": "C00479246",
+    "name": "BLACKROCK FUNDS SERVICES GROUP LLC POLITICAL ACTION COMMITTEE (BLACKROCK PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-04-17",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00479246/?cycle=2024"
+   },
+   {
+    "committee_id": "C00633354",
+    "name": "STRUCTURED FINANCE COALITION, INC. POLITICAL ACTION COMMITTEE (STRUCTURED FINANCE PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-06-07",
+    "last_available_at": "2024-08-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00633354/?cycle=2024"
+   },
+   {
+    "committee_id": "C00330647",
+    "name": "ECHOSTAR CORPORATION AND DISH NETWORK CORPORATION PAC (ECHOSTAR DISH NETWORK PAC)",
+    "kind": "contribution",
+    "amount": 8600.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-17",
+    "last_available_at": "2023-11-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00330647/?cycle=2024"
+   },
+   {
+    "committee_id": "C00525055",
+    "name": "TRANSCANADA USA SERVICES, INC. PAC (TC PAC)",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2025-01-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00525055/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "M001169",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-29",
+    "last_date": "2023-06-29",
+    "first_available_at": "2025-04-15",
+    "last_available_at": "2025-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

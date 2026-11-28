@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00728238",
+ "name": "LAUREN BOEBERT FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00728238/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "TEAM BOEBERT JOINT FUNDRAISING COMMITTEE"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 593852.0,
+  "n_committees": 111,
+  "top": [
+   {
+    "committee_id": "C00831925",
+    "name": "PROTECT THE HOUSE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 159600.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-06-09",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00831925/?cycle=2024"
+   },
+   {
+    "committee_id": "C00764803",
+    "name": "TEAM BOEBERT JOINT FUNDRAISING COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 125524.0,
+    "n_transactions": 11,
+    "first_available_at": "2023-10-14",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00764803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00764803",
+    "name": "TEAM BOEBERT JOINT FUNDRAISING COMMITTEE",
+    "kind": "contribution",
+    "amount": 38657.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00764803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00552851",
+    "name": "FREEDOM CAUCUS FUND",
+    "kind": "contribution",
+    "amount": 24590.0,
+    "n_transactions": 11,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00552851/?cycle=2024"
+   },
+   {
+    "committee_id": "C00824748",
+    "name": "BOEBERT FREEDOM FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 18091.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-30",
+    "last_available_at": "2025-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00824748/?cycle=2024"
+   },
+   {
+    "committee_id": "C00428052",
+    "name": "MAJORITY COMMITTEE PAC--MC PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00467431",
+    "name": "THE EYE OF THE TIGER POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-08-25",
+    "last_available_at": "2023-08-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00467431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540146",
+    "name": "FIRST IN FREEDOM PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00540146/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592089",
+    "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-09-01",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00592089/?cycle=2024"
+   },
+   {
+    "committee_id": "C00749481",
+    "name": "RAPTOR PAC",
+    "kind": "contribution",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00749481/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B001309",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-13",
+    "last_date": "2023-02-13",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

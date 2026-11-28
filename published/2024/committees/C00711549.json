@@ -1,0 +1,103 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00711549",
+ "name": "HONOR BOUND PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00711549/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "DEMOCRATIC MAJORITY ACTION (DMA PAC)"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 458815.13,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 16088.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 442727.13,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1452998.03,
+  "contributions_to_candidates_and_committees": 1003125.56,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 279107.95,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 12900.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "A000382",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-10",
+    "last_date": "2024-04-10",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "G000604",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-13",
+    "last_date": "2024-08-13",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 2900.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-02",
+    "last_date": "2023-03-02",
+    "first_available_at": "2024-02-03",
+    "last_available_at": "2024-02-03"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

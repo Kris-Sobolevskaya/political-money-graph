@@ -1,0 +1,130 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00806604",
+ "name": "GARVERUSA PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00806604/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 94042.59,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 94042.59,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 91921.41,
+  "contributions_to_candidates_and_committees": 21055.47,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 2767.38,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 19999.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "C001053",
+    "amount": 8500.0,
+    "n_transactions": 4,
+    "first_date": "2023-08-01",
+    "last_date": "2024-06-12",
+    "first_available_at": "2023-09-20",
+    "last_available_at": "2024-07-23"
+   },
+   {
+    "bioguide": "L000491",
+    "amount": 4999.0,
+    "n_transactions": 2,
+    "first_date": "2024-11-04",
+    "last_date": "2024-11-04",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "W000821",
+    "amount": 3500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-14",
+    "last_date": "2024-06-14",
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-07-23"
+   },
+   {
+    "bioguide": "G000591",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-04-04",
+    "last_date": "2023-04-04",
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2023-05-19"
+   },
+   {
+    "bioguide": "S001228",
+    "amount": 500.0,
+    "n_transactions": 3,
+    "first_date": "2024-06-06",
+    "last_date": "2024-07-10",
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-08-15"
+   },
+   {
+    "bioguide": "C001051",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-18",
+    "last_date": "2023-10-25",
+    "first_available_at": "2023-09-20",
+    "last_available_at": "2023-11-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

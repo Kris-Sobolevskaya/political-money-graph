@@ -1,0 +1,83 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00196915",
+ "name": "CONGRESSMAN BART GORDON COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00196915/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 4500.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "B001296",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-21",
+    "last_date": "2024-04-21",
+    "first_available_at": "2024-07-14",
+    "last_available_at": "2024-07-14"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-14",
+    "last_date": "2024-05-14",
+    "first_available_at": "2024-07-14",
+    "last_available_at": "2024-07-14"
+   },
+   {
+    "bioguide": "K000384",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "N000015",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-12",
+    "last_date": "2024-09-12",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "T000460",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-30",
+    "last_date": "2023-01-30",
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2023-04-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

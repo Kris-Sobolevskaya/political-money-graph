@@ -1,0 +1,152 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00870204",
+ "name": "CENTRAL COAST VALUES PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00870204/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 195694.5,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8694.5,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 17000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 170000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 195638.69,
+  "contributions_to_candidates_and_committees": 17600.0,
+  "independent_expenditures": 174835.64,
+  "cash_on_hand_end": 55.81,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 22000.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00866640",
+    "name": "RESOLUTE COURAGE PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00866640/?cycle=2024"
+   },
+   {
+    "committee_id": "C00550970",
+    "name": "EQUALITY PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-06",
+    "last_available_at": "2025-02-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00550970/?cycle=2024"
+   },
+   {
+    "committee_id": "C00870212",
+    "name": "DELAWARE EQUALITY PROJECT PAC",
+    "kind": "contribution",
+    "amount": 4500.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00870212/?cycle=2024"
+   },
+   {
+    "committee_id": "C00753327",
+    "name": "MORE PERFECT UNION PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00753327/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 8100.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "L000397",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-13",
+    "last_date": "2024-09-13",
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-13"
+   },
+   {
+    "bioguide": "R000621",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-30",
+    "last_date": "2024-06-30",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "B001318",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-30",
+    "last_date": "2024-06-30",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 174835.64,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "L000397",
+    "amount": 174835.64,
+    "n_expenditures": 5,
+    "first_available_at": "2024-03-01",
+    "last_available_at": "2024-03-02"
+   }
+  ],
+  "oppose": []
+ }
+}

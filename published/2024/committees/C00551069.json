@@ -1,0 +1,127 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00551069",
+ "name": "WASHINGTON FOREST PROTECTION ASSOCIATION FEDERAL POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00551069/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "WASHINGTON FOREST PROTECTION ASSOCIATION FEDERAL POLITICAL ACTION COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4080.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1080.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 3000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 7300.0,
+  "contributions_to_candidates_and_committees": 7300.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 8727.16,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 3000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00402321",
+    "name": "GREEN DIAMOND RESOURCE COMPANY POLITICAL ACTION COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-01-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00402321/?cycle=2024"
+   },
+   {
+    "committee_id": "C00402321",
+    "name": "GREEN DIAMOND RESOURCE COMPANY POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": -3000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-17",
+    "last_available_at": "2025-01-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00402321/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "D000617",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-07",
+    "last_date": "2023-09-07",
+    "first_available_at": "2023-10-05",
+    "last_available_at": "2023-10-05"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 500.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-08",
+    "last_date": "2024-10-01",
+    "first_available_at": "2024-07-11",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "S001159",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-06",
+    "last_date": "2024-03-06",
+    "first_available_at": "2024-04-03",
+    "last_available_at": "2024-04-03"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

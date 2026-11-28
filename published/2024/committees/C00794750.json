@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00794750",
+ "name": "SUNNOVA ENERGY CORPORATION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00794750/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "SUNNOVA ENERGY CORPORATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 23614.66,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 23000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 614.66,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 37567.07,
+  "contributions_to_candidates_and_committees": 28500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 278.46,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 11000.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "C001066",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-14",
+    "last_date": "2024-06-14",
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12"
+   },
+   {
+    "bioguide": "F000468",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-10",
+    "last_date": "2024-05-15",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2024-05-30"
+   },
+   {
+    "bioguide": "C001114",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-21",
+    "last_date": "2024-02-21",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-23",
+    "last_date": "2024-02-23",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "J000294",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-01",
+    "last_date": "2024-11-01",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "G000597",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-30",
+    "last_date": "2024-10-30",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "P000610",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-19",
+    "last_date": "2023-07-19",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "M001241",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-15",
+    "last_date": "2024-06-26",
+    "first_available_at": "2024-05-30",
+    "last_available_at": "2024-07-12"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

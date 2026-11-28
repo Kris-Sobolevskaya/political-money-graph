@@ -1,0 +1,47 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00570960",
+ "name": "AFS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00570960/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000622",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-06",
+    "last_date": "2023-06-06",
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

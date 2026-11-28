@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "L000597",
  "name": "Laurel M. Lee",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 4,
     "first_date": "2023-03-06",
     "last_date": "2024-09-11",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00010421/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2024-07-15",
     "last_date": "2024-09-27",
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-10-14",
     "fec_url": "https://www.fec.gov/data/committee/C00012245/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 3,
     "first_date": "2024-04-23",
     "last_date": "2024-09-20",
+    "first_available_at": "2024-05-14",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2024-05-29",
     "last_date": "2024-10-22",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00040998/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 4,
     "first_date": "2023-07-24",
     "last_date": "2024-06-12",
+    "first_available_at": "2023-08-18",
+    "last_available_at": "2024-07-19",
     "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2023-05-18",
     "last_date": "2024-03-04",
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-04-19",
     "fec_url": "https://www.fec.gov/data/committee/C00327189/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 4,
     "first_date": "2023-03-21",
     "last_date": "2024-05-06",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-06-20",
     "fec_url": "https://www.fec.gov/data/committee/C00400705/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2023-08-23",
     "last_date": "2023-08-23",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23",
     "fec_url": "https://www.fec.gov/data/committee/C00409516/?cycle=2024"
    },
    {
@@ -171,17 +187,21 @@
     "n_transactions": 2,
     "first_date": "2023-05-25",
     "last_date": "2023-05-26",
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2023-06-20",
     "fec_url": "https://www.fec.gov/data/committee/C00428052/?cycle=2024"
    },
    {
     "committee_id": "C00433060",
     "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 2,
     "first_date": "2024-06-17",
     "last_date": "2024-06-17",
+    "first_available_at": "2024-07-16",
+    "last_available_at": "2024-07-16",
     "fec_url": "https://www.fec.gov/data/committee/C00433060/?cycle=2024"
    }
   ]

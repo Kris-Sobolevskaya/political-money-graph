@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00722025",
+ "name": "SEAL PAC USA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00722025/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 411830.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 409330.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 402626.7,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 155750.0,
+  "cash_on_hand_end": 12209.53,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 2400.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00695254",
+    "name": "BALLARD SPAHR LLP PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00695254/?cycle=2024"
+   },
+   {
+    "committee_id": "C00694323",
+    "name": "WINRED",
+    "kind": "contribution",
+    "amount": -100.0,
+    "n_transactions": 11,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00694323/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 55750.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "V000135",
+    "amount": 55750.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-24"
+   }
+  ],
+  "oppose": []
+ }
+}

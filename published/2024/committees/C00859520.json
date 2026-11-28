@@ -1,0 +1,163 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00859520",
+ "name": "TRANSMISSION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00859520/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 27600.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 6600.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 16000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 12064.98,
+  "contributions_to_candidates_and_committees": 10000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 15535.02,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 21000.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00064774",
+    "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-09",
+    "last_available_at": "2024-02-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00064774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00324483",
+    "name": "BERKSHIRE HATHAWAY ENERGY COMPANY PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-04-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00324483/?cycle=2024"
+   },
+   {
+    "committee_id": "C00437244",
+    "name": "INVENERGY LLC PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00437244/?cycle=2024"
+   },
+   {
+    "committee_id": "C00577155",
+    "name": "APEX CLEAN ENERGY INC PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2024-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00577155/?cycle=2024"
+   },
+   {
+    "committee_id": "C00452755",
+    "name": "EDP RENEWABLES NORTH AMERICA LLC PAC (AKA EDPR NA PAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00452755/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 8500.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "G000597",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-16",
+    "last_date": "2024-05-16",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-06-20"
+   },
+   {
+    "bioguide": "L000585",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-05",
+    "last_date": "2024-11-05",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "M001215",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-25",
+    "last_date": "2024-06-25",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "C001114",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-13",
+    "last_date": "2024-03-13",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

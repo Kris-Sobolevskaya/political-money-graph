@@ -1,0 +1,178 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00567263",
+ "name": "GERDAU AMERISTEEL US INC. (GERDAU PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00567263/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "GERDAU AMERISTEEL US INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 12195.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 12195.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 13500.0,
+  "contributions_to_candidates_and_committees": 13500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 101880.61,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 13500.0,
+  "n_members": 11,
+  "members": [
+   {
+    "bioguide": "M001215",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-08",
+    "last_date": "2024-09-18",
+    "first_available_at": "2023-03-15",
+    "last_available_at": "2024-10-07"
+   },
+   {
+    "bioguide": "S001185",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-11",
+    "last_date": "2024-06-27",
+    "first_available_at": "2024-01-08",
+    "last_available_at": "2024-07-09"
+   },
+   {
+    "bioguide": "B001243",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-17",
+    "last_date": "2024-04-17",
+    "first_available_at": "2024-05-14",
+    "last_available_at": "2024-05-14"
+   },
+   {
+    "bioguide": "C001087",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-22",
+    "last_date": "2024-05-22",
+    "first_available_at": "2024-06-05",
+    "last_available_at": "2024-06-05"
+   },
+   {
+    "bioguide": "G000546",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-26",
+    "last_date": "2023-07-26",
+    "first_available_at": "2023-08-17",
+    "last_available_at": "2023-08-17"
+   },
+   {
+    "bioguide": "K000392",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-11",
+    "last_date": "2023-12-11",
+    "first_available_at": "2024-01-08",
+    "last_available_at": "2024-01-08"
+   },
+   {
+    "bioguide": "L000583",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-13",
+    "last_date": "2023-06-13",
+    "first_available_at": "2023-07-17",
+    "last_available_at": "2023-07-17"
+   },
+   {
+    "bioguide": "M001214",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-14",
+    "last_date": "2023-06-14",
+    "first_available_at": "2023-07-17",
+    "last_available_at": "2023-07-17"
+   },
+   {
+    "bioguide": "M001227",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-20",
+    "last_date": "2023-06-20",
+    "first_available_at": "2023-07-17",
+    "last_available_at": "2023-07-17"
+   },
+   {
+    "bioguide": "S001195",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-31",
+    "last_date": "2024-07-31",
+    "first_available_at": "2024-08-12",
+    "last_available_at": "2024-08-12"
+   },
+   {
+    "bioguide": "W000798",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-17",
+    "last_date": "2023-05-17",
+    "first_available_at": "2023-06-05",
+    "last_available_at": "2023-06-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

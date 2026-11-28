@@ -1,0 +1,187 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00335570",
+ "name": "ACADIAN AMBULANCE  SERVICE EMPLOYEE FEDERAL POLITICAL ACTION COMMITTEE, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00335570/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "ACADIAN AMBULANCE SERVICE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 71491.33,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 71491.33,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 59747.42,
+  "contributions_to_candidates_and_committees": 54750.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 18697.13,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 15750.0,
+  "n_members": 12,
+  "members": [
+   {
+    "bioguide": "S001217",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-21",
+    "last_date": "2024-02-21",
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-03-19"
+   },
+   {
+    "bioguide": "C001125",
+    "amount": 2500.0,
+    "n_transactions": 2,
+    "first_date": "2024-07-17",
+    "last_date": "2024-10-03",
+    "first_available_at": "2024-08-12",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "B001295",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-30",
+    "last_date": "2024-08-19",
+    "first_available_at": "2023-12-19",
+    "last_available_at": "2024-09-19"
+   },
+   {
+    "bioguide": "F000110",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-07",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-10-07"
+   },
+   {
+    "bioguide": "B001299",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-02",
+    "last_date": "2023-03-02",
+    "first_available_at": "2023-04-11",
+    "last_available_at": "2023-04-11"
+   },
+   {
+    "bioguide": "B001315",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-31",
+    "last_date": "2024-05-31",
+    "first_available_at": "2024-06-07",
+    "last_available_at": "2024-06-07"
+   },
+   {
+    "bioguide": "E000235",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-28",
+    "last_date": "2023-08-28",
+    "first_available_at": "2023-09-19",
+    "last_available_at": "2023-09-19"
+   },
+   {
+    "bioguide": "H001046",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-24",
+    "last_date": "2023-03-24",
+    "first_available_at": "2023-04-11",
+    "last_available_at": "2023-04-11"
+   },
+   {
+    "bioguide": "V000131",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-16",
+    "last_date": "2024-04-16",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "W000821",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-30",
+    "last_date": "2024-07-30",
+    "first_available_at": "2024-08-12",
+    "last_available_at": "2024-08-12"
+   },
+   {
+    "bioguide": "K000391",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-04",
+    "last_date": "2024-03-04",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "M001213",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-16",
+    "last_date": "2024-07-17",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-08-12"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

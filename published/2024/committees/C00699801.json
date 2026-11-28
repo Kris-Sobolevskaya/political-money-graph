@@ -1,0 +1,97 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00699801",
+ "name": "VETERANS AID PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00699801/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1554740.44,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1554740.44,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1607824.97,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 400056.08,
+  "cash_on_hand_end": 4019.96,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 408681.41,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "B001257",
+    "amount": 204650.88,
+    "n_expenditures": 348,
+    "first_available_at": "2023-02-02",
+    "last_available_at": "2024-09-19"
+   },
+   {
+    "bioguide": "B001285",
+    "amount": 108855.29,
+    "n_expenditures": 167,
+    "first_available_at": "2023-02-02",
+    "last_available_at": "2024-09-19"
+   },
+   {
+    "bioguide": "P000608",
+    "amount": 95175.24,
+    "n_expenditures": 179,
+    "first_available_at": "2023-05-04",
+    "last_available_at": "2024-08-22"
+   }
+  ],
+  "oppose": []
+ }
+}

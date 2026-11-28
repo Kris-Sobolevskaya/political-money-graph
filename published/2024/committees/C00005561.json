@@ -1,0 +1,195 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00005561",
+ "name": "DEMOCRATIC EXECUTIVE COMMITTEE OF FLORIDA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00005561/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "DEMOCRATIC NATIONAL COMMITTEE STATE PARTY VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 16895207.41,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3526567.51,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 628706.28,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 8670928.82,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4069004.8,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 17478003.21,
+  "contributions_to_candidates_and_committees": 17000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 266225.15,
+  "debts_owed": 40000.0
+ },
+ "funded_by_committees": {
+  "total": 8833133.0,
+  "n_committees": 31,
+  "top": [
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3563700.0,
+    "n_transactions": 13,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 3203276.0,
+    "n_transactions": 42,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00862912",
+    "name": "DMP VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 829000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00862912/?cycle=2024"
+   },
+   {
+    "committee_id": "C00007658",
+    "name": "DEMOCRATIC PARTY OF SOUTH CAROLINA",
+    "kind": "transfer_from_affiliate",
+    "amount": 180000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00007658/?cycle=2024"
+   },
+   {
+    "committee_id": "C00581074",
+    "name": "DARREN SOTO FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 178600.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00581074/?cycle=2024"
+   },
+   {
+    "committee_id": "C00807628",
+    "name": "JARED MOSKOWITZ FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 165000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00807628/?cycle=2024"
+   },
+   {
+    "committee_id": "C00888420",
+    "name": "WHITNEY FOX VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 148248.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-11-12",
+    "last_available_at": "2024-11-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00888420/?cycle=2024"
+   },
+   {
+    "committee_id": "C00797803",
+    "name": "VAL DEMINGS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 111574.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-28",
+    "last_available_at": "2023-12-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00797803/?cycle=2024"
+   },
+   {
+    "committee_id": "C00042366",
+    "name": "DSCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 105500.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00042366/?cycle=2024"
+   },
+   {
+    "committee_id": "C00581074",
+    "name": "DARREN SOTO FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 75000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00581074/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "M001217",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-01",
+    "last_date": "2024-10-01",
+    "first_available_at": "2025-04-29",
+    "last_available_at": "2025-04-29"
+   },
+   {
+    "bioguide": "S001200",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-07",
+    "last_date": "2024-10-07",
+    "first_available_at": "2025-04-29",
+    "last_available_at": "2025-04-29"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

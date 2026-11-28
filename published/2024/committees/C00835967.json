@@ -1,0 +1,182 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00835967",
+ "name": "CONSERVATIVES FOR AMERICAN EXCELLENCE INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00835967/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "GRUTERS FOR FLORIDA"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 10568973.31,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 10491077.31,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 57725.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 20171.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 9576281.89,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 7065745.17,
+  "cash_on_hand_end": 992691.42,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 57725.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00489856",
+    "name": "ESAFUND",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-09",
+    "last_available_at": "2024-07-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00489856/?cycle=2024"
+   },
+   {
+    "committee_id": "C00818179",
+    "name": "NORTH CAROLINA PATRIOTS PAC",
+    "kind": "contribution",
+    "amount": 7725.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00818179/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 1705127.85,
+  "oppose_total": 2934614.06,
+  "support": [
+   {
+    "bioguide": "G000601",
+    "amount": 601855.55,
+    "n_expenditures": 10,
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2024-05-28"
+   },
+   {
+    "bioguide": "J000311",
+    "amount": 496015.89,
+    "n_expenditures": 26,
+    "first_available_at": "2024-05-03",
+    "last_available_at": "2024-06-20"
+   },
+   {
+    "bioguide": "F000482",
+    "amount": 253005.8,
+    "n_expenditures": 4,
+    "first_available_at": "2024-05-31",
+    "last_available_at": "2024-06-18"
+   },
+   {
+    "bioguide": "H001099",
+    "amount": 99997.5,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-09",
+    "last_available_at": "2024-08-09"
+   },
+   {
+    "bioguide": "S001228",
+    "amount": 90967.25,
+    "n_expenditures": 1,
+    "first_available_at": "2024-07-31",
+    "last_available_at": "2024-07-31"
+   },
+   {
+    "bioguide": "B001322",
+    "amount": 82772.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-07-31",
+    "last_available_at": "2024-08-01"
+   },
+   {
+    "bioguide": "M001235",
+    "amount": 66382.4,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-08",
+    "last_available_at": "2024-05-08"
+   },
+   {
+    "bioguide": "B001325",
+    "amount": 14131.46,
+    "n_expenditures": 4,
+    "first_available_at": "2024-06-23",
+    "last_available_at": "2024-06-24"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "O000177",
+    "amount": 1142691.34,
+    "n_expenditures": 14,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-07-24"
+   },
+   {
+    "bioguide": "G000603",
+    "amount": 971658.24,
+    "n_expenditures": 17,
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2024-03-11"
+   },
+   {
+    "bioguide": "M001212",
+    "amount": 647251.63,
+    "n_expenditures": 10,
+    "first_available_at": "2024-02-07",
+    "last_available_at": "2024-03-11"
+   },
+   {
+    "bioguide": "H001102",
+    "amount": 173012.85,
+    "n_expenditures": 11,
+    "first_available_at": "2024-02-09",
+    "last_available_at": "2024-03-11"
+   }
+  ]
+ }
+}

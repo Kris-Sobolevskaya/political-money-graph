@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "F000110",
  "name": "Cleo Fields",
  "chamber": "house",
@@ -83,6 +83,8 @@
     "n_transactions": 2,
     "first_date": "2024-02-20",
     "last_date": "2024-02-20",
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-04-11",
     "fec_url": "https://www.fec.gov/data/committee/C00221077/?cycle=2024"
    },
    {
@@ -94,17 +96,21 @@
     "n_transactions": 2,
     "first_date": "2024-02-21",
     "last_date": "2024-02-21",
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-04-11",
     "fec_url": "https://www.fec.gov/data/committee/C00378950/?cycle=2024"
    },
    {
     "committee_id": "C00500256",
     "name": "WHO DAT PAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 10000.0,
     "n_transactions": 2,
     "first_date": "2024-03-22",
     "last_date": "2024-03-22",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12",
     "fec_url": "https://www.fec.gov/data/committee/C00500256/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 1,
     "first_date": "2024-10-07",
     "last_date": "2024-10-07",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
     "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 1,
     "first_date": "2024-10-10",
     "last_date": "2024-10-10",
+    "first_available_at": "2025-02-03",
+    "last_available_at": "2025-02-03",
     "fec_url": "https://www.fec.gov/data/committee/C00002089/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 1,
     "first_date": "2024-09-10",
     "last_date": "2024-09-10",
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-10-09",
     "fec_url": "https://www.fec.gov/data/committee/C00002469/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 1,
     "first_date": "2024-08-14",
     "last_date": "2024-08-14",
+    "first_available_at": "2024-09-19",
+    "last_available_at": "2024-09-19",
     "fec_url": "https://www.fec.gov/data/committee/C00029504/?cycle=2024"
    },
    {
@@ -160,17 +174,21 @@
     "n_transactions": 1,
     "first_date": "2024-11-21",
     "last_date": "2024-11-21",
+    "first_available_at": "2025-03-28",
+    "last_available_at": "2025-03-28",
     "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
    },
    {
     "committee_id": "C00226472",
     "name": "ARPAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 5000.0,
     "n_transactions": 1,
     "first_date": "2024-09-11",
     "last_date": "2024-09-11",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
     "fec_url": "https://www.fec.gov/data/committee/C00226472/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 1,
     "first_date": "2024-11-05",
     "last_date": "2024-11-05",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00617803/?cycle=2024"
    }
   ]

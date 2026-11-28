@@ -1,0 +1,96 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00479378",
+ "name": "CONCERNED CITIZENS COMING TO A CONSENSUS ON CULTURAL AND COMMERCE CHALLENGES",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00479378/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "RADEWAGEN"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 19615.4,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8115.4,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 1000.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 19125.04,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 641.14,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 10000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00003418",
+    "name": "REPUBLICAN NATIONAL COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00003418/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 500.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000600",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-10",
+    "last_date": "2023-07-10",
+    "first_available_at": "2023-10-07",
+    "last_available_at": "2023-10-07"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00499988",
+ "name": "COTTON FOR SENATE, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00499988/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "S",
+   "label": "Senate"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "COTTON VICTORY"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 516747.0,
+  "n_committees": 61,
+  "top": [
+   {
+    "committee_id": "C00774703",
+    "name": "COTTON MAJORITY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 186127.0,
+    "n_transactions": 13,
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2025-01-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00774703/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571018",
+    "name": "COTTON VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 84120.0,
+    "n_transactions": 14,
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2025-01-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00571018/?cycle=2024"
+   },
+   {
+    "committee_id": "C00774703",
+    "name": "COTTON MAJORITY COMMITTEE",
+    "kind": "contribution",
+    "amount": 34481.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00774703/?cycle=2024"
+   },
+   {
+    "committee_id": "C00183962",
+    "name": "CADENCE BANK PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00183962/?cycle=2024"
+   },
+   {
+    "committee_id": "C00391797",
+    "name": "DIRIGO PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-01-27",
+    "last_available_at": "2025-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00391797/?cycle=2024"
+   },
+   {
+    "committee_id": "C00442368",
+    "name": "COMMON VALUES PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-01-28",
+    "last_available_at": "2025-01-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00442368/?cycle=2024"
+   },
+   {
+    "committee_id": "C00570861",
+    "name": "R SENATE PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00570861/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571000",
+    "name": "TRUE NORTH PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00571000/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571323",
+    "name": "TOGETHER HOLDING OUR MAJORITY PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00571323/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571976",
+    "name": "THE PETER NORBECK LEADERSHIP PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00571976/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 8000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "C001098",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-07",
+    "last_date": "2024-03-07",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "H001089",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-07",
+    "last_date": "2024-03-07",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

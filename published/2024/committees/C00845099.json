@@ -1,0 +1,182 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00845099",
+ "name": "SEND IN THE SEAL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00845099/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 794894.29,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 787394.29,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 443400.32,
+  "contributions_to_candidates_and_committees": 427200.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 351493.97,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 794888.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00837518",
+    "name": "NRSC VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 583689.0,
+    "n_transactions": 8,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837518/?cycle=2024"
+   },
+   {
+    "committee_id": "C00845792",
+    "name": "SHEEHY VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 159381.0,
+    "n_transactions": 10,
+    "first_available_at": "2023-10-15",
+    "last_available_at": "2025-01-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00845792/?cycle=2024"
+   },
+   {
+    "committee_id": "C00888503",
+    "name": "BATTLEGROUND VICTORY 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 23260.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00888503/?cycle=2024"
+   },
+   {
+    "committee_id": "C00876375",
+    "name": "BARRASSO SHEEHY VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 21058.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-12",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00876375/?cycle=2024"
+   },
+   {
+    "committee_id": "C00015933",
+    "name": "PINNACLE WEST CAPITAL CORPORATION PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00015933/?cycle=2024"
+   },
+   {
+    "committee_id": "C00064774",
+    "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-03",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00064774/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 28300.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "M001242",
+    "amount": 8300.0,
+    "n_transactions": 3,
+    "first_date": "2024-06-06",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "C001098",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "D000634",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-30",
+    "last_date": "2024-09-30",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-06",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

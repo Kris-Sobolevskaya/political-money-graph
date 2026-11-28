@@ -1,0 +1,106 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00276659",
+ "name": "SLO COUNTY DEMOCRATIC PARTY-FEDERAL",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00276659/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 224114.48,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 126497.06,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 27940.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 69677.42,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 187886.79,
+  "contributions_to_candidates_and_committees": 1250.0,
+  "independent_expenditures": 1139.88,
+  "cash_on_hand_end": 45127.98,
+  "debts_owed": 679.91
+ },
+ "funded_by_committees": {
+  "total": 16000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00576041",
+    "name": "SALUD CARBAJAL FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 11000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-16",
+    "last_available_at": "2024-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00576041/?cycle=2024"
+   },
+   {
+    "committee_id": "C00592154",
+    "name": "JIMMY PANETTA FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00592154/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 250.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "S001150",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-08",
+    "last_date": "2024-07-08",
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-08-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

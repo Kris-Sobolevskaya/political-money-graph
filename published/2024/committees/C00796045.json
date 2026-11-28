@@ -1,0 +1,184 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00796045",
+ "name": "TRUTH AND COURAGE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00796045/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 37916061.3,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 27843486.47,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 8941800.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1130774.83,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 37268260.35,
+  "contributions_to_candidates_and_committees": 6350000.0,
+  "independent_expenditures": 25897658.83,
+  "cash_on_hand_end": 692482.82,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 10190800.0,
+  "n_committees": 14,
+  "top": [
+   {
+    "committee_id": "C00844613",
+    "name": "WIN IT BACK PAC",
+    "kind": "contribution",
+    "amount": 6600000.0,
+    "n_transactions": 3,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00844613/?cycle=2024"
+   },
+   {
+    "committee_id": "C00876409",
+    "name": "NHA ACTION",
+    "kind": "contribution",
+    "amount": 1250000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00876409/?cycle=2024"
+   },
+   {
+    "committee_id": "C00794396",
+    "name": "SCHOOL FREEDOM FUND",
+    "kind": "contribution",
+    "amount": 950000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-01",
+    "last_available_at": "2024-12-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00794396/?cycle=2024"
+   },
+   {
+    "committee_id": "C00884262",
+    "name": "CONSERVATIVE MAJORITY PROJECT SUPER PAC",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00884262/?cycle=2024"
+   },
+   {
+    "committee_id": "C00822775",
+    "name": "BITCOIN FREEDOM PAC",
+    "kind": "contribution",
+    "amount": 350000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00822775/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489856",
+    "name": "ESAFUND",
+    "kind": "contribution",
+    "amount": 300000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00489856/?cycle=2024"
+   },
+   {
+    "committee_id": "C00875039",
+    "name": "HIGH PLAINS PAC",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-03",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00875039/?cycle=2024"
+   },
+   {
+    "committee_id": "C00890608",
+    "name": "PROTECTING AMERICA'S FUTURE",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00890608/?cycle=2024"
+   },
+   {
+    "committee_id": "C00349373",
+    "name": "GULF STATES TOYOTA INC FEDERAL POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 35000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-08-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00349373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00437525",
+    "name": "TEXAS SPINE AND JOINT LTD PAC",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00437525/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 3864738.34,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "C001098",
+    "amount": 3864738.34,
+    "n_expenditures": 32,
+    "first_available_at": "2024-01-06",
+    "last_available_at": "2024-11-05"
+   }
+  ],
+  "oppose": []
+ }
+}

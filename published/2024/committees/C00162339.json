@@ -1,0 +1,176 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00162339",
+ "name": "OHIO REPUBLICAN PARTY STATE CENTRAL & EXECUTIVE COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00162339/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "MAX MILLER VICTORY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 12221304.16,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2619037.08,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 534502.37,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 4537107.71,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4530657.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 11870371.93,
+  "contributions_to_candidates_and_committees": 4032940.17,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 1063189.91,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 8410174.0,
+  "n_committees": 51,
+  "top": [
+   {
+    "committee_id": "C00027466",
+    "name": "NRSC",
+    "kind": "transfer_from_affiliate",
+    "amount": 3170000.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837518",
+    "name": "NRSC VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 1754218.0,
+    "n_transactions": 14,
+    "first_available_at": "2023-10-14",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837518/?cycle=2024"
+   },
+   {
+    "committee_id": "C00867937",
+    "name": "TRUMP 47 COMMITTEE, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 1189731.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00867937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00008086",
+    "name": "MONTANA REPUBLICAN STATE CENTRAL COMMITTEE",
+    "kind": "contribution",
+    "amount": 750000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00008086/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831925",
+    "name": "PROTECT THE HOUSE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 294905.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00831925/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 269000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00416594",
+    "name": "JIM JORDAN FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 250000.0,
+    "n_transactions": 3,
+    "first_available_at": "2025-08-06",
+    "last_available_at": "2025-08-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00416594/?cycle=2024"
+   },
+   {
+    "committee_id": "C00867010",
+    "name": "TEAM MORENO",
+    "kind": "transfer_from_affiliate",
+    "amount": 128479.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-01-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00867010/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003418",
+    "name": "REPUBLICAN NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 101500.0,
+    "n_transactions": 19,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2025-04-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00003418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00858373",
+    "name": "GROW THE MAJORITY",
+    "kind": "transfer_from_affiliate",
+    "amount": 87322.0,
+    "n_transactions": 9,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-02-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00858373/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 121000.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

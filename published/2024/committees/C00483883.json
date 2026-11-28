@@ -1,0 +1,129 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00483883",
+ "name": "RETIRED AMERICANS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00483883/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "RETIRED DEMS 2024"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 10615832.14,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 9805747.91,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 650000.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 160084.23,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 10852823.35,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 4187460.44,
+  "cash_on_hand_end": 1330147.66,
+  "debts_owed": 297701.1
+ },
+ "funded_by_committees": {
+  "total": 350000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00880401",
+    "name": "RETIRED DEMS FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 350000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00880401/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 1376016.7,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "S001232",
+    "amount": 490116.64,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-13",
+    "last_available_at": "2024-10-25"
+   },
+   {
+    "bioguide": "C001133",
+    "amount": 267500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "S001183",
+    "amount": 267500.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "B001321",
+    "amount": 134866.31,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-25"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 114305.35,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-25"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 101728.4,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   }
+  ]
+ }
+}

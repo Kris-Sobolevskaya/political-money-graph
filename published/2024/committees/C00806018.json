@@ -1,0 +1,157 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00806018",
+ "name": "LALOTA FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00806018/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "LALOTA VICTORY FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 2907558.0,
+  "n_committees": 409,
+  "top": [
+   {
+    "committee_id": "C00823864",
+    "name": "LALOTA VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 614234.0,
+    "n_transactions": 41,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00823864/?cycle=2024"
+   },
+   {
+    "committee_id": "C00858373",
+    "name": "GROW THE MAJORITY",
+    "kind": "transfer_from_affiliate",
+    "amount": 207333.0,
+    "n_transactions": 10,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-02-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00858373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00622993",
+    "name": "SUFFOLK COUNTY REPUBLICAN COMMITTEE-FEDERAL ACCOUNT",
+    "kind": "transfer_from_affiliate",
+    "amount": 150000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-06-30",
+    "last_available_at": "2025-06-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00622993/?cycle=2024"
+   },
+   {
+    "committee_id": "C00859058",
+    "name": "EMMER MAJORITY BUILDERS",
+    "kind": "transfer_from_affiliate",
+    "amount": 124165.0,
+    "n_transactions": 7,
+    "first_available_at": "2024-08-05",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00859058/?cycle=2024"
+   },
+   {
+    "committee_id": "C00838037",
+    "name": "PROTECT THE HOUSE NEW YORK 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 107123.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00838037/?cycle=2024"
+   },
+   {
+    "committee_id": "C00857649",
+    "name": "AMERICAN BATTLEGROUND FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 56105.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00857649/?cycle=2024"
+   },
+   {
+    "committee_id": "C00857144",
+    "name": "SCALISE LEADERSHIP FUND 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 55287.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00857144/?cycle=2024"
+   },
+   {
+    "committee_id": "C00888016",
+    "name": "GROWING THE MAJORITY THROUGH NY",
+    "kind": "transfer_from_affiliate",
+    "amount": 35624.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-21",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00888016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00858019",
+    "name": "GROW THE MAJORITY NY",
+    "kind": "transfer_from_affiliate",
+    "amount": 31753.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00858019/?cycle=2024"
+   },
+   {
+    "committee_id": "C00833947",
+    "name": "NEW YORK MAJORITY MAKERS",
+    "kind": "transfer_from_affiliate",
+    "amount": 26117.0,
+    "n_transactions": 8,
+    "first_available_at": "2023-07-04",
+    "last_available_at": "2025-02-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00833947/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 6000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "V000129",
+    "amount": 4000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-23",
+    "last_date": "2024-10-29",
+    "first_available_at": "2023-08-23",
+    "last_available_at": "2025-01-31"
+   },
+   {
+    "bioguide": "N000193",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-22",
+    "last_date": "2024-06-30",
+    "first_available_at": "2023-08-23",
+    "last_available_at": "2025-03-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00303883",
+ "name": "CASE NEW HOLLAND INDUSTRIAL INC. EXCELLENCE IN GOVERNMENT FUND (CNH INDUSTRIAL EXCELLENCE IN GOVERNMENT FUND)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00303883/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 193374.38,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 193344.84,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 29.54,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 133500.0,
+  "contributions_to_candidates_and_committees": 133000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 178835.35,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 102000.0,
+  "n_members": 11,
+  "members": [
+   {
+    "bioguide": "M001215",
+    "amount": 12000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-03",
+    "last_date": "2024-11-18",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "C001096",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2024-03-06",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "E000294",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2024-03-06",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "E000298",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2024-03-07",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "J000301",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2024-03-06",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "L000585",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2024-03-06",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "S001172",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2024-03-27",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "S001199",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2024-03-06",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "S001213",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-03",
+    "last_date": "2024-03-07",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-19"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-19",
+    "last_date": "2024-09-19",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "F000482",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-07",
+    "last_date": "2024-03-07",
+    "first_available_at": "2024-04-19",
+    "last_available_at": "2024-04-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

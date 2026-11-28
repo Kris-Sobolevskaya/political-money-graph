@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00326082",
+ "name": "FUND FOR A CONSERVATIVE FUTURE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00326082/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2023-05-11",
+  "receipts": 59860.07,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 59429.17,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 430.9,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 105478.71,
+  "contributions_to_candidates_and_committees": 60000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 56929.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00207993",
+    "name": "FUND FOR A CONSERVATIVE FUTURE II",
+    "kind": "transfer_from_affiliate",
+    "amount": 59429.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2023-05-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00207993/?cycle=2024"
+   },
+   {
+    "committee_id": "C00250027",
+    "name": "KIRBY CORPORATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": -2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00250027/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 20000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "B001261",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-01-27",
+    "last_date": "2023-01-27",
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2023-05-11"
+   },
+   {
+    "bioguide": "B000740",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-27",
+    "last_date": "2023-01-27",
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2023-05-11"
+   },
+   {
+    "bioguide": "C001053",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-27",
+    "last_date": "2023-01-27",
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2023-05-11"
+   },
+   {
+    "bioguide": "H001082",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-27",
+    "last_date": "2023-01-27",
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2023-05-11"
+   },
+   {
+    "bioguide": "L000491",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-27",
+    "last_date": "2023-01-27",
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2023-05-11"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

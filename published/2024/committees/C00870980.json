@@ -1,0 +1,168 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00870980",
+ "name": "FRIENDS OF USCR",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00870980/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 67764.57,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 52764.57,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 5000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 51879.56,
+  "contributions_to_candidates_and_committees": 18500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 15885.01,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 5000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00467837",
+    "name": "EDPAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-19",
+    "last_available_at": "2024-05-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00467837/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 18500.0,
+  "n_members": 9,
+  "members": [
+   {
+    "bioguide": "C001125",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-24",
+    "last_date": "2024-10-31",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2025-01-02"
+   },
+   {
+    "bioguide": "A000371",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-10",
+    "last_date": "2024-09-10",
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   },
+   {
+    "bioguide": "D000032",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2025-01-02",
+    "last_available_at": "2025-01-02"
+   },
+   {
+    "bioguide": "M001199",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-11",
+    "last_date": "2024-10-11",
+    "first_available_at": "2025-01-02",
+    "last_available_at": "2025-01-02"
+   },
+   {
+    "bioguide": "S001200",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-08",
+    "last_date": "2024-11-08",
+    "first_available_at": "2025-01-02",
+    "last_available_at": "2025-01-02"
+   },
+   {
+    "bioguide": "J000295",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2024-06-07",
+    "last_date": "2024-07-23",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-08-20"
+   },
+   {
+    "bioguide": "K000401",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-23",
+    "last_date": "2024-07-23",
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-08-20"
+   },
+   {
+    "bioguide": "L000598",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-25",
+    "last_date": "2024-07-25",
+    "first_available_at": "2024-08-20",
+    "last_available_at": "2024-08-20"
+   },
+   {
+    "bioguide": "P000620",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-24",
+    "last_date": "2024-06-24",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

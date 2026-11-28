@@ -1,0 +1,226 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00394163",
+ "name": "PHYSICIAN-LED HEALTHCARE FOR AMERICA POLITICAL ACTION COMMITTEE (PHA PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00394163/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "PHYSICIAN HOSPITALS OF AMERICA"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 93266.51,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 78266.51,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 15000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 58424.12,
+  "contributions_to_candidates_and_committees": 54500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 47187.59,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 15000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00415752",
+    "name": "BORDER HEALTH FEDERAL PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-26",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00415752/?cycle=2024"
+   },
+   {
+    "committee_id": "C00558700",
+    "name": "ROTHMAN INSTITUTE PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2023-07-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00558700/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 36000.0,
+  "n_members": 14,
+  "members": [
+   {
+    "bioguide": "H001082",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_date": "2023-06-27",
+    "last_date": "2024-10-25",
+    "first_available_at": "2023-08-14",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-26",
+    "last_date": "2024-06-26",
+    "first_available_at": "2024-07-16",
+    "last_available_at": "2024-07-16"
+   },
+   {
+    "bioguide": "B001296",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-27",
+    "last_date": "2024-06-26",
+    "first_available_at": "2023-08-14",
+    "last_available_at": "2024-07-16"
+   },
+   {
+    "bioguide": "C001063",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-08-14",
+    "last_available_at": "2023-08-14"
+   },
+   {
+    "bioguide": "D000230",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-26",
+    "last_date": "2024-06-26",
+    "first_available_at": "2024-07-16",
+    "last_available_at": "2024-07-16"
+   },
+   {
+    "bioguide": "J000302",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-28",
+    "last_date": "2023-09-28",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "J000310",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-25",
+    "last_date": "2024-10-25",
+    "first_available_at": "2024-12-04",
+    "last_available_at": "2024-12-04"
+   },
+   {
+    "bioguide": "R000599",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-26",
+    "last_date": "2024-06-26",
+    "first_available_at": "2024-07-16",
+    "last_available_at": "2024-07-16"
+   },
+   {
+    "bioguide": "A000375",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-27",
+    "last_date": "2024-09-27",
+    "first_available_at": "2023-08-14",
+    "last_available_at": "2024-10-08"
+   },
+   {
+    "bioguide": "D000628",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-18",
+    "last_date": "2023-12-18",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   },
+   {
+    "bioguide": "E000296",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-08-14",
+    "last_available_at": "2023-08-14"
+   },
+   {
+    "bioguide": "M001205",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-08-14",
+    "last_available_at": "2023-08-14"
+   },
+   {
+    "bioguide": "S000250",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-08-14",
+    "last_available_at": "2023-08-14"
+   },
+   {
+    "bioguide": "S001214",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-08-14",
+    "last_available_at": "2023-08-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

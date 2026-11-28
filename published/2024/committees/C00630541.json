@@ -1,0 +1,213 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00630541",
+ "name": "BLOCK BY BLOCK PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00630541/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 70535.53,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 14535.53,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 56000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 75491.47,
+  "contributions_to_candidates_and_committees": 38000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 6608.53,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 56000.0,
+  "n_committees": 10,
+  "top": [
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2024-06-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-16",
+    "last_available_at": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-15",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   },
+   {
+    "committee_id": "C00364133",
+    "name": "DUANE MORRIS GOVERNMENT COMMITTEE",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-29",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00364133/?cycle=2024"
+   },
+   {
+    "committee_id": "C00248716",
+    "name": "COMCAST CORPORATION & NBCUNIVERSAL POLITICAL ACTION COMMITTEE - FEDERAL",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2024-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00248716/?cycle=2024"
+   },
+   {
+    "committee_id": "C00546119",
+    "name": "SELECT MEDICAL CORPORATION PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-06",
+    "last_available_at": "2024-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00546119/?cycle=2024"
+   },
+   {
+    "committee_id": "C00010868",
+    "name": "AMERICAN COUNCIL OF ENGINEERING COMPANIES (ACEC/PAC)",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00010868/?cycle=2024"
+   },
+   {
+    "committee_id": "C00130773",
+    "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00130773/?cycle=2024"
+   },
+   {
+    "committee_id": "C00303339",
+    "name": "NATIONAL ASSOCIATION OF REAL ESTATE INVESTMENT TRUSTS, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2023-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00303339/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486217",
+    "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2023-07-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00486217/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 11500.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "E000296",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-12-24",
+    "last_date": "2024-12-24",
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31"
+   },
+   {
+    "bioguide": "S001201",
+    "amount": 3500.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-13",
+    "last_date": "2024-01-12",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-02-15"
+   },
+   {
+    "bioguide": "D000530",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-08",
+    "last_date": "2024-04-11",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2024-05-20"
+   },
+   {
+    "bioguide": "M001227",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-09",
+    "last_date": "2023-02-09",
+    "first_available_at": "2023-07-28",
+    "last_available_at": "2023-07-28"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

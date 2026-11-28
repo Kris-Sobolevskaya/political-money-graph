@@ -1,0 +1,155 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00671693",
+ "name": "INSTITUTE FOR PORTFOLIO ALTERNATIVES POLITICAL ACTION COMMITTEE (IPA PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00671693/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "INSTITUTE FOR PORTFOLIO ALTERNATIVES"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 32441.31,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 17208.61,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 15000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 232.7,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 14232.7,
+  "contributions_to_candidates_and_committees": 14000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 169937.42,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 15000.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00431361",
+    "name": "TEACHERS INSURANCE ANNUITY ASSOCIATION OF AMERICA PAC (TIAA PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00431361/?cycle=2024"
+   },
+   {
+    "committee_id": "C00454314",
+    "name": "CNL FINANCIAL GROUP INC POLITICIAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-15",
+    "last_available_at": "2024-02-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00454314/?cycle=2024"
+   },
+   {
+    "committee_id": "C00486217",
+    "name": "LPL FINANCIAL LLC POLITICAL ACTION COMMITTEE (LPL PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2023-05-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00486217/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 11500.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "H001072",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-30",
+    "last_date": "2024-03-04",
+    "first_available_at": "2024-01-09",
+    "last_available_at": "2024-04-08"
+   },
+   {
+    "bioguide": "F000454",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-15",
+    "last_date": "2024-03-15",
+    "first_available_at": "2024-04-08",
+    "last_available_at": "2024-04-08"
+   },
+   {
+    "bioguide": "A000371",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-01-24",
+    "last_date": "2023-01-24",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   },
+   {
+    "bioguide": "H001047",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-12",
+    "last_date": "2023-09-12",
+    "first_available_at": "2024-01-09",
+    "last_available_at": "2024-01-09"
+   },
+   {
+    "bioguide": "S001190",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-30",
+    "last_date": "2023-03-30",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2023-07-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00166710",
+ "name": "ARIZONA DEMOCRATIC PARTY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00166710/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "DNC SERVICES CORPORATION / DEMOCRATIC NATIONAL COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 30985144.17,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 4299843.6,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2445447.63,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 19808884.59,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4430968.35,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 30144096.72,
+  "contributions_to_candidates_and_committees": 10000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 2030439.58,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 21895404.0,
+  "n_committees": 62,
+  "top": [
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 11578482.0,
+    "n_transactions": 50,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3597900.0,
+    "n_transactions": 16,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00042366",
+    "name": "DSCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 1589725.0,
+    "n_transactions": 25,
+    "first_available_at": "2023-09-20",
+    "last_available_at": "2025-04-09",
+    "fec_url": "https://www.fec.gov/data/committee/C00042366/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 1109280.0,
+    "n_transactions": 11,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00703975",
+    "name": "FIGHT FOR THE PEOPLE PAC",
+    "kind": "contribution",
+    "amount": 1100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-29",
+    "last_available_at": "2025-04-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00703975/?cycle=2024"
+   },
+   {
+    "committee_id": "C00848317",
+    "name": "GALLEGO VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 891380.0,
+    "n_transactions": 16,
+    "first_available_at": "2023-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00848317/?cycle=2024"
+   },
+   {
+    "committee_id": "C00188367",
+    "name": "DEMOCRATIC PARTY OF OREGON",
+    "kind": "transfer_from_affiliate",
+    "amount": 419962.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-23",
+    "last_available_at": "2025-01-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00188367/?cycle=2024"
+   },
+   {
+    "committee_id": "C00161810",
+    "name": "DEMOCRATIC PARTY OF NEW MEXICO - FEDERAL",
+    "kind": "transfer_from_affiliate",
+    "amount": 245000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-03-28",
+    "last_available_at": "2025-03-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00161810/?cycle=2024"
+   },
+   {
+    "committee_id": "C00863035",
+    "name": "KIRSTEN ENGEL VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 226863.0,
+    "n_transactions": 21,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00863035/?cycle=2024"
+   },
+   {
+    "committee_id": "C00657304",
+    "name": "STANTON FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 180000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00657304/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 10000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "G000574",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-30",
+    "last_date": "2023-09-30",
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2023-10-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

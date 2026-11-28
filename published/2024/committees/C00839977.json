@@ -1,0 +1,114 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00839977",
+ "name": "HISPANIC LEADERSHIP PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00839977/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 49813.89,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 10581.15,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 3750.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 35482.74,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 23088.59,
+  "contributions_to_candidates_and_committees": 3500.0,
+  "independent_expenditures": 10000.84,
+  "cash_on_hand_end": 26725.3,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 15500.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00749671",
+    "name": "CITIZENS FOR FREE ENTERPRISE",
+    "kind": "contribution",
+    "amount": 12000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00749671/?cycle=2024"
+   },
+   {
+    "committee_id": "C00144774",
+    "name": "SOUTHERN COMPANY EMPLOYEES PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-01-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00144774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00064774",
+    "name": "NEXTERA ENERGY, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-11-08",
+    "last_available_at": "2023-11-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00064774/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 10000.84,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "C001133",
+    "amount": 10000.84,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-18",
+    "last_available_at": "2024-10-18"
+   }
+  ],
+  "oppose": []
+ }
+}

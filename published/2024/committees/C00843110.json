@@ -1,0 +1,135 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00843110",
+ "name": "LEADERS WE DESERVE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00843110/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 11900077.45,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 9646768.31,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 2253309.14,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 10974172.74,
+  "contributions_to_candidates_and_committees": 72400.0,
+  "independent_expenditures": 194000.0,
+  "cash_on_hand_end": 925904.71,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 105750.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00848937",
+    "name": "BAN ASSAULT WEAPONS NOW PAC",
+    "kind": "contribution",
+    "amount": 88500.0,
+    "n_transactions": 13,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-05-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00848937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00753558",
+    "name": "DEMOCRATIC VICTORY PAC, INC.",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-05-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00753558/?cycle=2024"
+   },
+   {
+    "committee_id": "C00635664",
+    "name": "WOMEN FOR AMERICAN VALUES AND ETHICS POLITICAL ACTION COMMITTEE (A/K/A WAVE PAC)",
+    "kind": "contribution",
+    "amount": 6250.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00635664/?cycle=2024"
+   },
+   {
+    "committee_id": "C00625772",
+    "name": "DEMOCRATIC WOMEN OF THE SOUTH ORANGE COUNTY",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-02",
+    "last_available_at": "2024-07-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00625772/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 9300.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "M001238",
+    "amount": 6000.0,
+    "n_transactions": 3,
+    "first_date": "2024-02-28",
+    "last_date": "2024-10-07",
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "F000476",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-19",
+    "last_date": "2023-09-19",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

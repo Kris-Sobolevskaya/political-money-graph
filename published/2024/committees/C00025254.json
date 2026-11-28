@@ -1,0 +1,230 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00025254",
+ "name": "MINNESOTA DEMOCRATIC-FARMER-LABOR PARTY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00025254/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "MINNESOTA HOUSE DFL CAUCUS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 26135023.09,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8641016.88,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1321508.2,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 10327479.93,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5845018.08,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 24366112.65,
+  "contributions_to_candidates_and_committees": 17500.0,
+  "independent_expenditures": 355976.66,
+  "cash_on_hand_end": 2444951.06,
+  "debts_owed": 47000.0
+ },
+ "funded_by_committees": {
+  "total": 11431191.0,
+  "n_committees": 93,
+  "top": [
+   {
+    "committee_id": "C00010603",
+    "name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 5099345.0,
+    "n_transactions": 40,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2025-06-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00010603/?cycle=2024"
+   },
+   {
+    "committee_id": "C00744946",
+    "name": "HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 3489600.0,
+    "n_transactions": 12,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00744946/?cycle=2024"
+   },
+   {
+    "committee_id": "C00628354",
+    "name": "AMY KLOBUCHAR VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 795418.0,
+    "n_transactions": 27,
+    "first_available_at": "2023-06-08",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00628354/?cycle=2024"
+   },
+   {
+    "committee_id": "C00680934",
+    "name": "ILHAN FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 507320.0,
+    "n_transactions": 9,
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00680934/?cycle=2024"
+   },
+   {
+    "committee_id": "C00000935",
+    "name": "DCCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 383800.0,
+    "n_transactions": 10,
+    "first_available_at": "2024-06-27",
+    "last_available_at": "2024-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00000935/?cycle=2024"
+   },
+   {
+    "committee_id": "C00713560",
+    "name": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 256630.0,
+    "n_transactions": 14,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00713560/?cycle=2024"
+   },
+   {
+    "committee_id": "C00361139",
+    "name": "MINNESOTA HOUSE DFL CAUCUS",
+    "kind": "contribution",
+    "amount": 83416.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00361139/?cycle=2024"
+   },
+   {
+    "committee_id": "C00680934",
+    "name": "ILHAN FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 73000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00680934/?cycle=2024"
+   },
+   {
+    "committee_id": "C00658476",
+    "name": "DEMOCRATIC GRASSROOTS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 70286.0,
+    "n_transactions": 5,
+    "first_available_at": "2023-02-20",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00658476/?cycle=2024"
+   },
+   {
+    "committee_id": "C00380352",
+    "name": "MINNESOTA DFL SENATE CAUCUS",
+    "kind": "transfer_from_affiliate",
+    "amount": 63121.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-04",
+    "last_available_at": "2024-10-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00380352/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 9000.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "K000367",
+    "amount": 7000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-09",
+    "last_date": "2024-05-09",
+    "first_available_at": "2024-06-16",
+    "last_available_at": "2024-06-16"
+   },
+   {
+    "bioguide": "O000173",
+    "amount": 1050.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-07",
+    "last_date": "2024-05-07",
+    "first_available_at": "2024-06-16",
+    "last_available_at": "2024-06-16"
+   },
+   {
+    "bioguide": "C001119",
+    "amount": 550.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-24",
+    "last_date": "2024-05-24",
+    "first_available_at": "2024-06-16",
+    "last_available_at": "2024-06-16"
+   },
+   {
+    "bioguide": "M001234",
+    "amount": 300.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-15",
+    "last_date": "2024-03-15",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "M001143",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-13",
+    "last_date": "2023-12-13",
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 323481.66,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "O000173",
+    "amount": 323481.66,
+    "n_expenditures": 7,
+    "first_available_at": "2024-06-21",
+    "last_available_at": "2024-07-20"
+   }
+  ],
+  "oppose": []
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00640433",
+ "name": "CANYON DEMOCRATS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00640433/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 110048.01,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 109675.98,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 372.03,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 96985.17,
+  "contributions_to_candidates_and_committees": 21300.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 19106.31,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 265.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00447185",
+    "name": "LAGUNA WOODS DEMOCRATIC CLUB",
+    "kind": "contribution",
+    "amount": 265.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00447185/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 13300.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "L000593",
+    "amount": 4300.0,
+    "n_transactions": 3,
+    "first_date": "2023-10-08",
+    "last_date": "2024-07-12",
+    "first_available_at": "2024-01-01",
+    "last_available_at": "2024-09-30"
+   },
+   {
+    "bioguide": "M001241",
+    "amount": 3300.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-25",
+    "last_date": "2024-07-12",
+    "first_available_at": "2024-03-31",
+    "last_available_at": "2024-09-30"
+   },
+   {
+    "bioguide": "W000830",
+    "amount": 3300.0,
+    "n_transactions": 3,
+    "first_date": "2024-08-24",
+    "last_date": "2024-10-20",
+    "first_available_at": "2024-09-30",
+    "last_available_at": "2024-11-24"
+   },
+   {
+    "bioguide": "T000491",
+    "amount": 2400.0,
+    "n_transactions": 2,
+    "first_date": "2024-08-24",
+    "last_date": "2024-10-20",
+    "first_available_at": "2024-09-30",
+    "last_available_at": "2024-11-24"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

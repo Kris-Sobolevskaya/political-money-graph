@@ -1,0 +1,164 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00768531",
+ "name": "MASSMEDIC GOOD GOVERNMENT FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00768531/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "MASSMEDIC"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 20400.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3400.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 17000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 13227.2,
+  "contributions_to_candidates_and_committees": 12750.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 17203.75,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 17000.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00426445",
+    "name": "ABIOMED INC POLITICAL ACTION COMMITTEE (ABIOMED PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00426445/?cycle=2024"
+   },
+   {
+    "committee_id": "C00374066",
+    "name": "SMITH & NEPHEW, INC. PAC (S+N PAC)",
+    "kind": "contribution",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-08",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00374066/?cycle=2024"
+   },
+   {
+    "committee_id": "C00848697",
+    "name": "LANTHEUS HOLDINGS INC POLITICAL ACTION COMMITTEE (LANTHEUS PAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00848697/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 12750.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "T000482",
+    "amount": 5250.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-22",
+    "last_date": "2024-03-28",
+    "first_available_at": "2023-07-18",
+    "last_available_at": "2024-04-08"
+   },
+   {
+    "bioguide": "A000148",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-13",
+    "last_date": "2024-09-13",
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-10-09"
+   },
+   {
+    "bioguide": "C001101",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-05",
+    "last_date": "2024-03-05",
+    "first_available_at": "2024-04-08",
+    "last_available_at": "2024-04-08"
+   },
+   {
+    "bioguide": "A000380",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-12",
+    "last_date": "2024-04-12",
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12"
+   },
+   {
+    "bioguide": "K000375",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-05",
+    "last_date": "2024-03-05",
+    "first_available_at": "2024-04-08",
+    "last_available_at": "2024-04-08"
+   },
+   {
+    "bioguide": "M000312",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-14",
+    "last_date": "2023-06-14",
+    "first_available_at": "2023-07-18",
+    "last_available_at": "2023-07-18"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

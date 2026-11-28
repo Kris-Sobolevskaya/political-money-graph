@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "W000437",
  "name": "Roger F. Wicker",
  "chamber": "senate",
@@ -78,22 +78,26 @@
     "committee_id": "C00247403",
     "name": "NORPAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 27100.0,
     "n_transactions": 1,
     "first_date": "2023-03-23",
     "last_date": "2023-03-23",
+    "first_available_at": "2023-05-04",
+    "last_available_at": "2023-05-04",
     "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
    },
    {
     "committee_id": "C00837435",
     "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
     "committee_type": "N",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 20400.0,
     "n_transactions": 4,
     "first_date": "2024-02-29",
     "last_date": "2024-03-29",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
     "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 6,
     "first_date": "2023-06-01",
     "last_date": "2024-06-04",
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-12-16",
     "fec_url": "https://www.fec.gov/data/committee/C00293910/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 4,
     "first_date": "2023-04-19",
     "last_date": "2024-08-05",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2024-10-11",
     "fec_url": "https://www.fec.gov/data/committee/C00516864/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 2,
     "first_date": "2023-10-03",
     "last_date": "2024-09-17",
+    "first_available_at": "2023-11-17",
+    "last_available_at": "2024-10-17",
     "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2023-03-13",
     "last_date": "2024-09-05",
+    "first_available_at": "2023-04-13",
+    "last_available_at": "2024-10-09",
     "fec_url": "https://www.fec.gov/data/committee/C00002790/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2023-03-10",
     "last_date": "2024-03-20",
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2024-04-18",
     "fec_url": "https://www.fec.gov/data/committee/C00002881/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 2,
     "first_date": "2023-03-14",
     "last_date": "2024-09-30",
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2024-10-17",
     "fec_url": "https://www.fec.gov/data/committee/C00003764/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 3,
     "first_date": "2023-02-18",
     "last_date": "2023-06-26",
+    "first_available_at": "2023-03-13",
+    "last_available_at": "2023-08-10",
     "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-20",
     "last_date": "2024-02-29",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-03-20",
     "fec_url": "https://www.fec.gov/data/committee/C00004812/?cycle=2024"
    }
   ]

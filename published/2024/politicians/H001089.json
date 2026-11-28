@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "H001089",
  "name": "Josh Hawley",
  "chamber": "senate",
@@ -78,33 +78,39 @@
     "committee_id": "C00448696",
     "name": "SENATE CONSERVATIVES FUND",
     "committee_type": "W",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 56123.0,
     "n_transactions": 18,
     "first_date": "2023-02-06",
     "last_date": "2024-05-29",
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2024-06-20",
     "fec_url": "https://www.fec.gov/data/committee/C00448696/?cycle=2024"
    },
    {
     "committee_id": "C00247403",
     "name": "NORPAC",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 35086.0,
     "n_transactions": 1,
     "first_date": "2024-03-19",
     "last_date": "2024-03-19",
+    "first_available_at": "2024-04-04",
+    "last_available_at": "2024-04-04",
     "fec_url": "https://www.fec.gov/data/committee/C00247403/?cycle=2024"
    },
    {
     "committee_id": "C00837435",
     "name": "2024 THUNE REPUBLICAN SENATE VICTORY",
     "committee_type": "N",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 17100.0,
     "n_transactions": 4,
     "first_date": "2024-02-29",
     "last_date": "2024-03-29",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
     "fec_url": "https://www.fec.gov/data/committee/C00837435/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 2,
     "first_date": "2023-12-12",
     "last_date": "2024-09-17",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-10-17",
     "fec_url": "https://www.fec.gov/data/committee/C00000901/?cycle=2024"
    },
    {
@@ -127,6 +135,8 @@
     "n_transactions": 2,
     "first_date": "2024-05-31",
     "last_date": "2024-10-24",
+    "first_available_at": "2024-08-26",
+    "last_available_at": "2025-03-19",
     "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
    },
    {
@@ -138,6 +148,8 @@
     "n_transactions": 2,
     "first_date": "2023-02-16",
     "last_date": "2023-02-16",
+    "first_available_at": "2023-03-19",
+    "last_available_at": "2023-03-19",
     "fec_url": "https://www.fec.gov/data/committee/C00235655/?cycle=2024"
    },
    {
@@ -149,6 +161,8 @@
     "n_transactions": 2,
     "first_date": "2024-03-07",
     "last_date": "2024-03-07",
+    "first_available_at": "2024-04-10",
+    "last_available_at": "2024-04-10",
     "fec_url": "https://www.fec.gov/data/committee/C00296640/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 3,
     "first_date": "2023-12-13",
     "last_date": "2024-03-14",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-12-23",
     "fec_url": "https://www.fec.gov/data/committee/C00379479/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 2,
     "first_date": "2024-07-11",
     "last_date": "2024-07-11",
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-07-23",
     "fec_url": "https://www.fec.gov/data/committee/C00413948/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2023-02-15",
     "last_date": "2023-02-15",
+    "first_available_at": "2023-07-29",
+    "last_available_at": "2023-07-29",
     "fec_url": "https://www.fec.gov/data/committee/C00442368/?cycle=2024"
    }
   ]

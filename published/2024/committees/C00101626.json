@@ -1,0 +1,129 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00101626",
+ "name": "VIRGINIA BANKERS ASSOCIATION FEDERAL PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00101626/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "VIRGINIA BANKERS ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 418998.5,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 406391.97,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 12606.53,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 411356.71,
+  "contributions_to_candidates_and_committees": 1936.55,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 409798.36,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 37000.0,
+  "n_committees": 4,
+  "top": [
+   {
+    "committee_id": "C00101626",
+    "name": "VIRGINIA BANKERS ASSOCIATION FEDERAL PAC",
+    "kind": "transfer_from_affiliate",
+    "amount": 30000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00101626/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009639",
+    "name": "TRUIST FINANCIAL CORPORATION FEDERAL, STATE & LOCAL POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-18",
+    "last_available_at": "2024-06-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00009639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00151563",
+    "name": "DOLLAR SAVINGS BANK POLITICAL ACTION COMMITTEE (DOLPAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-07",
+    "last_available_at": "2024-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00151563/?cycle=2024"
+   },
+   {
+    "committee_id": "C00334193",
+    "name": "FIRST CITIZENS BANCSHARES INC POLITICAL ACTION COMMITTEE (FIRST CITIZENS BANCSHARES PAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00334193/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 436.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "W000804",
+    "amount": 436.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-15",
+    "last_date": "2024-10-15",
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

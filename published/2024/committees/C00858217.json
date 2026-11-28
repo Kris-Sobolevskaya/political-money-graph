@@ -1,0 +1,126 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00858217",
+ "name": "RENEWABLE FUELS NEBRASKA PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00858217/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "RENEWABLE FUELS NEBRASKA"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 9183.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 8183.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4739.11,
+  "contributions_to_candidates_and_committees": 4420.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 4443.89,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00093963",
+    "name": "ARCHER DANIELS MIDLAND COMPANY - ADM PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-17",
+    "last_available_at": "2024-07-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00093963/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2420.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "R000618",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-30",
+    "last_date": "2024-08-30",
+    "first_available_at": "2024-10-02",
+    "last_available_at": "2024-10-02"
+   },
+   {
+    "bioguide": "C001119",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-09",
+    "last_date": "2024-09-09",
+    "first_available_at": "2024-10-02",
+    "last_available_at": "2024-10-02"
+   },
+   {
+    "bioguide": "M001215",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-24",
+    "last_date": "2024-07-24",
+    "first_available_at": "2024-10-02",
+    "last_available_at": "2024-10-02"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 420.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-30",
+    "last_date": "2024-08-30",
+    "first_available_at": "2024-10-02",
+    "last_available_at": "2024-10-02"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

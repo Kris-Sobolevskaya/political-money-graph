@@ -1,0 +1,195 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00439398",
+ "name": "TEXAS FIRST PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00439398/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "CUELLAR"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 165291.82,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 68505.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 95500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1286.82,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 141428.52,
+  "contributions_to_candidates_and_committees": 15000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 59584.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 86500.0,
+  "n_committees": 22,
+  "top": [
+   {
+    "committee_id": "C00000729",
+    "name": "AMERICAN DENTAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-04-23",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00000729/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2025-03-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00068692",
+    "name": "FEDEX CORPORATION POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-04-17",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00068692/?cycle=2024"
+   },
+   {
+    "committee_id": "C00078451",
+    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-16",
+    "last_available_at": "2024-01-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00078451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00274431",
+    "name": "UNITEDHEALTH GROUP INCORPORATED PAC (UNITEDHEALTH GROUP PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-25",
+    "last_available_at": "2024-04-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00274431/?cycle=2024"
+   },
+   {
+    "committee_id": "C00284885",
+    "name": "THE HOME DEPOT INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-19",
+    "last_available_at": "2023-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00284885/?cycle=2024"
+   },
+   {
+    "committee_id": "C00304832",
+    "name": "CONSTELLATION BRANDS INC POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-08",
+    "last_available_at": "2024-04-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00304832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00305318",
+    "name": "BLUE DOG POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00305318/?cycle=2024"
+   },
+   {
+    "committee_id": "C00382150",
+    "name": "THE GEO GROUP, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-10",
+    "last_available_at": "2023-04-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00382150/?cycle=2024"
+   },
+   {
+    "committee_id": "C00382796",
+    "name": "LHC GROUP, INC. PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2023-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00382796/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 15000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "C001063",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-04-04",
+    "last_date": "2024-11-08",
+    "first_available_at": "2024-05-20",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "C001101",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-15",
+    "last_date": "2023-09-15",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

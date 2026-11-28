@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00862177",
+ "name": "ADAM GRAY VICTORY FUND 2026",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00862177/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "J",
+   "label": "Joint fundraiser"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 313845.52,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 67253.52,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 241592.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 313845.52,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 236625.0,
+  "n_committees": 13,
+  "top": [
+   {
+    "committee_id": "C00213512",
+    "name": "NANCY PELOSI FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00213512/?cycle=2024"
+   },
+   {
+    "committee_id": "C00343871",
+    "name": "SCHIFF FOR SENATE",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-09-10",
+    "last_available_at": "2025-09-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00343871/?cycle=2024"
+   },
+   {
+    "committee_id": "C00503052",
+    "name": "JEFFRIES FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00503052/?cycle=2024"
+   },
+   {
+    "committee_id": "C00850420",
+    "name": "CISNEROS FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 45000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00850420/?cycle=2024"
+   },
+   {
+    "committee_id": "C00510461",
+    "name": "PETE AGUILAR FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-02-18",
+    "last_available_at": "2025-02-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00510461/?cycle=2024"
+   },
+   {
+    "committee_id": "C00541888",
+    "name": "KATHERINE CLARK FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00541888/?cycle=2024"
+   },
+   {
+    "committee_id": "C00271338",
+    "name": "AMERIPAC: THE FUND FOR A GREATER AMERICA",
+    "kind": "contribution",
+    "amount": 4300.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00271338/?cycle=2024"
+   },
+   {
+    "committee_id": "C00764233",
+    "name": "DEFEND THE VOTE",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-03",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00764233/?cycle=2024"
+   },
+   {
+    "committee_id": "C00857417",
+    "name": "LUZ RIVAS FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00857417/?cycle=2024"
+   },
+   {
+    "committee_id": "C00848937",
+    "name": "BAN ASSAULT WEAPONS NOW PAC",
+    "kind": "contribution",
+    "amount": 1700.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00848937/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4404.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "G000605",
+    "amount": 4404.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-30",
+    "last_date": "2024-06-30",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

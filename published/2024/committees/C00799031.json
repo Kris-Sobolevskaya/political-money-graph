@@ -1,0 +1,126 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00799031",
+ "name": "UNITED DEMOCRACY PROJECT ('UDP')",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00799031/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 87176557.14,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 85770677.06,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1405880.08,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 61373652.54,
+  "contributions_to_candidates_and_committees": 3550000.0,
+  "independent_expenditures": 37859810.12,
+  "cash_on_hand_end": 28802895.1,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 13980903.77,
+  "oppose_total": 5019397.9,
+  "support": [
+   {
+    "bioguide": "L000606",
+    "amount": 4682560.29,
+    "n_expenditures": 18,
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-06-21"
+   },
+   {
+    "bioguide": "E000301",
+    "amount": 4218074.08,
+    "n_expenditures": 29,
+    "first_available_at": "2024-04-04",
+    "last_available_at": "2024-05-10"
+   },
+   {
+    "bioguide": "B001324",
+    "amount": 3356279.25,
+    "n_expenditures": 41,
+    "first_available_at": "2024-05-31",
+    "last_available_at": "2024-08-06"
+   },
+   {
+    "bioguide": "G000585",
+    "amount": 1723990.15,
+    "n_expenditures": 12,
+    "first_available_at": "2024-10-09",
+    "last_available_at": "2024-11-01"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "M001241",
+    "amount": 4615288.76,
+    "n_expenditures": 23,
+    "first_available_at": "2024-02-04",
+    "last_available_at": "2024-03-01"
+   },
+   {
+    "bioguide": "M001184",
+    "amount": 319783.3,
+    "n_expenditures": 2,
+    "first_available_at": "2024-05-10",
+    "last_available_at": "2024-05-22"
+   },
+   {
+    "bioguide": "L000606",
+    "amount": 84325.84,
+    "n_expenditures": 1,
+    "first_available_at": "2024-06-12",
+    "last_available_at": "2024-06-12"
+   }
+  ]
+ }
+}

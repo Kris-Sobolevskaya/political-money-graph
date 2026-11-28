@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00033704",
+ "name": "FMC CORPORATION GOOD GOVERNMENT PROGRAM",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00033704/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "FMC CORPORATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 101012.24,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 101012.24,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 31015.0,
+  "contributions_to_candidates_and_committees": 31000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 191874.48,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 18500.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "B001303",
+    "amount": 6000.0,
+    "n_transactions": 5,
+    "first_date": "2023-09-15",
+    "last_date": "2024-05-15",
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-06-20"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-08-31",
+    "last_date": "2023-08-31",
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-01-19"
+   },
+   {
+    "bioguide": "S001148",
+    "amount": 2500.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-31",
+    "last_date": "2024-05-15",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-06-20"
+   },
+   {
+    "bioguide": "B000490",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-11-14",
+    "last_date": "2023-11-14",
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-01-19"
+   },
+   {
+    "bioguide": "C001059",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-31",
+    "last_date": "2023-08-31",
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-01-19"
+   },
+   {
+    "bioguide": "P000613",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-31",
+    "last_date": "2023-08-31",
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-01-19"
+   },
+   {
+    "bioguide": "T000467",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-15",
+    "last_date": "2023-09-15",
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-01-19"
+   },
+   {
+    "bioguide": "T000478",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-19",
+    "last_date": "2023-05-19",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2023-07-27"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

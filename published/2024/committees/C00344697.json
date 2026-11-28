@@ -1,0 +1,83 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00344697",
+ "name": "LANGEVIN FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00344697/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "OCEAN STATE POLITICAL ACTION COMMITTEE"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 9260.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "W000802",
+    "amount": 2260.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-24",
+    "last_date": "2023-08-22",
+    "first_available_at": "2023-04-15",
+    "last_available_at": "2023-10-15"
+   },
+   {
+    "bioguide": "A000380",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-28",
+    "last_date": "2024-11-04",
+    "first_available_at": "2023-10-15",
+    "last_available_at": "2025-02-01"
+   },
+   {
+    "bioguide": "M001223",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-20",
+    "last_date": "2024-03-29",
+    "first_available_at": "2023-10-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "S001150",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-23",
+    "last_date": "2023-06-23",
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15"
+   },
+   {
+    "bioguide": "S001223",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-23",
+    "last_date": "2023-06-23",
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

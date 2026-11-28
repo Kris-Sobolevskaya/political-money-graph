@@ -1,0 +1,130 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00382275",
+ "name": "BUTLER SNOW POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00382275/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 23621.41,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 23121.41,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 500.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 97500.0,
+  "contributions_to_candidates_and_committees": 44000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 3370.45,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 14000.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "G000591",
+    "amount": 4500.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-11",
+    "last_date": "2024-09-17",
+    "first_available_at": "2024-01-08",
+    "last_available_at": "2024-10-08"
+   },
+   {
+    "bioguide": "W000437",
+    "amount": 4000.0,
+    "n_transactions": 1,
+    "first_date": "2023-02-07",
+    "last_date": "2023-02-07",
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2023-07-07"
+   },
+   {
+    "bioguide": "E000235",
+    "amount": 2500.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-05",
+    "last_date": "2023-08-18",
+    "first_available_at": "2023-07-07",
+    "last_available_at": "2024-01-08"
+   },
+   {
+    "bioguide": "C001053",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-14",
+    "last_date": "2024-10-14",
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "K000388",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-20",
+    "last_date": "2024-08-20",
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-08"
+   },
+   {
+    "bioguide": "T000193",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-16",
+    "last_date": "2024-10-16",
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

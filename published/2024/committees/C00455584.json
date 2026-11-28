@@ -1,0 +1,127 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00455584",
+ "name": "OFFSHORE MARINE SERVICE ASSOCIATION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00455584/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": "OFFSHORE MARINE SERVICE ASSOCIATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 22500.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 17500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 5000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 19900.0,
+  "contributions_to_candidates_and_committees": 19900.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 9452.15,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 5000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00424366",
+    "name": "HORNBECK OFFSHORE SERVICES INC POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-11",
+    "last_available_at": "2024-01-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00424366/?cycle=2024"
+   },
+   {
+    "committee_id": "C00627679",
+    "name": "JACKSON OFFSHORE OPERATORS LLC PAC",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-12",
+    "last_available_at": "2023-12-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00627679/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 11600.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "C000127",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-30",
+    "last_date": "2024-02-02",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-04-17"
+   },
+   {
+    "bioguide": "C001087",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-19",
+    "last_date": "2024-09-19",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   },
+   {
+    "bioguide": "G000559",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-23",
+    "last_date": "2024-08-23",
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

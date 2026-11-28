@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00692343",
+ "name": "TEAM RICK SCOTT",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00692343/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "J",
+   "label": "Joint fundraiser"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 11996118.05,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 11673647.46,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 314300.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 8170.59,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 11979625.65,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 70565.16,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 203552.0,
+  "n_committees": 55,
+  "top": [
+   {
+    "committee_id": "C00345132",
+    "name": "REPUBLICAN JEWISH COALITION POLITICAL ACTION COMMITTEE (RJC-PAC)",
+    "kind": "contribution",
+    "amount": 16600.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00345132/?cycle=2024"
+   },
+   {
+    "committee_id": "C00544908",
+    "name": "BRIGHTLINE HOLDINGS LLC PAC (BRIGHTLINE PAC)",
+    "kind": "contribution",
+    "amount": 14000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-06",
+    "last_available_at": "2025-01-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00544908/?cycle=2024"
+   },
+   {
+    "committee_id": "C00234120",
+    "name": "UNITED STATES SUGAR CORPORATION EMPLOYEE STOCK OWNERSHIP PLAN POLITICAL ACTION COMMITTEE,",
+    "kind": "contribution",
+    "amount": 11600.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-15",
+    "last_available_at": "2024-03-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00234120/?cycle=2024"
+   },
+   {
+    "committee_id": "C00283572",
+    "name": "FLORIDA FARM BUREAU FEDERATION FEDPAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-14",
+    "last_available_at": "2024-04-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00283572/?cycle=2024"
+   },
+   {
+    "committee_id": "C00347955",
+    "name": "LIFEPOINT HEALTH PAC - THE PAC OF LIFEPOINT CORPORATE SERVICES, GENERAL PARTNERSHIP (LCSGP) AND FACILITIES WHICH ARE SUBSIDIARIES OF LIFEPOINT HEALTH (COLLECTIVELY LIFEPOINT)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00347955/?cycle=2024"
+   },
+   {
+    "committee_id": "C00382150",
+    "name": "THE GEO GROUP, INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-02-06",
+    "last_available_at": "2023-02-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00382150/?cycle=2024"
+   },
+   {
+    "committee_id": "C00540054",
+    "name": "NEBRASKA SANDHILLS PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-09-20",
+    "last_available_at": "2023-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00540054/?cycle=2024"
+   },
+   {
+    "committee_id": "C00714329",
+    "name": "TRANSDIGM GROUP INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-07",
+    "last_available_at": "2024-06-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00714329/?cycle=2024"
+   },
+   {
+    "committee_id": "C00762682",
+    "name": "STEER PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-25",
+    "last_available_at": "2024-01-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00762682/?cycle=2024"
+   },
+   {
+    "committee_id": "C00821058",
+    "name": "ALABAMA FIRST PAC",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00821058/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 116957.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "S001217",
+    "amount": 116957.0,
+    "n_transactions": 6,
+    "first_date": "2024-01-30",
+    "last_date": "2024-03-31",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00523613",
+ "name": "DEXTER APACHE HOLDINGS INC PAC ('DEXTER APACHE PAC')",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00523613/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "DEXTER APACHE HOLDINGS INC"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 17894.98,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 17894.98,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 23027.7,
+  "contributions_to_candidates_and_committees": 23000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 10271.53,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 13000.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "J000294",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-11",
+    "last_date": "2024-07-11",
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "B001261",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-10-17",
+    "last_date": "2024-07-02",
+    "first_available_at": "2024-01-11",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "N000015",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_date": "2023-02-14",
+    "last_date": "2024-02-04",
+    "first_available_at": "2023-07-12",
+    "last_available_at": "2024-04-04"
+   },
+   {
+    "bioguide": "B001260",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-04",
+    "last_date": "2024-02-04",
+    "first_available_at": "2024-04-04",
+    "last_available_at": "2024-04-04"
+   },
+   {
+    "bioguide": "B001296",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-07-02",
+    "last_date": "2024-07-02",
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "K000376",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-13",
+    "last_date": "2024-05-13",
+    "first_available_at": "2024-07-02",
+    "last_available_at": "2024-07-02"
+   },
+   {
+    "bioguide": "S001195",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-04",
+    "last_date": "2024-02-04",
+    "first_available_at": "2024-04-04",
+    "last_available_at": "2024-04-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

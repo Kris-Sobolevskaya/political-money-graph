@@ -1,0 +1,90 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00871988",
+ "name": "VOICE FOR NEW YORK",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00871988/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 438500.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 363500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 75000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 430084.13,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 233340.0,
+  "cash_on_hand_end": 8415.87,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 150050.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "R000622",
+    "amount": 76371.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 73679.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-10-16"
+   }
+  ],
+  "oppose": []
+ }
+}

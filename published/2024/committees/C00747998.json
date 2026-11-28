@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00747998",
+ "name": "CARE IN ACTION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00747998/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 6125055.78,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 3849455.78,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2250000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 25600.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 5210068.15,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 4501895.04,
+  "cash_on_hand_end": 1287759.26,
+  "debts_owed": 63179.08
+ },
+ "funded_by_committees": {
+  "total": 1400000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00693382",
+    "name": "DEMOCRACY PAC",
+    "kind": "contribution",
+    "amount": 1200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00693382/?cycle=2024"
+   },
+   {
+    "committee_id": "C00885137",
+    "name": "SPEAK UP PAC",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00885137/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 1400.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "M001227",
+    "amount": 1400.0,
+    "n_expenditures": 1,
+    "first_available_at": "2023-02-19",
+    "last_available_at": "2023-02-19"
+   }
+  ],
+  "oppose": []
+ }
+}

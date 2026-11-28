@@ -1,0 +1,192 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00074450",
+ "name": "REPUBLICAN PARTY OF WISCONSIN",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00074450/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "GROW THE MAJORITY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 18883697.29,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2655551.79,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 226841.41,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 14402284.46,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1599019.63,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 19815210.04,
+  "contributions_to_candidates_and_committees": 402069.77,
+  "independent_expenditures": 302564.16,
+  "cash_on_hand_end": 258366.74,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 14242315.0,
+  "n_committees": 34,
+  "top": [
+   {
+    "committee_id": "C00003418",
+    "name": "REPUBLICAN NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 8438750.0,
+    "n_transactions": 26,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2025-04-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00003418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027466",
+    "name": "NRSC",
+    "kind": "transfer_from_affiliate",
+    "amount": 1650000.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
+   },
+   {
+    "committee_id": "C00867937",
+    "name": "TRUMP 47 COMMITTEE, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 1258516.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00867937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00828541",
+    "name": "NEVER SURRENDER, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 847000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00828541/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837518",
+    "name": "NRSC VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 721461.0,
+    "n_transactions": 14,
+    "first_available_at": "2023-10-14",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837518/?cycle=2024"
+   },
+   {
+    "committee_id": "C00875583",
+    "name": "HOVDE VICTORY COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 518618.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-09-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00875583/?cycle=2024"
+   },
+   {
+    "committee_id": "C00686980",
+    "name": "STEIL VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 324532.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-08-02",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00686980/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 265000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00610212",
+    "name": "WAGING PEACE",
+    "kind": "contribution",
+    "amount": 45230.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00610212/?cycle=2024"
+   },
+   {
+    "committee_id": "C00875518",
+    "name": "TONY WIED FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 37300.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00875518/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 3985.71,
+  "oppose_total": 3383.92,
+  "support": [
+   {
+    "bioguide": "S001213",
+    "amount": 3985.71,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "B001230",
+    "amount": 3383.92,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-31"
+   }
+  ]
+ }
+}

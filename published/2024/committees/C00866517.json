@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00866517",
+ "name": "GO AMERICA PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00866517/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 41785.28,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 25894.98,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 15584.38,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 305.92,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 40424.9,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 21299.33,
+  "cash_on_hand_end": 1360.38,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 15584.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00577999",
+    "name": "BANKS FOR SENATE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-25",
+    "last_available_at": "2024-10-25",
+    "fec_url": "https://www.fec.gov/data/committee/C00577999/?cycle=2024"
+   },
+   {
+    "committee_id": "C00420745",
+    "name": "PROMOTING AMERICAN VALUES PAC",
+    "kind": "contribution",
+    "amount": 5584.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00420745/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 9000.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "E000300",
+    "amount": 9000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-31",
+    "last_available_at": "2024-10-31"
+   }
+  ],
+  "oppose": []
+ }
+}

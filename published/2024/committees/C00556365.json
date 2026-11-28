@@ -1,0 +1,136 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00556365",
+ "name": "KATKO FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00556365/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "ZELDIN KATKO VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2023-12-31",
+  "receipts": 4538.94,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4538.94,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 907211.72,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": -13400.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00416685",
+    "name": "BSA BUSINESS SOFTWARE ALLIANCE, INC. PAC (BSA PAC)",
+    "kind": "contribution",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-01-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00416685/?cycle=2024"
+   },
+   {
+    "committee_id": "C00397851",
+    "name": "CENTENE CORPORATION POLITICAL ACTION COMMITTEE (CENTENE PAC)",
+    "kind": "contribution",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00397851/?cycle=2024"
+   },
+   {
+    "committee_id": "C00194746",
+    "name": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": -2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-26",
+    "last_available_at": "2023-07-26",
+    "fec_url": "https://www.fec.gov/data/committee/C00194746/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "kind": "contribution",
+    "amount": -5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2023-05-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00431403",
+    "name": "VOTE TO ELECT REPUBLICANS NOW PAC",
+    "kind": "contribution",
+    "amount": -5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00431403/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "L000598",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-29",
+    "last_date": "2023-03-29",
+    "first_available_at": "2023-04-14",
+    "last_available_at": "2023-04-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00831313",
+ "name": "ASSOCIATION FOR COMMUNITY AFFILIATED PLANS POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00831313/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 21850.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 21850.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 17065.0,
+  "contributions_to_candidates_and_committees": 17000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 4785.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00829713",
+    "name": "CARESOURCE MISSION POLITICAL ACTION COMMITTEE (CARESOURCE MISSION PAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-22",
+    "last_available_at": "2024-02-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00829713/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 10000.0,
+  "n_members": 9,
+  "members": [
+   {
+    "bioguide": "D000197",
+    "amount": 1500.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-12",
+    "last_date": "2024-09-20",
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17"
+   },
+   {
+    "bioguide": "F000466",
+    "amount": 1500.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-13",
+    "last_date": "2024-09-26",
+    "first_available_at": "2023-07-13",
+    "last_available_at": "2024-10-17"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-29",
+    "last_date": "2024-01-29",
+    "first_available_at": "2024-02-14",
+    "last_available_at": "2024-02-14"
+   },
+   {
+    "bioguide": "B001257",
+    "amount": 1000.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-19",
+    "last_date": "2024-09-24",
+    "first_available_at": "2024-10-17",
+    "last_available_at": "2024-10-17"
+   },
+   {
+    "bioguide": "C001066",
+    "amount": 1000.0,
+    "n_transactions": 3,
+    "first_date": "2024-04-30",
+    "last_date": "2024-06-05",
+    "first_available_at": "2024-05-16",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "G000558",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-08",
+    "last_date": "2024-05-08",
+    "first_available_at": "2024-06-13",
+    "last_available_at": "2024-06-13"
+   },
+   {
+    "bioguide": "P000034",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-04",
+    "last_date": "2024-03-04",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "S001216",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19"
+   },
+   {
+    "bioguide": "U000040",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-31",
+    "last_date": "2023-07-31",
+    "first_available_at": "2024-01-19",
+    "last_available_at": "2024-01-19"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

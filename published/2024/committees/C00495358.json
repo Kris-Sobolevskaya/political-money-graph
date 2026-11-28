@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00495358",
+ "name": "KAINE FOR VIRGINIA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00495358/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "S",
+   "label": "Senate"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "KAINE VICTORY FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 7031748.0,
+  "n_committees": 458,
+  "top": [
+   {
+    "committee_id": "C00833350",
+    "name": "KAINE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 4135200.0,
+    "n_transactions": 22,
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00833350/?cycle=2024"
+   },
+   {
+    "committee_id": "C00695940",
+    "name": "KAINE FOR COMMON GROUND PAC",
+    "kind": "transfer_from_affiliate",
+    "amount": 470500.0,
+    "n_transactions": 8,
+    "first_available_at": "2025-04-11",
+    "last_available_at": "2025-04-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00695940/?cycle=2024"
+   },
+   {
+    "committee_id": "C00834044",
+    "name": "JUSTICE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 73030.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-07",
+    "last_available_at": "2024-07-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00834044/?cycle=2024"
+   },
+   {
+    "committee_id": "C00839456",
+    "name": "SENATE IMPACT 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 72840.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-06",
+    "last_available_at": "2024-09-21",
+    "fec_url": "https://www.fec.gov/data/committee/C00839456/?cycle=2024"
+   },
+   {
+    "committee_id": "C00887273",
+    "name": "WA SENATE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 54613.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00887273/?cycle=2024"
+   },
+   {
+    "committee_id": "C00832113",
+    "name": "BLUE SENATE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 31760.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-06",
+    "last_available_at": "2024-01-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00832113/?cycle=2024"
+   },
+   {
+    "committee_id": "C00875989",
+    "name": "ILLINOIS VIRGINIA VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 21252.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00875989/?cycle=2024"
+   },
+   {
+    "committee_id": "C00885830",
+    "name": "VA VICTORY 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 17066.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-11-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00885830/?cycle=2024"
+   },
+   {
+    "committee_id": "C00877969",
+    "name": "DEM SENATE VICTORY 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 15000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00877969/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000608",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-07",
+    "last_date": "2024-11-07",
+    "first_available_at": "2026-04-22",
+    "last_available_at": "2026-04-22"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

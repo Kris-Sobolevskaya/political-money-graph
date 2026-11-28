@@ -1,0 +1,106 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00587923",
+ "name": "AMERICAN SOCIETY FOR METABOLIC AND BARIATRIC SURGERY POLITICAL ACTION COMMITTEE, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00587923/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "AMERICAN SOCIETY FOR METABOLIC AND BARIATRIC SURGERY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 38361.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 38361.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 63085.17,
+  "contributions_to_candidates_and_committees": 15800.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 151351.93,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 12500.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "A000369",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-23",
+    "last_date": "2024-10-22",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "B001303",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-04",
+    "last_date": "2023-12-04",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "R000599",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-20",
+    "last_date": "2024-05-20",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

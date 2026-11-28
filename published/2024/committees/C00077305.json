@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00077305",
+ "name": "ALABAMA POWER CO EMPLOYEES FEDERAL POLITICAL ACTION CMTE (APC EMPLOYEES FEDERAL PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00077305/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "ALABAMA POWER COMPANY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 188257.89,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 177975.14,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 10282.75,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 189356.0,
+  "contributions_to_candidates_and_committees": 188000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 253941.08,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 62500.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "A000055",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-04-11",
+    "last_date": "2023-07-13",
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "M001212",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_date": "2023-06-20",
+    "last_date": "2023-07-13",
+    "first_available_at": "2023-07-19",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "P000609",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-23",
+    "last_date": "2023-07-13",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "R000575",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-03-10",
+    "last_date": "2023-07-13",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "S001185",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-10",
+    "last_date": "2023-06-20",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-07-19"
+   },
+   {
+    "bioguide": "S001220",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-03-10",
+    "last_date": "2023-07-13",
+    "first_available_at": "2023-04-20",
+    "last_available_at": "2023-08-18"
+   },
+   {
+    "bioguide": "F000481",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-30",
+    "last_date": "2024-04-30",
+    "first_available_at": "2024-05-17",
+    "last_available_at": "2024-05-17"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

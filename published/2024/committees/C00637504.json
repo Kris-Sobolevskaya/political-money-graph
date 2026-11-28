@@ -1,0 +1,155 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00637504",
+ "name": "SOCIAL SECURITY WORKS PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00637504/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "M",
+   "label": "Membership organization"
+  },
+  "connected_organization": "SOCIAL SECURITY WORKS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 14046.48,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 14046.48,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 14280.64,
+  "contributions_to_candidates_and_committees": 8250.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 2279.53,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1095.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00412304",
+    "name": "MONTANANS FOR TESTER",
+    "kind": "contribution",
+    "amount": 450.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-05-23",
+    "last_available_at": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00412304/?cycle=2024"
+   },
+   {
+    "committee_id": "C00638767",
+    "name": "CORI BUSH FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 420.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00638767/?cycle=2024"
+   },
+   {
+    "committee_id": "C00637504",
+    "name": "SOCIAL SECURITY WORKS PAC",
+    "kind": "contribution",
+    "amount": 225.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00637504/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 950.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "S001201",
+    "amount": 300.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-14",
+    "last_date": "2023-12-14",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "A000382",
+    "amount": 225.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-05",
+    "last_date": "2024-09-06",
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 225.0,
+    "n_transactions": 2,
+    "first_date": "2024-10-12",
+    "last_date": "2024-10-13",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-24",
+    "last_date": "2024-10-24",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "R000622",
+    "amount": 100.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-24",
+    "last_date": "2024-10-24",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

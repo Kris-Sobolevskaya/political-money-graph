@@ -1,0 +1,134 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00853861",
+ "name": "GLCF, INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00853861/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "TEAM ROGERS"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 22577434.63,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 18177434.63,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 4180000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 220000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 22445902.75,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 21184890.58,
+  "cash_on_hand_end": 131531.88,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 3180000.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00876409",
+    "name": "NHA ACTION",
+    "kind": "contribution",
+    "amount": 1750000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00876409/?cycle=2024"
+   },
+   {
+    "committee_id": "C00884262",
+    "name": "CONSERVATIVE MAJORITY PROJECT SUPER PAC",
+    "kind": "contribution",
+    "amount": 800000.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00884262/?cycle=2024"
+   },
+   {
+    "committee_id": "C00874370",
+    "name": "MISSION IOWA",
+    "kind": "contribution",
+    "amount": 300000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00874370/?cycle=2024"
+   },
+   {
+    "committee_id": "C00847145",
+    "name": "STATE ACTION FUND PAC INC.",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00847145/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489856",
+    "name": "ESAFUND",
+    "kind": "contribution",
+    "amount": 130000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-16",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00489856/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 4488561.58,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "S001208",
+    "amount": 4488561.58,
+    "n_expenditures": 12,
+    "first_available_at": "2024-08-17",
+    "last_available_at": "2024-11-05"
+   }
+  ]
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00369058",
+ "name": "VAN SCOYOC ASSOCIATES, INC. PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00369058/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "VAN SCOYOC ASSOCIATES"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 60010.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 60010.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 67277.34,
+  "contributions_to_candidates_and_committees": 67142.04,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 37313.19,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 960.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00369058",
+    "name": "VAN SCOYOC ASSOCIATES, INC. PAC",
+    "kind": "contribution",
+    "amount": 960.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2023-11-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00369058/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 11188.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "B001299",
+    "amount": 4366.0,
+    "n_transactions": 2,
+    "first_date": "2024-02-13",
+    "last_date": "2024-02-13",
+    "first_available_at": "2024-03-20",
+    "last_available_at": "2024-03-20"
+   },
+   {
+    "bioguide": "S001195",
+    "amount": 2567.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-24",
+    "last_date": "2023-05-24",
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2023-06-20"
+   },
+   {
+    "bioguide": "K000384",
+    "amount": 1722.0,
+    "n_transactions": 2,
+    "first_date": "2024-10-29",
+    "last_date": "2024-10-29",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "P000613",
+    "amount": 1706.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-22",
+    "last_date": "2024-05-22",
+    "first_available_at": "2024-06-18",
+    "last_available_at": "2024-06-18"
+   },
+   {
+    "bioguide": "C001055",
+    "amount": 827.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-22",
+    "last_date": "2023-06-22",
+    "first_available_at": "2023-07-20",
+    "last_available_at": "2023-07-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

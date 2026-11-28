@@ -1,0 +1,115 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00263483",
+ "name": "S&T BANK POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00263483/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "S&T BANK POLITICAL ACTION COMMITTEE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 19550.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 19550.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 21121.25,
+  "contributions_to_candidates_and_committees": 10850.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 449.61,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 3750.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "R000610",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-24",
+    "last_date": "2023-07-24",
+    "first_available_at": "2024-01-05",
+    "last_available_at": "2024-01-05"
+   },
+   {
+    "bioguide": "M001204",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-13",
+    "last_date": "2024-08-13",
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03"
+   },
+   {
+    "bioguide": "T000467",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-27",
+    "last_date": "2023-06-27",
+    "first_available_at": "2023-07-05",
+    "last_available_at": "2023-07-05"
+   },
+   {
+    "bioguide": "M001243",
+    "amount": 250.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-11",
+    "last_date": "2023-10-11",
+    "first_available_at": "2024-01-05",
+    "last_available_at": "2024-01-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

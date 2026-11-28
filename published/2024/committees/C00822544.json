@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00822544",
+ "name": "ASTRANIS SPACE TECHNOLOGIES CORP. POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00822544/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "ASTRANIS SPACE TECHNOLOGIES CORP."
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 59076.49,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 57376.49,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1700.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 39500.58,
+  "contributions_to_candidates_and_committees": 37800.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 33860.29,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 23800.0,
+  "n_members": 5,
+  "members": [
+   {
+    "bioguide": "M001143",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-26",
+    "last_date": "2024-03-26",
+    "first_available_at": "2024-04-11",
+    "last_available_at": "2024-04-11"
+   },
+   {
+    "bioguide": "C000059",
+    "amount": 8300.0,
+    "n_transactions": 5,
+    "first_date": "2023-05-02",
+    "last_date": "2024-11-25",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "V000129",
+    "amount": 4500.0,
+    "n_transactions": 4,
+    "first_date": "2023-05-04",
+    "last_date": "2024-06-12",
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-07-13"
+   },
+   {
+    "bioguide": "D000600",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-26",
+    "last_date": "2024-08-26",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "W000809",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-26",
+    "last_date": "2024-08-26",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00120055",
+ "name": "MARYLAND REPUBLICAN STATE CENTRAL COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00120055/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "TRUMP VICTORY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 5528025.41,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 43756.75,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1559879.52,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 3923867.14,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 522.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 5521569.0,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 15124.75,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 4997710.0,
+  "n_committees": 17,
+  "top": [
+   {
+    "committee_id": "C00867937",
+    "name": "TRUMP 47 COMMITTEE, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 1637578.0,
+    "n_transactions": 6,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2025-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00867937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00027466",
+    "name": "NRSC",
+    "kind": "transfer_from_affiliate",
+    "amount": 1370000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2025-05-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00027466/?cycle=2024"
+   },
+   {
+    "committee_id": "C00869024",
+    "name": "HOGAN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 821855.0,
+    "n_transactions": 3,
+    "first_available_at": "2025-01-29",
+    "last_available_at": "2025-01-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00869024/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837518",
+    "name": "NRSC VICTORY",
+    "kind": "transfer_from_affiliate",
+    "amount": 696995.0,
+    "n_transactions": 12,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837518/?cycle=2024"
+   },
+   {
+    "committee_id": "C00435974",
+    "name": "ANDY HARRIS FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 255000.0,
+    "n_transactions": 6,
+    "first_available_at": "2023-08-04",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00435974/?cycle=2024"
+   },
+   {
+    "committee_id": "C00075820",
+    "name": "NRCC",
+    "kind": "transfer_from_affiliate",
+    "amount": 110000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00075820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003418",
+    "name": "REPUBLICAN NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 67900.0,
+    "n_transactions": 7,
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00003418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00858191",
+    "name": "ANDY HARRIS VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 15212.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00858191/?cycle=2024"
+   },
+   {
+    "committee_id": "C00733329",
+    "name": "BYRON DONALDS FOR CONGRESS",
+    "kind": "transfer_from_affiliate",
+    "amount": 8000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00733329/?cycle=2024"
+   },
+   {
+    "committee_id": "C00303024",
+    "name": "LOCKHEED MARTIN CORPORATION EMPLOYEES' POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-18",
+    "last_available_at": "2023-05-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00303024/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 10000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "H001052",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-11-15",
+    "last_date": "2024-11-15",
+    "first_available_at": "2025-01-25",
+    "last_available_at": "2025-01-25"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-31",
+    "last_date": "2024-10-31",
+    "first_available_at": "2025-01-25",
+    "last_available_at": "2025-01-25"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

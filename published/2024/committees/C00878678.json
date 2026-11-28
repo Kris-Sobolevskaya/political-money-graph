@@ -1,0 +1,94 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00878678",
+ "name": "FIGHT FOR FLORIDA PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00878678/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 410000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 210000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 200000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 408013.84,
+  "contributions_to_candidates_and_committees": 25000.0,
+  "independent_expenditures": 296427.94,
+  "cash_on_hand_end": 1986.16,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 200000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00444968",
+    "name": "FRIENDS OF BILL POSEY",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-10",
+    "last_available_at": "2024-07-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00444968/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 296427.94,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "H001099",
+    "amount": 296427.94,
+    "n_expenditures": 9,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-08-15"
+   }
+  ],
+  "oppose": []
+ }
+}

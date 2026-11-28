@@ -1,0 +1,151 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00076737",
+ "name": "SOUTHWEST GAS CORPORATION POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00076737/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "SOUTHWEST GAS CORPORATION"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 109626.56,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 109626.56,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 86310.0,
+  "contributions_to_candidates_and_committees": 74500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 103355.16,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 50000.0,
+  "n_members": 8,
+  "members": [
+   {
+    "bioguide": "C001133",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-11-15",
+    "last_date": "2024-04-02",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "S001183",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-11-15",
+    "last_date": "2024-04-17",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "S001211",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-14",
+    "last_date": "2024-04-17",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "H001066",
+    "amount": 6000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-13",
+    "last_date": "2024-07-16",
+    "first_available_at": "2023-10-12",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "A000369",
+    "amount": 5000.0,
+    "n_transactions": 3,
+    "first_date": "2023-05-02",
+    "last_date": "2024-05-20",
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2024-07-15"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-26",
+    "last_date": "2024-08-26",
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "T000468",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-13",
+    "last_date": "2023-12-13",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "G000546",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-04-17",
+    "last_date": "2024-04-17",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

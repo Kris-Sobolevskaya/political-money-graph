@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "bioguide": "B001230",
  "name": "Tammy Baldwin",
  "chamber": "senate",
@@ -83,6 +83,8 @@
     "n_transactions": 449,
     "first_date": "2023-11-02",
     "last_date": "2024-11-15",
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00441949/?cycle=2024"
    },
    {
@@ -94,6 +96,8 @@
     "n_transactions": 2,
     "first_date": "2024-06-28",
     "last_date": "2024-06-30",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
     "fec_url": "https://www.fec.gov/data/committee/C00879619/?cycle=2024"
    },
    {
@@ -105,6 +109,8 @@
     "n_transactions": 1,
     "first_date": "2024-06-28",
     "last_date": "2024-06-28",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
     "fec_url": "https://www.fec.gov/data/committee/C00878629/?cycle=2024"
    },
    {
@@ -116,6 +122,8 @@
     "n_transactions": 4,
     "first_date": "2024-06-28",
     "last_date": "2024-09-30",
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
    },
    {
@@ -127,28 +135,34 @@
     "n_transactions": 6,
     "first_date": "2023-10-26",
     "last_date": "2024-09-26",
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2024-10-20",
     "fec_url": "https://www.fec.gov/data/committee/C00079541/?cycle=2024"
    },
    {
     "committee_id": "C00632133",
     "name": "SWING LEFT",
     "committee_type": "W",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 13200.0,
     "n_transactions": 4,
     "first_date": "2024-03-21",
     "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12",
     "fec_url": "https://www.fec.gov/data/committee/C00632133/?cycle=2024"
    },
    {
     "committee_id": "C00139659",
     "name": "JOINT ACTION COMMITTEE FOR POLITICAL AFFAIRS",
     "committee_type": "Q",
-    "connected_organization": "NONE",
+    "connected_organization": null,
     "amount": 12500.0,
     "n_transactions": 3,
     "first_date": "2024-09-23",
     "last_date": "2024-10-28",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
     "fec_url": "https://www.fec.gov/data/committee/C00139659/?cycle=2024"
    },
    {
@@ -160,6 +174,8 @@
     "n_transactions": 4,
     "first_date": "2024-04-17",
     "last_date": "2024-10-02",
+    "first_available_at": "2024-05-14",
+    "last_available_at": "2024-10-21",
     "fec_url": "https://www.fec.gov/data/committee/C00000422/?cycle=2024"
    },
    {
@@ -171,6 +187,8 @@
     "n_transactions": 2,
     "first_date": "2023-05-30",
     "last_date": "2023-12-05",
+    "first_available_at": "2023-06-20",
+    "last_available_at": "2024-01-28",
     "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
    },
    {
@@ -182,6 +200,8 @@
     "n_transactions": 2,
     "first_date": "2023-10-13",
     "last_date": "2024-09-24",
+    "first_available_at": "2023-11-16",
+    "last_available_at": "2024-10-18",
     "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
    }
   ]

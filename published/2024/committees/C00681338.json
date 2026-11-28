@@ -1,0 +1,108 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00681338",
+ "name": "EDGE DAIRY FARMER COOPERATIVE PAC (EDGE PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00681338/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "V",
+   "label": "Cooperative"
+  },
+  "connected_organization": "EDGE DAIRY FARMER COOPERATIVE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 6410.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 6410.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 2000.0,
+  "contributions_to_candidates_and_committees": 2000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 6570.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00681338",
+    "name": "EDGE DAIRY FARMER COOPERATIVE PAC (EDGE PAC)",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-13",
+    "last_available_at": "2023-10-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00681338/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 1000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "J000301",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-11",
+    "last_date": "2024-10-11",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "K000367",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-08-10",
+    "last_date": "2023-08-10",
+    "first_available_at": "2023-10-13",
+    "last_available_at": "2023-10-13"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00773234",
+ "name": "KANSAS VICTORY PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00773234/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "LATURNER VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 93804.28,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 22500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 71304.28,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 109539.77,
+  "contributions_to_candidates_and_committees": 21100.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 6806.55,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 98802.0,
+  "n_committees": 6,
+  "top": [
+   {
+    "committee_id": "C00774976",
+    "name": "LATURNER VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 71302.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-07-18",
+    "last_available_at": "2024-11-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00774976/?cycle=2024"
+   },
+   {
+    "committee_id": "C00236489",
+    "name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2024-03-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00236489/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004275",
+    "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-08-10",
+    "last_available_at": "2023-11-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00004275/?cycle=2024"
+   },
+   {
+    "committee_id": "C00030718",
+    "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-12-20",
+    "last_available_at": "2023-12-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00030718/?cycle=2024"
+   },
+   {
+    "committee_id": "C00358663",
+    "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-06-19",
+    "last_available_at": "2023-06-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00358663/?cycle=2024"
+   },
+   {
+    "committee_id": "C00039578",
+    "name": "THE COUNCIL OF INSURANCE AGENTS & BROKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00039578/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 13600.0,
+  "n_members": 6,
+  "members": [
+   {
+    "bioguide": "V000129",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-19",
+    "last_date": "2023-07-19",
+    "first_available_at": "2024-01-13",
+    "last_available_at": "2024-01-13"
+   },
+   {
+    "bioguide": "C000059",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-19",
+    "last_date": "2023-07-19",
+    "first_available_at": "2024-01-13",
+    "last_available_at": "2024-01-13"
+   },
+   {
+    "bioguide": "C001133",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-19",
+    "last_date": "2023-07-19",
+    "first_available_at": "2024-01-13",
+    "last_available_at": "2024-01-13"
+   },
+   {
+    "bioguide": "K000397",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-19",
+    "last_date": "2023-07-19",
+    "first_available_at": "2024-01-13",
+    "last_available_at": "2024-01-13"
+   },
+   {
+    "bioguide": "L000599",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-19",
+    "last_date": "2023-07-19",
+    "first_available_at": "2024-01-13",
+    "last_available_at": "2024-01-13"
+   },
+   {
+    "bioguide": "S000168",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-19",
+    "last_date": "2023-07-19",
+    "first_available_at": "2024-01-13",
+    "last_available_at": "2024-01-13"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

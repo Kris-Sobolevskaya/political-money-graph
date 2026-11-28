@@ -1,0 +1,102 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00876391",
+ "name": "THE IMPACT FUND",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00876391/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 3379109.96,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 73609.7,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3305500.26,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 3160688.38,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 2844506.12,
+  "cash_on_hand_end": 218421.58,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 12000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00799916",
+    "name": "PROGRESSIVE VOICES ACTION FUND",
+    "kind": "contribution",
+    "amount": 12000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-14",
+    "last_available_at": "2024-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00799916/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 584469.33,
+  "oppose_total": 50000.0,
+  "support": [
+   {
+    "bioguide": "S001230",
+    "amount": 584469.33,
+    "n_expenditures": 13,
+    "first_available_at": "2024-05-09",
+    "last_available_at": "2024-06-17"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "M001226",
+    "amount": 50000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-05-28",
+    "last_available_at": "2024-05-28"
+   }
+  ]
+ }
+}

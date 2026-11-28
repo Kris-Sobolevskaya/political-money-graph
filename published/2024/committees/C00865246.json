@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00865246",
+ "name": "FIGHTING FOR CALIFORNIANS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00865246/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 280000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 30000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 250000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 263218.78,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 255663.47,
+  "cash_on_hand_end": 16781.22,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 200000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00285593",
+    "name": "WESTERN STATES REGIONAL COUNCIL OF CARPENTERS LEGISLATIVE IMPROVEMENT CMTE UNITED BROTHERHOOD OF CARPENTERS & JOINERS OF AMERICA",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00285593/?cycle=2024"
+   },
+   {
+    "committee_id": "C00490847",
+    "name": "WORKING FOR WORKING AMERICANS - FEDERAL",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00490847/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 254558.21,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "F000483",
+    "amount": 254558.21,
+    "n_expenditures": 14,
+    "first_available_at": "2024-02-12",
+    "last_available_at": "2024-02-25"
+   }
+  ],
+  "oppose": []
+ }
+}

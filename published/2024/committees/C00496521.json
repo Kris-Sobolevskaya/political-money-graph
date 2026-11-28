@@ -1,0 +1,96 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00496521",
+ "name": "SAN BENITO COUNTY DEMOCRATIC CENTRAL COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00496521/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "X",
+   "label": "Party - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 60243.2,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 28153.26,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 11000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 21089.94,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 55056.86,
+  "contributions_to_candidates_and_committees": 66.66,
+  "independent_expenditures": 36.36,
+  "cash_on_hand_end": 8941.59,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 7500.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00289603",
+    "name": "LOFGREN FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-02-22",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00289603/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 66.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "L000397",
+    "amount": 66.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-29",
+    "last_date": "2024-01-29",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00426445",
+ "name": "ABIOMED INC POLITICAL ACTION COMMITTEE (ABIOMED PAC)",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00426445/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": {
+   "code": "C",
+   "label": "Corporation"
+  },
+  "connected_organization": "ABIOMED, INC."
+ },
+ "finances": {
+  "coverage_end_date": "2024-09-24",
+  "receipts": 16569.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 16569.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 316107.13,
+  "contributions_to_candidates_and_committees": 217500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": -2000.0,
+  "n_members": 7,
+  "members": [
+   {
+    "bioguide": "D000197",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-26",
+    "last_date": "2023-06-26",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29"
+   },
+   {
+    "bioguide": "D000617",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-05-08",
+    "last_date": "2023-05-08",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29"
+   },
+   {
+    "bioguide": "S001185",
+    "amount": 1000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-15",
+    "last_date": "2023-09-15",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29"
+   },
+   {
+    "bioguide": "S001195",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-26",
+    "last_date": "2023-06-26",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-01-29"
+   },
+   {
+    "bioguide": "S001172",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-08",
+    "last_date": "2024-01-29",
+    "first_available_at": "2024-01-29",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "K000376",
+    "amount": -1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-29",
+    "last_date": "2024-01-29",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "N000015",
+    "amount": -5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-29",
+    "last_date": "2024-01-29",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

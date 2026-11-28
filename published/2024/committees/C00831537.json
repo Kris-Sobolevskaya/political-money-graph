@@ -1,0 +1,148 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00831537",
+ "name": "DAVE MIN FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00831537/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "DAVE MIN VICTORY FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 796998.0,
+  "n_committees": 177,
+  "top": [
+   {
+    "committee_id": "C00873059",
+    "name": "DAVE MIN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 152789.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-07-13",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00873059/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891242",
+    "name": "SOUTHERN CALIF4NIA VICTORY FUND",
+    "kind": "contribution",
+    "amount": 32686.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-11-19",
+    "last_available_at": "2024-11-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00891242/?cycle=2024"
+   },
+   {
+    "committee_id": "C00879445",
+    "name": "DEMOCRACY SUMMER MAJORITY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 23600.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-07-08",
+    "last_available_at": "2024-10-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00879445/?cycle=2024"
+   },
+   {
+    "committee_id": "C00028860",
+    "name": "AMERICAN FEDERATION OF TEACHERS, AFL-CIO COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-10-20",
+    "last_available_at": "2025-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00028860/?cycle=2024"
+   },
+   {
+    "committee_id": "C00461418",
+    "name": "NATIONAL UNION OF HEALTHCARE WORKERS FEDERAL COMMITTEE ON POLITICAL EDUCATION",
+    "kind": "contribution",
+    "amount": 12000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-03-08",
+    "last_available_at": "2024-12-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00461418/?cycle=2024"
+   },
+   {
+    "committee_id": "C00888347",
+    "name": "SCHIFF MIN VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 11731.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00888347/?cycle=2024"
+   },
+   {
+    "committee_id": "C00422774",
+    "name": "ADVANCING DEMOCRACY AND MOBILIZATION PAC",
+    "kind": "contribution",
+    "amount": 11600.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-07-19",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00422774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00001016",
+    "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00001016/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-22",
+    "last_available_at": "2024-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003251",
+    "name": "NEA FUND FOR CHILDREN AND PUBLIC EDUCATION",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00003251/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 219.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000606",
+    "amount": 219.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-13",
+    "last_date": "2024-06-13",
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

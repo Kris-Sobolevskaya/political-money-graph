@@ -1,0 +1,119 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00890053",
+ "name": "FUTURE PENNSYLVANIA PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00890053/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 3731546.96,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 3731546.96,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 3449398.87,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 2799231.41,
+  "cash_on_hand_end": 282148.09,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 3262000.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00741769",
+    "name": "STRATEGIC VICTORY FUND IE PAC",
+    "kind": "contribution",
+    "amount": 2462000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00741769/?cycle=2024"
+   },
+   {
+    "committee_id": "C00882381",
+    "name": "PEOPLE POWER PENNSYLVANIA",
+    "kind": "contribution",
+    "amount": 800000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-27",
+    "last_available_at": "2025-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00882381/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 35.8,
+  "oppose_total": 13087.28,
+  "support": [
+   {
+    "bioguide": "D000530",
+    "amount": 35.8,
+    "n_expenditures": 1,
+    "first_available_at": "2025-01-09",
+    "last_available_at": "2025-01-09"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "M001243",
+    "amount": 12940.69,
+    "n_expenditures": 2,
+    "first_available_at": "2025-01-09",
+    "last_available_at": "2025-01-09"
+   },
+   {
+    "bioguide": "P000605",
+    "amount": 146.59,
+    "n_expenditures": 1,
+    "first_available_at": "2025-01-09",
+    "last_available_at": "2025-01-09"
+   }
+  ]
+ }
+}

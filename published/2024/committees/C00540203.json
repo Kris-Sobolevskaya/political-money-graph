@@ -1,0 +1,181 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00540203",
+ "name": "DEFENDING MAIN STREET SUPERPAC INC.",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00540203/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4610383.61,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2629947.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1855000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 125436.61,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 4689072.75,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 4505033.15,
+  "cash_on_hand_end": 258138.69,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1780000.0,
+  "n_committees": 9,
+  "top": [
+   {
+    "committee_id": "C00490847",
+    "name": "WORKING FOR WORKING AMERICANS - FEDERAL",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00490847/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029447",
+    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
+    "kind": "contribution",
+    "amount": 275000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00029447/?cycle=2024"
+   },
+   {
+    "committee_id": "C00568964",
+    "name": "LIUNA BUILDING AMERICA",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00568964/?cycle=2024"
+   },
+   {
+    "committee_id": "C00624817",
+    "name": "EARN INTERNATIONAL UNION OF OPERATING ENGINEERS",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-08-19",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00624817/?cycle=2024"
+   },
+   {
+    "committee_id": "C00035451",
+    "name": "AIR LINE PILOTS ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 180000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-02-20",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00035451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00255752",
+    "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+    "kind": "contribution",
+    "amount": 150000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-02-09",
+    "last_available_at": "2024-06-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00255752/?cycle=2024"
+   },
+   {
+    "committee_id": "C00023580",
+    "name": "NATIONAL ASSOCIATION OF LETTER CARRIERS OF U.S.A. POLITICAL FUND (LETTER CARRIER POLITICAL FUND)",
+    "kind": "contribution",
+    "amount": 125000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-03-19",
+    "last_available_at": "2025-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00023580/?cycle=2024"
+   },
+   {
+    "committee_id": "C00727719",
+    "name": "TRANSPORT WORKERS UNION VOICE",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00727719/?cycle=2024"
+   },
+   {
+    "committee_id": "C00409516",
+    "name": "DIRECT SUPPLY, INC. PARTNERS PAC (DSI PARTNERS PAC)",
+    "kind": "contribution",
+    "amount": 0.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00409516/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 305626.5,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "V000129",
+    "amount": 300000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-10",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "M001228",
+    "amount": 5626.5,
+    "n_expenditures": 2,
+    "first_available_at": "2024-04-16",
+    "last_available_at": "2024-04-18"
+   }
+  ],
+  "oppose": []
+ }
+}

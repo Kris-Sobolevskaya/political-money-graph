@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00836007",
+ "name": "THEIR FUTURE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00836007/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 255116.83,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 184787.99,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 42192.57,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 28136.27,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 250153.44,
+  "contributions_to_candidates_and_committees": 7000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 4963.39,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 42417.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00793638",
+    "name": "ANNIE PAC",
+    "kind": "transfer_from_affiliate",
+    "amount": 42192.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-06-06",
+    "last_available_at": "2023-06-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00793638/?cycle=2024"
+   },
+   {
+    "committee_id": "C00832865",
+    "name": "MICHAEL B. MOORE FOR SOUTH CAROLINA",
+    "kind": "contribution",
+    "amount": 225.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-15",
+    "last_available_at": "2023-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00832865/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2500.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "L000601",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-19",
+    "last_date": "2023-12-19",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "S001216",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2023-12-19",
+    "last_date": "2023-12-19",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   },
+   {
+    "bioguide": "U000040",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-03",
+    "last_date": "2024-10-03",
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

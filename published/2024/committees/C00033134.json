@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00033134",
+ "name": "COLORADO REPUBLICAN COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00033134/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Y",
+   "label": "Party - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "GROW THE MAJORITY"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2410701.47,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 798812.17,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 314615.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 1183479.16,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 113795.14,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 2496675.84,
+  "contributions_to_candidates_and_committees": 9110.2,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 239773.31,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 1366535.0,
+  "n_committees": 11,
+  "top": [
+   {
+    "committee_id": "C00867937",
+    "name": "TRUMP 47 COMMITTEE, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 887951.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-02-11",
+    "last_available_at": "2025-05-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00867937/?cycle=2024"
+   },
+   {
+    "committee_id": "C00831925",
+    "name": "PROTECT THE HOUSE 2024",
+    "kind": "transfer_from_affiliate",
+    "amount": 285451.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00831925/?cycle=2024"
+   },
+   {
+    "committee_id": "C00833392",
+    "name": "SFA ACTION",
+    "kind": "contribution",
+    "amount": 120000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-03-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00833392/?cycle=2024"
+   },
+   {
+    "committee_id": "C00837104",
+    "name": "ASA FOR AMERICA, INC.",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00837104/?cycle=2024"
+   },
+   {
+    "committee_id": "C00794602",
+    "name": "KIRKMEYERFORCONGRESS.COM",
+    "kind": "contribution",
+    "amount": 12500.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-04-12",
+    "last_available_at": "2023-04-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00794602/?cycle=2024"
+   },
+   {
+    "committee_id": "C00841130",
+    "name": "RESTORE OUR NATION (RON PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00841130/?cycle=2024"
+   },
+   {
+    "committee_id": "C00841148",
+    "name": "GREAT AMERICAN COMEBACK",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00841148/?cycle=2024"
+   },
+   {
+    "committee_id": "C00858373",
+    "name": "GROW THE MAJORITY",
+    "kind": "transfer_from_affiliate",
+    "amount": 9970.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00858373/?cycle=2024"
+   },
+   {
+    "committee_id": "C00780122",
+    "name": "TAKE BACK THE SENATE",
+    "kind": "transfer_from_affiliate",
+    "amount": 5453.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-03-01",
+    "last_available_at": "2023-03-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00780122/?cycle=2024"
+   },
+   {
+    "committee_id": "C00003418",
+    "name": "REPUBLICAN NATIONAL COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-23",
+    "last_available_at": "2024-05-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00003418/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "B000825",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_date": "2023-03-15",
+    "last_date": "2023-03-15",
+    "first_available_at": "2023-06-21",
+    "last_available_at": "2023-06-21"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

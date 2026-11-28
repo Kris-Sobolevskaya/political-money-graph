@@ -1,0 +1,114 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00741041",
+ "name": "END THE OCCUPATION",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00741041/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 44178.05,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 27339.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 16839.05,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 49459.28,
+  "contributions_to_candidates_and_committees": 17241.14,
+  "independent_expenditures": 4444.93,
+  "cash_on_hand_end": 7785.36,
+  "debts_owed": 152.42
+ },
+ "funded_by_committees": {
+  "total": 438.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00638767",
+    "name": "CORI BUSH FOR CONGRESS",
+    "kind": "contribution",
+    "amount": 438.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00638767/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2512.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "L000602",
+    "amount": 2112.0,
+    "n_transactions": 2,
+    "first_date": "2024-05-22",
+    "last_date": "2024-07-17",
+    "first_available_at": "2024-06-13",
+    "last_available_at": "2024-08-20"
+   },
+   {
+    "bioguide": "O000173",
+    "amount": 200.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-14",
+    "last_date": "2024-05-14",
+    "first_available_at": "2024-06-13",
+    "last_available_at": "2024-06-13"
+   },
+   {
+    "bioguide": "T000481",
+    "amount": 200.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-14",
+    "last_date": "2024-05-14",
+    "first_available_at": "2024-06-13",
+    "last_available_at": "2024-06-13"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

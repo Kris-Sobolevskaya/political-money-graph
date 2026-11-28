@@ -1,0 +1,157 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00607838",
+ "name": "ADF PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00607838/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "FERGUSON VICTORY FUND"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 777922.0,
+  "n_committees": 245,
+  "top": [
+   {
+    "committee_id": "C00639062",
+    "name": "FERGUSON VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 60170.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-10-06",
+    "last_available_at": "2024-01-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00639062/?cycle=2024"
+   },
+   {
+    "committee_id": "C00521914",
+    "name": "PRIMERICA INC POLITICAL ACTION COMMITTEE (PRIMERICA PAC)",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-04-19",
+    "last_available_at": "2024-04-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00521914/?cycle=2024"
+   },
+   {
+    "committee_id": "C00085316",
+    "name": "THE CIGNA GROUP EMPLOYEE POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2024-05-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00085316/?cycle=2024"
+   },
+   {
+    "committee_id": "C00107235",
+    "name": "PRICEWATERHOUSECOOPERS POLITICAL ACTION COMMITTEE I",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-03-20",
+    "last_available_at": "2023-04-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00107235/?cycle=2024"
+   },
+   {
+    "committee_id": "C00521039",
+    "name": "NATIONAL ORGANIZATION OF SOCIAL SECURITY CLAIMANTS' REPRESENTATIVES PAC (NOSSCR PAC)",
+    "kind": "contribution",
+    "amount": 10000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00521039/?cycle=2024"
+   },
+   {
+    "committee_id": "C00118943",
+    "name": "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-05-19",
+    "last_available_at": "2024-12-04",
+    "fec_url": "https://www.fec.gov/data/committee/C00118943/?cycle=2024"
+   },
+   {
+    "committee_id": "C00227744",
+    "name": "ERNST & YOUNG POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-08-16",
+    "last_available_at": "2023-10-17",
+    "fec_url": "https://www.fec.gov/data/committee/C00227744/?cycle=2024"
+   },
+   {
+    "committee_id": "C00211318",
+    "name": "DELOITTE POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 7000.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-02-17",
+    "last_available_at": "2023-09-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00211318/?cycle=2024"
+   },
+   {
+    "committee_id": "C00443168",
+    "name": "INTERCONTINENTAL EXCHANGE INC PAC",
+    "kind": "contribution",
+    "amount": 6500.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-07-14",
+    "last_available_at": "2023-07-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00443168/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002972",
+    "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION AMERICA'S ELECTRIC COOPERATIVES PAC",
+    "kind": "contribution",
+    "amount": 6000.0,
+    "n_transactions": 4,
+    "first_available_at": "2023-05-11",
+    "last_available_at": "2023-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00002972/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 4000.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "B001295",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-09",
+    "last_date": "2024-03-09",
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2024-04-15"
+   },
+   {
+    "bioguide": "T000480",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-06",
+    "last_date": "2024-05-06",
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

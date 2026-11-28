@@ -1,0 +1,67 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00702191",
+ "name": "CONOLE FOR CONGRESS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00702191/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "H",
+   "label": "House"
+  },
+  "designation": {
+   "code": "P",
+   "label": "Principal campaign committee of a candidate"
+  },
+  "organization_type": null,
+  "connected_organization": "HOUSE VICTORY PROJECT 2022"
+ },
+ "finances": null,
+ "funded_by_committees": {
+  "total": 5950.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00823690",
+    "name": "CONOLE VICTORY FUND",
+    "kind": "transfer_from_affiliate",
+    "amount": 5950.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-07-30",
+    "last_available_at": "2023-07-30",
+    "fec_url": "https://www.fec.gov/data/committee/C00823690/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 6600.0,
+  "n_members": 2,
+  "members": [
+   {
+    "bioguide": "G000574",
+    "amount": 3300.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-08",
+    "last_date": "2023-05-08",
+    "first_available_at": "2023-10-10",
+    "last_available_at": "2023-10-10"
+   },
+   {
+    "bioguide": "S001150",
+    "amount": 3300.0,
+    "n_transactions": 2,
+    "first_date": "2023-05-08",
+    "last_date": "2023-05-08",
+    "first_available_at": "2023-10-10",
+    "last_available_at": "2023-10-10"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

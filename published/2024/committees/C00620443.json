@@ -1,0 +1,187 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00620443",
+ "name": "CENTER AISLE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00620443/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "MURPHY VICTORY FUND"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 250836.86,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 26070.68,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 223766.18,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 782523.91,
+  "contributions_to_candidates_and_committees": 59400.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 772850.64,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 23570.0,
+  "n_committees": 2,
+  "top": [
+   {
+    "committee_id": "C00632992",
+    "name": "DEVELOPING A NEW GENERATION PAC (DANG PAC)",
+    "kind": "transfer_from_affiliate",
+    "amount": 26070.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-05-03",
+    "last_available_at": "2023-05-03",
+    "fec_url": "https://www.fec.gov/data/committee/C00632992/?cycle=2024"
+   },
+   {
+    "committee_id": "C00347955",
+    "name": "LIFEPOINT HEALTH PAC - THE PAC OF LIFEPOINT CORPORATE SERVICES, GENERAL PARTNERSHIP (LCSGP) AND FACILITIES WHICH ARE SUBSIDIARIES OF LIFEPOINT HEALTH (COLLECTIVELY LIFEPOINT)",
+    "kind": "contribution",
+    "amount": -2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-20",
+    "last_available_at": "2025-01-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00347955/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 28600.0,
+  "n_members": 10,
+  "members": [
+   {
+    "bioguide": "B001282",
+    "amount": 6300.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-05",
+    "last_date": "2024-09-13",
+    "first_available_at": "2025-06-06",
+    "last_available_at": "2025-06-06"
+   },
+   {
+    "bioguide": "T000491",
+    "amount": 5500.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-29",
+    "last_date": "2024-11-01",
+    "first_available_at": "2024-04-20",
+    "last_available_at": "2025-06-06"
+   },
+   {
+    "bioguide": "A000371",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-02",
+    "last_date": "2023-06-02",
+    "first_available_at": "2025-06-06",
+    "last_available_at": "2025-06-06"
+   },
+   {
+    "bioguide": "M001217",
+    "amount": 3300.0,
+    "n_transactions": 3,
+    "first_date": "2024-09-17",
+    "last_date": "2024-10-29",
+    "first_available_at": "2025-06-06",
+    "last_available_at": "2025-06-06"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-25",
+    "last_date": "2023-07-25",
+    "first_available_at": "2025-06-06",
+    "last_available_at": "2025-06-06"
+   },
+   {
+    "bioguide": "S001150",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-07-13",
+    "last_date": "2023-07-13",
+    "first_available_at": "2025-06-06",
+    "last_available_at": "2025-06-06"
+   },
+   {
+    "bioguide": "B001326",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_date": "2024-05-17",
+    "last_date": "2024-05-17",
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-06-20"
+   },
+   {
+    "bioguide": "G000592",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2025-06-06",
+    "last_available_at": "2025-06-06"
+   },
+   {
+    "bioguide": "P000620",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-01-24",
+    "last_date": "2024-01-24",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20"
+   },
+   {
+    "bioguide": "S001200",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-28",
+    "last_date": "2024-06-28",
+    "first_available_at": "2025-06-06",
+    "last_available_at": "2025-06-06"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

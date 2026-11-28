@@ -1,0 +1,187 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00065870",
+ "name": "POLITICAL EDUCATION PATTERNS POLITICAL ARM INTL UNION OPERATING ENG LOCAL 18",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00065870/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "L",
+   "label": "Labor organization"
+  },
+  "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 18"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 2212122.69,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 2207137.81,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 4984.88,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 1533462.55,
+  "contributions_to_candidates_and_committees": 132500.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 2700987.76,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 112500.0,
+  "n_members": 12,
+  "members": [
+   {
+    "bioguide": "B001281",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-11",
+    "last_date": "2024-02-21",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "B001306",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-07-07",
+    "last_date": "2024-02-21",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "B001313",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-11",
+    "last_date": "2024-02-21",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "C001126",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-11",
+    "last_date": "2024-02-21",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "J000295",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-11",
+    "last_date": "2024-02-21",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "K000009",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-11",
+    "last_date": "2024-02-21",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "M001222",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-11",
+    "last_date": "2024-02-21",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "R000619",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-12-15",
+    "last_date": "2024-08-09",
+    "first_available_at": "2024-01-30",
+    "last_available_at": "2024-10-04"
+   },
+   {
+    "bioguide": "S001223",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-06-13",
+    "last_date": "2024-02-21",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "T000463",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-11",
+    "last_date": "2024-02-21",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-04-09"
+   },
+   {
+    "bioguide": "L000601",
+    "amount": 7500.0,
+    "n_transactions": 2,
+    "first_date": "2023-04-11",
+    "last_date": "2024-04-03",
+    "first_available_at": "2023-07-27",
+    "last_available_at": "2024-07-03"
+   },
+   {
+    "bioguide": "T000490",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_date": "2024-08-09",
+    "last_date": "2024-08-09",
+    "first_available_at": "2024-10-04",
+    "last_available_at": "2024-10-04"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

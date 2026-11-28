@@ -1,0 +1,131 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00866731",
+ "name": "GROWTH DEMOCRATS",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00866731/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 373867.6,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 60079.47,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 313788.13,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 331363.27,
+  "contributions_to_candidates_and_committees": 9000.0,
+  "independent_expenditures": 68654.92,
+  "cash_on_hand_end": 42504.33,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 20000.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00790089",
+    "name": "THE MODERATE PAC, INC.",
+    "kind": "contribution",
+    "amount": 20000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-12-18",
+    "last_available_at": "2024-12-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00790089/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 8000.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "B001326",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-25",
+    "last_date": "2024-09-25",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "G000592",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-19",
+    "last_date": "2024-09-19",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   },
+   {
+    "bioguide": "G000604",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-28",
+    "last_date": "2024-10-28",
+    "first_available_at": "2025-02-26",
+    "last_available_at": "2025-02-26"
+   },
+   {
+    "bioguide": "M001237",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-09-13",
+    "last_date": "2024-09-13",
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 19410.92,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "G000604",
+    "amount": 19410.92,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-04",
+    "last_available_at": "2024-09-04"
+   }
+  ]
+ }
+}

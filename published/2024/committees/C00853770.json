@@ -1,0 +1,104 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00853770",
+ "name": "A STRONG INNOVATION ECONOMY REQUIRES STRONG IP PROTECTION",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00853770/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "B",
+   "label": "Lobbyist/Registrant PAC"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 950024.06,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 24.06,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 950000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 941253.65,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 790960.91,
+  "cash_on_hand_end": 8770.41,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 614993.71,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "D000230",
+    "amount": 247200.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-08-27",
+    "last_available_at": "2024-09-23"
+   },
+   {
+    "bioguide": "K000401",
+    "amount": 170760.71,
+    "n_expenditures": 3,
+    "first_available_at": "2024-09-04",
+    "last_available_at": "2024-10-09"
+   },
+   {
+    "bioguide": "H001100",
+    "amount": 150000.0,
+    "n_expenditures": 3,
+    "first_available_at": "2024-06-13",
+    "last_available_at": "2024-09-27"
+   },
+   {
+    "bioguide": "J000311",
+    "amount": 47033.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-07",
+    "last_available_at": "2024-08-07"
+   }
+  ],
+  "oppose": []
+ }
+}

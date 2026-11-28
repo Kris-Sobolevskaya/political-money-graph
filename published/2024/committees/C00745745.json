@@ -1,0 +1,183 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00745745",
+ "name": "IN UNION USA",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00745745/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 6890000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 550000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 6340000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 7483307.49,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 2061874.95,
+  "cash_on_hand_end": 186402.89,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 5600000.0,
+  "n_committees": 7,
+  "top": [
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 2750000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00488486",
+    "name": "COMMUNICATIONS WORKERS OF AMERICA - WORKING VOICES",
+    "kind": "contribution",
+    "amount": 1250000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-09-20",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00488486/?cycle=2024"
+   },
+   {
+    "committee_id": "C00556274",
+    "name": "USW WORKS",
+    "kind": "contribution",
+    "amount": 750000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-02-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00556274/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "kind": "contribution",
+    "amount": 450000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-04-15",
+    "last_available_at": "2025-02-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   },
+   {
+    "committee_id": "C00854893",
+    "name": "RAILROADERS FOR PUBLIC SAFETY",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-04-02",
+    "last_available_at": "2025-04-02",
+    "fec_url": "https://www.fec.gov/data/committee/C00854893/?cycle=2024"
+   },
+   {
+    "committee_id": "C00238725",
+    "name": "NATIONAL AIR TRAFFIC CONTROLLERS ASSOCIATION PAC",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-09-20",
+    "last_available_at": "2024-09-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00238725/?cycle=2024"
+   },
+   {
+    "committee_id": "C00032979",
+    "name": "D.R.I.V.E. - DEM, REP, IND VOTER ED (THE PAC OF THE INT'L BRHD OF TEAMSTERS)",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-04-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00032979/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 110309.91,
+  "oppose_total": 442980.63,
+  "support": [
+   {
+    "bioguide": "S001208",
+    "amount": 75205.87,
+    "n_expenditures": 2,
+    "first_available_at": "2024-09-27",
+    "last_available_at": "2024-10-10"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 35104.04,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-10-26"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "M001243",
+    "amount": 329729.34,
+    "n_expenditures": 4,
+    "first_available_at": "2024-09-17",
+    "last_available_at": "2024-10-28"
+   },
+   {
+    "bioguide": "F000463",
+    "amount": 75643.66,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-28",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "M001242",
+    "amount": 37607.63,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-03",
+    "last_available_at": "2024-10-03"
+   }
+  ]
+ }
+}

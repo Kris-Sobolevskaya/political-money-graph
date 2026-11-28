@@ -1,0 +1,174 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00754242",
+ "name": "THEY SEE BLUE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00754242/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "V",
+   "label": "PAC with non-contribution account - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 176048.7,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 154430.86,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 20000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1617.84,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 183213.53,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 82492.97,
+  "cash_on_hand_end": 10944.61,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 15377.03,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "G000605",
+    "amount": 2376.76,
+    "n_expenditures": 8,
+    "first_available_at": "2024-09-22",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 2264.38,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-19"
+   },
+   {
+    "bioguide": "S001201",
+    "amount": 2221.25,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 1567.77,
+    "n_expenditures": 7,
+    "first_available_at": "2024-09-17",
+    "last_available_at": "2024-10-19"
+   },
+   {
+    "bioguide": "A000382",
+    "amount": 1373.61,
+    "n_expenditures": 7,
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-25"
+   },
+   {
+    "bioguide": "H001090",
+    "amount": 1107.08,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "W000830",
+    "amount": 931.12,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 804.42,
+    "n_expenditures": 3,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-14"
+   },
+   {
+    "bioguide": "M001241",
+    "amount": 788.44,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "T000491",
+    "amount": 611.68,
+    "n_expenditures": 5,
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 399.12,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 390.52,
+    "n_expenditures": 4,
+    "first_available_at": "2024-10-05",
+    "last_available_at": "2024-10-19"
+   },
+   {
+    "bioguide": "R000579",
+    "amount": 331.62,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-24"
+   },
+   {
+    "bioguide": "R000622",
+    "amount": 209.26,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-14",
+    "last_available_at": "2024-10-24"
+   }
+  ],
+  "oppose": []
+ }
+}

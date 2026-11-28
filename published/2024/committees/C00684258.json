@@ -1,0 +1,134 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00684258",
+ "name": "UNIDOSUS ACTION PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00684258/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 1008818.77,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 119892.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 887000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 1926.77,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 953639.11,
+  "contributions_to_candidates_and_committees": 250250.0,
+  "independent_expenditures": 488742.82,
+  "cash_on_hand_end": 205857.23,
+  "debts_owed": 18400.23
+ },
+ "funded_by_committees": {
+  "total": 597000.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00885137",
+    "name": "SPEAK UP PAC",
+    "kind": "contribution",
+    "amount": 257000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00885137/?cycle=2024"
+   },
+   {
+    "committee_id": "C00004036",
+    "name": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+    "kind": "contribution",
+    "amount": 150000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-11",
+    "last_available_at": "2024-12-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00004036/?cycle=2024"
+   },
+   {
+    "committee_id": "C00568964",
+    "name": "LIUNA BUILDING AMERICA",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-29",
+    "last_available_at": "2025-01-29",
+    "fec_url": "https://www.fec.gov/data/committee/C00568964/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "kind": "contribution",
+    "amount": 65000.0,
+    "n_transactions": 2,
+    "first_available_at": "2025-02-18",
+    "last_available_at": "2025-08-01",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   },
+   {
+    "committee_id": "C00580068",
+    "name": "PROGRESSIVE TURNOUT PROJECT",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-27",
+    "last_available_at": "2025-01-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00580068/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 25255.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "R000608",
+    "amount": 25255.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-10-27",
+    "last_available_at": "2024-11-07"
+   }
+  ],
+  "oppose": []
+ }
+}

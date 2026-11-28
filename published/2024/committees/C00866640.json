@@ -1,0 +1,124 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00866640",
+ "name": "RESOLUTE COURAGE PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00866640/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "EQUALITY PROJECT PAC"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 205000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 17500.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 10000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 2500.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 175000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 203739.4,
+  "contributions_to_candidates_and_committees": 24100.0,
+  "independent_expenditures": 23076.0,
+  "cash_on_hand_end": 1260.6,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 12500.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00307991",
+    "name": "RIPPLE OF HOPE PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-22",
+    "last_available_at": "2024-10-22",
+    "fec_url": "https://www.fec.gov/data/committee/C00307991/?cycle=2024"
+   },
+   {
+    "committee_id": "C00550970",
+    "name": "EQUALITY PAC",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-06",
+    "last_available_at": "2025-02-06",
+    "fec_url": "https://www.fec.gov/data/committee/C00550970/?cycle=2024"
+   },
+   {
+    "committee_id": "C00870212",
+    "name": "DELAWARE EQUALITY PROJECT PAC",
+    "kind": "transfer_from_affiliate",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00870212/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3300.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "R000621",
+    "amount": 3300.0,
+    "n_transactions": 1,
+    "first_date": "2024-06-30",
+    "last_date": "2024-06-30",
+    "first_available_at": "2024-07-12",
+    "last_available_at": "2024-07-12"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 23076.0,
+  "oppose_total": 0,
+  "support": [
+   {
+    "bioguide": "L000397",
+    "amount": 23076.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-03-01",
+    "last_available_at": "2024-03-01"
+   }
+  ],
+  "oppose": []
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00544387",
+ "name": "AMERICAN PRINCIPLES PROJECT PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00544387/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 12809426.66,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 1026063.86,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 11775663.54,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 7699.26,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 12862572.49,
+  "contributions_to_candidates_and_committees": 0.0,
+  "independent_expenditures": 7933282.25,
+  "cash_on_hand_end": 60212.21,
+  "debts_owed": 30000.0
+ },
+ "funded_by_committees": {
+  "total": 11775663.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00571588",
+    "name": "RESTORATION OF AMERICA PAC",
+    "kind": "contribution",
+    "amount": 10772385.0,
+    "n_transactions": 16,
+    "first_available_at": "2023-07-31",
+    "last_available_at": "2025-05-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00571588/?cycle=2024"
+   },
+   {
+    "committee_id": "C00814624",
+    "name": "ELECTION INTEGRITY PAC",
+    "kind": "contribution",
+    "amount": 503278.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00814624/?cycle=2024"
+   },
+   {
+    "committee_id": "C00769232",
+    "name": "JEFFERSON RISING",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00769232/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 566650.0,
+  "oppose_total": 613599.0,
+  "support": [
+   {
+    "bioguide": "M001243",
+    "amount": 566650.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-10-08",
+    "last_available_at": "2024-10-08"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "H001098",
+    "amount": 264600.0,
+    "n_expenditures": 2,
+    "first_available_at": "2024-06-04",
+    "last_available_at": "2024-07-05"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 205000.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-08-29",
+    "last_available_at": "2024-08-29"
+   },
+   {
+    "bioguide": "R000619",
+    "amount": 143999.0,
+    "n_expenditures": 4,
+    "first_available_at": "2024-03-10",
+    "last_available_at": "2024-03-15"
+   }
+  ]
+ }
+}

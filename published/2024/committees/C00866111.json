@@ -1,0 +1,213 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00866111",
+ "name": "AMERICANS MAKING OPPORTUNITIES PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00866111/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "D",
+   "label": "Leadership PAC"
+  },
+  "organization_type": null,
+  "connected_organization": "AMO"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 37000.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 6000.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 31000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 15089.41,
+  "contributions_to_candidates_and_committees": 6000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 21910.59,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 31000.0,
+  "n_committees": 14,
+  "top": [
+   {
+    "committee_id": "C00027342",
+    "name": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-24",
+    "last_available_at": "2024-04-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00027342/?cycle=2024"
+   },
+   {
+    "committee_id": "C00763664",
+    "name": "TRACTOR SUPPLY COMPANY POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 5000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-10-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00763664/?cycle=2024"
+   },
+   {
+    "committee_id": "C00251876",
+    "name": "AMGEN INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-20",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00251876/?cycle=2024"
+   },
+   {
+    "committee_id": "C00009639",
+    "name": "TRUIST FINANCIAL CORPORATION FEDERAL, STATE & LOCAL POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-04-08",
+    "last_available_at": "2024-04-08",
+    "fec_url": "https://www.fec.gov/data/committee/C00009639/?cycle=2024"
+   },
+   {
+    "committee_id": "C00078451",
+    "name": "GENERAL DYNAMICS CORPORATION POLITICAL ACTION COMMITTEE (GENERAL DYNAMICS EMPLOYEE PAC)",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-13",
+    "last_available_at": "2024-05-13",
+    "fec_url": "https://www.fec.gov/data/committee/C00078451/?cycle=2024"
+   },
+   {
+    "committee_id": "C00426775",
+    "name": "CHARTER COMMUNICATIONS INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 2500.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00426775/?cycle=2024"
+   },
+   {
+    "committee_id": "C00380550",
+    "name": "FMR LLC POLITICAL ACTION COMMITTEE - FEDERAL (FIDELITY PAC)",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-03-18",
+    "last_available_at": "2024-06-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00380550/?cycle=2024"
+   },
+   {
+    "committee_id": "C00468660",
+    "name": "VERTEX PHARMACEUTICALS INCORPORATED POLITICAL ACTION COMMITTEE (VPAC)",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-06-14",
+    "last_available_at": "2024-06-14",
+    "fec_url": "https://www.fec.gov/data/committee/C00468660/?cycle=2024"
+   },
+   {
+    "committee_id": "C00016683",
+    "name": "PFIZER INC. PAC",
+    "kind": "contribution",
+    "amount": 1500.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-05-16",
+    "last_available_at": "2024-05-16",
+    "fec_url": "https://www.fec.gov/data/committee/C00016683/?cycle=2024"
+   },
+   {
+    "committee_id": "C00093054",
+    "name": "WALMART INC. PAC FOR RESPONSIBLE GOVERNMENT",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-03-19",
+    "last_available_at": "2024-03-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00093054/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 3000.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "G000581",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "M001232",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-22",
+    "last_date": "2024-10-22",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "M001231",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-24",
+    "last_date": "2024-10-24",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   },
+   {
+    "bioguide": "M001241",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2024-10-24",
+    "last_date": "2024-10-24",
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

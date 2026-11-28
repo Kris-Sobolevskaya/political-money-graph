@@ -1,0 +1,117 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00371625",
+ "name": "NATIONAL AIR CARRIER ASSOCIATION POLITICAL ACTION COMMITTEE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00371625/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "N",
+   "label": "PAC - nonqualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": {
+   "code": "T",
+   "label": "Trade association"
+  },
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 12540.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 12040.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 17624.55,
+  "contributions_to_candidates_and_committees": 17000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 42.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 4500.0,
+  "n_committees": 1,
+  "top": [
+   {
+    "committee_id": "C00516039",
+    "name": "ALLEGIANT TRAVEL COMPANY POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 4500.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-04-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00516039/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 13500.0,
+  "n_members": 3,
+  "members": [
+   {
+    "bioguide": "C001098",
+    "amount": 6500.0,
+    "n_transactions": 1,
+    "first_date": "2023-06-07",
+    "last_date": "2023-06-07",
+    "first_available_at": "2023-08-22",
+    "last_available_at": "2023-08-22"
+   },
+   {
+    "bioguide": "G000546",
+    "amount": 6500.0,
+    "n_transactions": 1,
+    "first_date": "2024-02-03",
+    "last_date": "2024-02-03",
+    "first_available_at": "2024-04-18",
+    "last_available_at": "2024-04-18"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 500.0,
+    "n_transactions": 1,
+    "first_date": "2023-10-10",
+    "last_date": "2023-10-10",
+    "first_available_at": "2024-05-01",
+    "last_available_at": "2024-05-01"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

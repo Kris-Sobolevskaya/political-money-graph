@@ -1,0 +1,126 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00787432",
+ "name": "ALL FOR OUR COUNTRY",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00787432/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-11-25",
+  "receipts": 0.0,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 0.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 0.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 120822.5,
+  "contributions_to_candidates_and_committees": 113327.5,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 10000.0,
+  "n_committees": 5,
+  "top": [
+   {
+    "committee_id": "C00442905",
+    "name": "GARNEY HOLDING CO. PAC",
+    "kind": "contribution",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-12",
+    "last_available_at": "2023-10-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00442905/?cycle=2024"
+   },
+   {
+    "committee_id": "C00659060",
+    "name": "PCG (PERFORMANCE CONTACTING GROUP) EMPLOYEE OWNERS PAC",
+    "kind": "contribution",
+    "amount": 3000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-11",
+    "last_available_at": "2023-10-11",
+    "fec_url": "https://www.fec.gov/data/committee/C00659060/?cycle=2024"
+   },
+   {
+    "committee_id": "C00509356",
+    "name": "CERRIS INC. POLITICAL ACTION COMMITTEE (FORMERLY KNOW AS MMC CORP PAC)",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-12",
+    "last_available_at": "2023-10-12",
+    "fec_url": "https://www.fec.gov/data/committee/C00509356/?cycle=2024"
+   },
+   {
+    "committee_id": "C00388777",
+    "name": "SAMMONS ENTERPRISES INC. POLITICAL ACTION COMMITTEE",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-10-18",
+    "last_available_at": "2023-10-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00388777/?cycle=2024"
+   },
+   {
+    "committee_id": "C00451518",
+    "name": "CROWE PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-07",
+    "last_available_at": "2024-10-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00451518/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 213884.7,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00755199",
+ "name": "SAVE AMERICA STOP SOCIALISM PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00755199/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "Q",
+   "label": "PAC - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": "GREENE"
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 137805.65,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 58244.76,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 1000.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 70815.71,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 7745.18,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 206182.61,
+  "contributions_to_candidates_and_committees": 14000.0,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 26289.52,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 71811.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00766774",
+    "name": "MARJORIE TAYLOR GREENE'S PEOPLE OVER POLITICIANS COMMITTEE",
+    "kind": "transfer_from_affiliate",
+    "amount": 36851.0,
+    "n_transactions": 5,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2025-01-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00766774/?cycle=2024"
+   },
+   {
+    "committee_id": "C00847202",
+    "name": "MTG VICTORY FUND, INC.",
+    "kind": "transfer_from_affiliate",
+    "amount": 33960.0,
+    "n_transactions": 2,
+    "first_available_at": "2023-10-15",
+    "last_available_at": "2024-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00847202/?cycle=2024"
+   },
+   {
+    "committee_id": "C00690735",
+    "name": "CGCN PAC",
+    "kind": "contribution",
+    "amount": 1000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-01-23",
+    "last_available_at": "2024-01-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00690735/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 2000.0,
+  "n_members": 1,
+  "members": [
+   {
+    "bioguide": "M001211",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2023-09-28",
+    "last_date": "2023-09-28",
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-01-31"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

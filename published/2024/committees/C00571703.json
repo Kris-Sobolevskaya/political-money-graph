@@ -1,0 +1,213 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00571703",
+ "name": "SLF PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00571703/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 298859706.6,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 220738383.6,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 8934547.67,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 69186775.33,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 296600299.09,
+  "contributions_to_candidates_and_committees": 67437000.0,
+  "independent_expenditures": 211093032.88,
+  "cash_on_hand_end": 6082676.62,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 9573968.0,
+  "n_committees": 15,
+  "top": [
+   {
+    "committee_id": "C00782664",
+    "name": "AMERICA FUND",
+    "kind": "contribution",
+    "amount": 5000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-24",
+    "last_available_at": "2024-10-24",
+    "fec_url": "https://www.fec.gov/data/committee/C00782664/?cycle=2024"
+   },
+   {
+    "committee_id": "C00487363",
+    "name": "AMERICAN CROSSROADS",
+    "kind": "contribution",
+    "amount": 1300000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-01-31",
+    "last_available_at": "2025-01-31",
+    "fec_url": "https://www.fec.gov/data/committee/C00487363/?cycle=2024"
+   },
+   {
+    "committee_id": "C00488742",
+    "name": "NATIONAL ASSOCIATION OF REALTORS CONGRESSIONAL FUND",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-23",
+    "last_available_at": "2024-10-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00488742/?cycle=2024"
+   },
+   {
+    "committee_id": "C00876409",
+    "name": "NHA ACTION",
+    "kind": "contribution",
+    "amount": 1000000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00876409/?cycle=2024"
+   },
+   {
+    "committee_id": "C00413948",
+    "name": "ARKANSAS FOR LEADERSHIP POLITICAL ACTION COMMITTEE (ARKPAC)",
+    "kind": "contribution",
+    "amount": 450000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-24",
+    "last_available_at": "2024-07-23",
+    "fec_url": "https://www.fec.gov/data/committee/C00413948/?cycle=2024"
+   },
+   {
+    "committee_id": "C00029447",
+    "name": "INTERNATIONAL ASSOCIATION OF FIREFIGHTERS INTERESTED IN REGISTRATION AND EDUCATION PAC",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 2,
+    "first_available_at": "2024-01-31",
+    "last_available_at": "2024-08-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00029447/?cycle=2024"
+   },
+   {
+    "committee_id": "C00096156",
+    "name": "HONEYWELL INTERNATIONAL INC. TECHNOLOGIES PUBLIC AFFAIRS COUNCIL (HONPAC)",
+    "kind": "contribution",
+    "amount": 250000.0,
+    "n_transactions": 3,
+    "first_available_at": "2023-11-20",
+    "last_available_at": "2024-07-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00096156/?cycle=2024"
+   },
+   {
+    "committee_id": "C00571323",
+    "name": "TOGETHER HOLDING OUR MAJORITY PAC",
+    "kind": "contribution",
+    "amount": 200000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00571323/?cycle=2024"
+   },
+   {
+    "committee_id": "C00874370",
+    "name": "MISSION IOWA",
+    "kind": "contribution",
+    "amount": 100000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00874370/?cycle=2024"
+   },
+   {
+    "committee_id": "C00736751",
+    "name": "FAITH AND POWER PAC",
+    "kind": "contribution",
+    "amount": 19495.0,
+    "n_transactions": 1,
+    "first_available_at": "2023-02-28",
+    "last_available_at": "2023-02-28",
+    "fec_url": "https://www.fec.gov/data/committee/C00736751/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 7169021.21,
+  "oppose_total": 57677494.66,
+  "support": [
+   {
+    "bioguide": "M001242",
+    "amount": 6938926.82,
+    "n_expenditures": 19,
+    "first_available_at": "2024-07-22",
+    "last_available_at": "2024-10-29"
+   },
+   {
+    "bioguide": "S001232",
+    "amount": 230094.39,
+    "n_expenditures": 10,
+    "first_available_at": "2024-07-23",
+    "last_available_at": "2024-08-28"
+   }
+  ],
+  "oppose": [
+   {
+    "bioguide": "S001208",
+    "amount": 32331391.3,
+    "n_expenditures": 39,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 22329701.41,
+    "n_expenditures": 37,
+    "first_available_at": "2024-10-01",
+    "last_available_at": "2024-10-31"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 3016401.95,
+    "n_expenditures": 6,
+    "first_available_at": "2024-10-26",
+    "last_available_at": "2024-10-26"
+   }
+  ]
+ }
+}

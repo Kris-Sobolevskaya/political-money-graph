@@ -1,0 +1,164 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00869321",
+ "name": "VICTORY PAC",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00869321/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "O",
+   "label": "Independent expenditure-only (Super PACs)"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 4355565.74,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 609532.0,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 3741033.74,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 5000.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 3986598.74,
+  "contributions_to_candidates_and_committees": 5000.0,
+  "independent_expenditures": 543915.77,
+  "cash_on_hand_end": 368967.0,
+  "debts_owed": 203820.0
+ },
+ "funded_by_committees": {
+  "total": 1006738.0,
+  "n_committees": 8,
+  "top": [
+   {
+    "committee_id": "C00492520",
+    "name": "AMERICA VOTES ACTION FUND",
+    "kind": "contribution",
+    "amount": 450000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-19",
+    "last_available_at": "2024-10-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00492520/?cycle=2024"
+   },
+   {
+    "committee_id": "C00686832",
+    "name": "WAY TO LEAD PAC",
+    "kind": "contribution",
+    "amount": 300000.0,
+    "n_transactions": 4,
+    "first_available_at": "2024-06-17",
+    "last_available_at": "2025-02-10",
+    "fec_url": "https://www.fec.gov/data/committee/C00686832/?cycle=2024"
+   },
+   {
+    "committee_id": "C00489815",
+    "name": "NEA ADVOCACY FUND",
+    "kind": "contribution",
+    "amount": 75000.0,
+    "n_transactions": 1,
+    "first_available_at": "2025-02-18",
+    "last_available_at": "2025-02-18",
+    "fec_url": "https://www.fec.gov/data/committee/C00489815/?cycle=2024"
+   },
+   {
+    "committee_id": "C00365536",
+    "name": "CHC BOLD PAC",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00365536/?cycle=2024"
+   },
+   {
+    "committee_id": "C00612820",
+    "name": "COMMUNITY CHANGE VOTERS",
+    "kind": "contribution",
+    "amount": 50000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-15",
+    "last_available_at": "2024-10-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00612820/?cycle=2024"
+   },
+   {
+    "committee_id": "C00720029",
+    "name": "EVERYDAY PEOPLE",
+    "kind": "contribution",
+    "amount": 41738.0,
+    "n_transactions": 5,
+    "first_available_at": "2025-02-07",
+    "last_available_at": "2025-06-27",
+    "fec_url": "https://www.fec.gov/data/committee/C00720029/?cycle=2024"
+   },
+   {
+    "committee_id": "C00002766",
+    "name": "UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION ACTIVE BALLOT CLUB",
+    "kind": "contribution",
+    "amount": 25000.0,
+    "n_transactions": 3,
+    "first_available_at": "2024-06-12",
+    "last_available_at": "2024-08-19",
+    "fec_url": "https://www.fec.gov/data/committee/C00002766/?cycle=2024"
+   },
+   {
+    "committee_id": "C00416131",
+    "name": "MIDWEST VALUES PAC",
+    "kind": "contribution",
+    "amount": 15000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-10-20",
+    "last_available_at": "2024-10-20",
+    "fec_url": "https://www.fec.gov/data/committee/C00416131/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 0,
+  "n_members": 0,
+  "members": []
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 6970.0,
+  "support": [],
+  "oppose": [
+   {
+    "bioguide": "S001183",
+    "amount": 6970.0,
+    "n_expenditures": 1,
+    "first_available_at": "2024-07-25",
+    "last_available_at": "2024-07-25"
+   }
+  ]
+ }
+}

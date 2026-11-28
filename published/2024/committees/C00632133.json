@@ -1,0 +1,224 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00632133",
+ "name": "SWING LEFT",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00632133/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-31",
+  "receipts": 16523464.7,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 5469349.8,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 2500.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 11051614.9,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 15335525.7,
+  "contributions_to_candidates_and_committees": 2253021.15,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 3199103.06,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 502400.0,
+  "n_committees": 3,
+  "top": [
+   {
+    "committee_id": "C00484642",
+    "name": "SMP",
+    "kind": "contribution",
+    "amount": 500000.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-07-15",
+    "last_available_at": "2024-07-15",
+    "fec_url": "https://www.fec.gov/data/committee/C00484642/?cycle=2024"
+   },
+   {
+    "committee_id": "C00670216",
+    "name": "YOUTH PROGRESSIVE ACTION CATALYST",
+    "kind": "contribution",
+    "amount": 2000.0,
+    "n_transactions": 3,
+    "first_available_at": "2025-03-07",
+    "last_available_at": "2025-03-07",
+    "fec_url": "https://www.fec.gov/data/committee/C00670216/?cycle=2024"
+   },
+   {
+    "committee_id": "C00891374",
+    "name": "MANCHESTER-BY-THE-SEA DEMOCRATIC TOWN COMMITTEE",
+    "kind": "contribution",
+    "amount": 400.0,
+    "n_transactions": 1,
+    "first_available_at": "2024-12-05",
+    "last_available_at": "2024-12-05",
+    "fec_url": "https://www.fec.gov/data/committee/C00891374/?cycle=2024"
+   }
+  ]
+ },
+ "gave_to_members": {
+  "total": 70025.0,
+  "n_members": 13,
+  "members": [
+   {
+    "bioguide": "B001230",
+    "amount": 13200.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "G000574",
+    "amount": 13200.0,
+    "n_transactions": 4,
+    "first_date": "2024-03-21",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "D000230",
+    "amount": 7675.0,
+    "n_transactions": 3,
+    "first_date": "2024-01-11",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-02-20",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "G000605",
+    "amount": 7675.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-14",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "T000491",
+    "amount": 7675.0,
+    "n_transactions": 3,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 6600.0,
+    "n_transactions": 2,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "G000600",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "L000601",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "R000622",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "S001223",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "S001225",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "V000136",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   },
+   {
+    "bioguide": "W000830",
+    "amount": 2000.0,
+    "n_transactions": 1,
+    "first_date": "2024-03-29",
+    "last_date": "2024-03-29",
+    "first_available_at": "2024-04-12",
+    "last_available_at": "2024-04-12"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}

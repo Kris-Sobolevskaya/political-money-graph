@@ -1,0 +1,112 @@
+{
+ "schema_version": 2,
+ "committee_id": "C00766220",
+ "name": "MORE BLUE",
+ "cycle": 2024,
+ "fec_url": "https://www.fec.gov/data/committee/C00766220/?cycle=2024",
+ "registration": {
+  "committee_type": {
+   "code": "W",
+   "label": "PAC with non-contribution account - qualified"
+  },
+  "designation": {
+   "code": "U",
+   "label": "Unauthorized"
+  },
+  "organization_type": null,
+  "connected_organization": null
+ },
+ "finances": {
+  "coverage_end_date": "2024-12-18",
+  "receipts": 119687.45,
+  "receipts_breakdown": [
+   {
+    "key": "individuals",
+    "amount": 113487.45,
+    "fec_fields": [
+     "INDV_CONTRIB"
+    ]
+   },
+   {
+    "key": "other_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "OTHER_POL_CMTE_CONTRIB"
+    ]
+   },
+   {
+    "key": "affiliated_committees",
+    "amount": 0.0,
+    "fec_fields": [
+     "TRANS_FROM_AFF"
+    ]
+   },
+   {
+    "key": "other",
+    "amount": 6200.0,
+    "fec_fields": [],
+    "rule": "TTL_RECEIPTS minus the parts above"
+   }
+  ],
+  "breakdown_adds_up": true,
+  "disbursements": 207711.3,
+  "contributions_to_candidates_and_committees": 112785.4,
+  "independent_expenditures": 0.0,
+  "cash_on_hand_end": 0.0,
+  "debts_owed": 0.0
+ },
+ "funded_by_committees": {
+  "total": 0,
+  "n_committees": 0,
+  "top": []
+ },
+ "gave_to_members": {
+  "total": 23750.0,
+  "n_members": 4,
+  "members": [
+   {
+    "bioguide": "G000574",
+    "amount": 10000.0,
+    "n_transactions": 2,
+    "first_date": "2023-09-06",
+    "last_date": "2024-09-17",
+    "first_available_at": "2024-01-22",
+    "last_available_at": "2024-10-11"
+   },
+   {
+    "bioguide": "R000608",
+    "amount": 10000.0,
+    "n_transactions": 3,
+    "first_date": "2023-09-01",
+    "last_date": "2024-10-10",
+    "first_available_at": "2024-01-22",
+    "last_available_at": "2024-10-23"
+   },
+   {
+    "bioguide": "B001230",
+    "amount": 2500.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-17",
+    "last_date": "2024-10-21",
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-12-03"
+   },
+   {
+    "bioguide": "S001208",
+    "amount": 1250.0,
+    "n_transactions": 2,
+    "first_date": "2024-09-17",
+    "last_date": "2024-10-15",
+    "first_available_at": "2024-10-11",
+    "last_available_at": "2024-10-23"
+   }
+  ]
+ },
+ "outside_spending_on_members": {
+  "excluded_unreconciled_total": 0.0,
+  "support_total": 0,
+  "oppose_total": 0,
+  "support": [],
+  "oppose": []
+ }
+}
