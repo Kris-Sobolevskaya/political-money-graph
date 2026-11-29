@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00344663",
  "name": "RESCARE, INC. DBA BRIGHTSPRING HEALTH SERVICES LEGACY FUND (BRIGHTSPRING LEGACY FUND)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "RES-CARE, INC. DBA BRIGHTSPRING HEALTH SERVICES"
+  "connected_organization": "RES-CARE, INC. DBA BRIGHTSPRING HEALTH SERVICES",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

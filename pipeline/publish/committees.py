@@ -5,8 +5,10 @@ campaign or reported outside spending (independent expenditures) for or against 
 are the PAC pages and the links of the network view: a member file names its committees, and a
 committee file names every sitting member it gave to or spent on.
 
-What a committee is comes only from its own FEC registration (type, designation, organization
-type, connected organization). No individual donors are named (DATA_NOTICE.md).
+What a committee is comes from its own FEC registration (type, designation, organization type,
+connected organization) and, when its sponsor is a tax-exempt organization, from the IRS
+exempt-organization file (501(c) subsection and category code). No individual donors are named
+(DATA_NOTICE.md).
 """
 
 from pathlib import Path
@@ -23,6 +25,7 @@ from pipeline.publish.politicians import (
     _num,
     _rows,
 )
+from pipeline.resolution.employers import normalize_sql
 
 # FEC code descriptions, as the FEC words them:
 # fec.gov/campaign-finance-data/committee-type-code-descriptions/ and the committee master file
@@ -61,6 +64,62 @@ ORGANIZATION_TYPES = {
     "V": "Cooperative",
     "W": "Corporation without capital stock",
 }
+
+# 501(c) paragraphs, as IRS Publication 557 titles them. A code not listed keeps its number only.
+SUBSECTIONS = {
+    "01": "Corporation organized under an Act of Congress",
+    "02": "Title-holding corporation",
+    "03": "Religious, educational, charitable, scientific or literary organization",
+    "04": "Civic league or social welfare organization",
+    "05": "Labor, agricultural or horticultural organization",
+    "06": "Business league, chamber of commerce or real estate board",
+    "07": "Social or recreational club",
+    "08": "Fraternal beneficiary society",
+    "10": "Domestic fraternal society",
+    "12": "Benevolent life insurance association, mutual ditch or irrigation company, "
+          "or mutual or cooperative telephone company",
+    "13": "Cemetery company",
+    "19": "Veterans' organization",
+}
+# NTEE (National Taxonomy of Exempt Entities) major groups: the code's first letter. The IRS
+# assigns the code; the organization does not choose it.
+NTEE_MAJOR_GROUPS = {
+    "A": "Arts, Culture and Humanities",
+    "B": "Education",
+    "C": "Environment",
+    "D": "Animal-Related",
+    "E": "Health Care",
+    "F": "Mental Health and Crisis Intervention",
+    "G": "Diseases, Disorders and Medical Disciplines",
+    "H": "Medical Research",
+    "I": "Crime and Legal-Related",
+    "J": "Employment",
+    "K": "Food, Agriculture and Nutrition",
+    "L": "Housing and Shelter",
+    "M": "Public Safety, Disaster Preparedness and Relief",
+    "N": "Recreation and Sports",
+    "O": "Youth Development",
+    "P": "Human Services",
+    "Q": "International, Foreign Affairs and National Security",
+    "R": "Civil Rights, Social Action and Advocacy",
+    "S": "Community Improvement and Capacity Building",
+    "T": "Philanthropy, Voluntarism and Grantmaking Foundations",
+    "U": "Science and Technology",
+    "V": "Social Science",
+    "W": "Public and Societal Benefit",
+    "X": "Religion-Related",
+    "Y": "Mutual and Membership Benefit",
+    "Z": "Unknown",
+}
+# A 501(c)(9) record is an employee benefit plan that carries its employer's name, never the
+# sponsor itself (for example a corporation's benefit trust), so it is not matched.
+EMPLOYEE_BENEFIT_PLAN = "09"
+# FEC organization type of a for-profit corporation: a same-name exempt record may be a different
+# entity, so the match is labelled possible.
+CORPORATION = "C"
+IRS_SOURCE_URL = (
+    "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+)
 
 # Receipts in the FEC PAC and party summary (webk), split like the member page. `other` is
 # TTL_RECEIPTS minus these parts (loans, refunds, nonfederal transfers) and is computed.
@@ -109,8 +168,43 @@ WHERE superseded_by_file_num IS NULL AND support_oppose IN ('S', 'O')
 GROUP BY ALL
 """
 
+# A sponsor is matched to the IRS file when its normalized name (the employer rules) has two or
+# more words and belongs to exactly one EIN. Ambiguous names stay unmatched.
+IRS_SQL = """
+WITH irs AS (
+  SELECT {irs_n} AS n, id AS ein, name, subsection, ntee_code, vintage
+  FROM read_parquet('{p}/registry_irs.parquet')),
+sponsor AS (
+  SELECT committee_id, {org_n} AS n FROM read_parquet('{p}/core_committee.parquet'))
+SELECT s.committee_id, any_value(i.ein) AS ein, any_value(i.name) AS name,
+       any_value(i.subsection) AS subsection, any_value(i.ntee_code) AS ntee_code,
+       any_value(i.vintage) AS vintage
+FROM sponsor s JOIN irs i USING (n)
+WHERE len(string_split(s.n, ' ')) >= 2
+GROUP BY s.committee_id
+HAVING count(DISTINCT i.ein) = 1
+"""
 
-def _who(row):
+
+def _irs_record(row, org_type):
+    """The sponsor's IRS exempt-organization record, or None when there is no usable match."""
+    if row is None or row["subsection"] == EMPLOYEE_BENEFIT_PLAN:
+        return None
+    code, ntee = row["subsection"], row["ntee_code"]
+    return {
+        "ein": row["ein"],
+        "name": row["name"],
+        "match": "possible_match" if org_type == CORPORATION else "exact_name",
+        "subsection": {"code": f"501(c)({int(code)})" if code and code.isdigit() else code,
+                       "label": SUBSECTIONS.get(code)},
+        "ntee": {"code": ntee, "major_group": ntee[0],
+                 "major_group_label": NTEE_MAJOR_GROUPS.get(ntee[0])} if ntee else None,
+        "vintage": row["vintage"],
+        "source_url": IRS_SOURCE_URL,
+    }
+
+
+def _who(row, irs_row=None):
     """What the committee says it is, in the FEC's own codes and words."""
     def coded(code, labels):
         return {"code": code, "label": labels.get(code)} if code else None
@@ -120,6 +214,7 @@ def _who(row):
         "designation": coded(row["designation"], DESIGNATIONS),
         "organization_type": coded(row["org_type"], ORGANIZATION_TYPES),
         "connected_organization": _connected_org(row["connected_org_name"]),
+        "irs_exempt_organization": _irs_record(irs_row, row["org_type"]),
     }
 
 
@@ -195,6 +290,8 @@ def build(parquet_dir, cycle, politicians):
             funders.setdefault(row["committee_id"], []).append(row)
     info = {r["committee_id"]: r for r in _rows(con, COMMITTEE_SQL.format(p=p, cycle=cycle))
             if r["committee_id"] in included}
+    irs = {r["committee_id"]: r for r in _rows(con, IRS_SQL.format(
+        p=p, irs_n=normalize_sql("name"), org_n=normalize_sql("connected_org_name")))}
 
     committees = []
     for cid in sorted(included):
@@ -208,7 +305,7 @@ def build(parquet_dir, cycle, politicians):
             "name": row["name"],
             "cycle": cycle,
             "fec_url": _committee_url(cid, cycle),
-            "registration": _who(row),
+            "registration": _who(row, irs.get(cid)),
             "finances": _finances(row),
             "funded_by_committees": {
                 "total": round(sum(r["amount"] for r in paid_by), 2),

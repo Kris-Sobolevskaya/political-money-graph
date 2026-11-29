@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00207308",
  "name": "AG PROCESSING INC POLITICAL ACTION COMMITTEE, AGPAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "V",
    "label": "Cooperative"
   },
-  "connected_organization": "AG PROCESSING INC POLITICAL ACTION COMMITTEE, AGPAC"
+  "connected_organization": "AG PROCESSING INC POLITICAL ACTION COMMITTEE, AGPAC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

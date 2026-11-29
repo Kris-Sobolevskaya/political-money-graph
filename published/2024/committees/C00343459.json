@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00343459",
  "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION PAC",
  "cycle": 2024,
@@ -14,7 +14,23 @@
    "label": "Lobbyist/Registrant PAC"
   },
   "organization_type": null,
-  "connected_organization": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION"
+  "connected_organization": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
+  "irs_exempt_organization": {
+   "ein": "541871642",
+   "name": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(6)",
+    "label": "Business league, chamber of commerce or real estate board"
+   },
+   "ntee": {
+    "code": "S41",
+    "major_group": "S",
+    "major_group_label": "Community Improvement and Capacity Building"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

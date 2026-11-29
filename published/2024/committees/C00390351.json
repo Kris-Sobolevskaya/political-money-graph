@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00390351",
  "name": "BIOGEN INC. POLITICAL ACTION COMMITTEE A.K.A 'BIOGEN PAC'",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "BIOGEN INC"
+  "connected_organization": "BIOGEN INC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

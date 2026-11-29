@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00127779",
  "name": "PRUDENTIAL FINANCIAL INC. FEDERAL POLITICAL ACTION COMMITTEE (AKA - PRUDENTIAL FEDERAL PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "PRUDENTIAL FINANCIAL, INC."
+  "connected_organization": "PRUDENTIAL FINANCIAL, INC.",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

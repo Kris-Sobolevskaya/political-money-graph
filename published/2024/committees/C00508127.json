@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00508127",
  "name": "NOVOLEX HOLDINGS, LLC RESPONSIBLE GOVERNMENT FUND (NOVOLEX PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "NOVOLEX HOLDINGS, LLC"
+  "connected_organization": "NOVOLEX HOLDINGS, LLC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

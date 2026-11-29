@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00079541",
  "name": "REPRODUCTIVE FREEDOM FOR ALL PAC",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "REPRODUCTIVE FREEDOM FOR ALL"
+  "connected_organization": "REPRODUCTIVE FREEDOM FOR ALL",
+  "irs_exempt_organization": {
+   "ein": "132630359",
+   "name": "REPRODUCTIVE FREEDOM FOR ALL",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(4)",
+    "label": "Civic league or social welfare organization"
+   },
+   "ntee": {
+    "code": "P01",
+    "major_group": "P",
+    "major_group_label": "Human Services"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

@@ -32,11 +32,19 @@ def _fixture(p):
           ('CA1', 'ANN FOR SENATE', 'S', 'P', NULL, NULL),
           ('C1', 'WIDGET WORKERS PAC', 'Q', 'U', 'L', 'WIDGET WORKERS UNION'),
           ('C2', 'STATE PARTY', 'Y', 'U', NULL, 'NONE'),
-          ('C3', 'FRIENDS OF ANN', 'O', 'U', NULL, NULL),
-          ('C4', 'AGAINST ANN', 'O', 'U', NULL, NULL),
-          ('C5', 'JOKE PAC', 'O', 'U', NULL, NULL),
+          ('C3', 'FRIENDS OF ANN', 'O', 'U', 'C', 'ACME AIRLINES, INC.'),
+          ('C4', 'AGAINST ANN', 'O', 'U', 'C', 'BETA BUILDERS INC.'),
+          ('C5', 'JOKE PAC', 'O', 'U', NULL, 'SAME NAME'),
           ('C6', 'WIDGET LOCAL 7 PAC', 'Q', 'U', 'L', 'WIDGET WORKERS LOCAL 7'))
         t(committee_id, name, committee_type, designation, org_type, connected_org_name)""")
+    _table(con, p / "registry_irs.parquet", """
+        SELECT * FROM (VALUES
+          ('Widget Workers Union', '111', '05', 'J40'),
+          ('ACME AIRLINES INC', '222', '09', 'Y43'),
+          ('BETA BUILDERS INC', '333', '06', NULL),
+          ('SAME NAME', '444', '04', NULL),
+          ('SAME NAME', '555', '04', NULL))
+        t(name, id, subsection, ntee_code), (SELECT 'irs' AS source, '2026-11-09' AS vintage)""")
     _table(con, p / "fec_webk_2024.parquet", """
         SELECT * FROM (VALUES
           ('C1', '500', '300', '50', '100', '450', '400', '0', '50', '0', '12/31/2024'))
@@ -153,7 +161,18 @@ def test_committee_overviews_show_registration_money_and_links_to_members(tmp_pa
         "designation": {"code": "U", "label": "Unauthorized"},
         "organization_type": {"code": "L", "label": "Labor organization"},
         "connected_organization": "WIDGET WORKERS UNION",
+        "irs_exempt_organization": {
+            "ein": "111", "name": "Widget Workers Union", "match": "exact_name",
+            "subsection": {"code": "501(c)(5)",
+                           "label": "Labor, agricultural or horticultural organization"},
+            "ntee": {"code": "J40", "major_group": "J", "major_group_label": "Employment"},
+            "vintage": "2026-11-09", "source_url": committees.IRS_SOURCE_URL,
+        },
     }
+    irs = {cid: by_id[cid]["registration"]["irs_exempt_organization"] for cid in by_id}
+    assert irs["C3"] is None  # a same-name employee benefit plan is not the sponsor
+    assert (irs["C4"]["match"], irs["C4"]["ntee"]) == ("possible_match", None)  # a corporation
+    assert irs["C5"] is None  # two EINs share the name: left unmatched
     parts = {p["key"]: p["amount"] for p in pac["finances"]["receipts_breakdown"]}
     assert parts == {"individuals": 300, "other_committees": 50, "affiliated_committees": 100,
                      "other": 50}

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00254193",
  "name": "UNIFORMED FIREFIGHTERS ASSOCIATION OF NEW YORK POLITICAL ACTION COMMITTEE (FIRE PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "L",
    "label": "Labor organization"
   },
-  "connected_organization": "UNIFORMED FIREFIGHTERS ASSOCIATION"
+  "connected_organization": "UNIFORMED FIREFIGHTERS ASSOCIATION",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

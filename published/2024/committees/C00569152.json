@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00569152",
  "name": "ST SHARED SERVICES LLC D/B/A KEENOVA THERAPEUTICS PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "ST SHARED SERVICES LLC"
+  "connected_organization": "ST SHARED SERVICES LLC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

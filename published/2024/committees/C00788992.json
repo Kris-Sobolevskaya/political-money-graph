@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00788992",
  "name": "THE WILDERNESS SOCIETY ACTION FUND POLITICAL ACTION COMMITTEE (PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "THE WILDERNESS SOCIETY ACTION FUND"
+  "connected_organization": "THE WILDERNESS SOCIETY ACTION FUND",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00000885",
  "name": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES POLITICAL ACTION TOGETHER POLITICAL COMMITTEE",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "L",
    "label": "Labor organization"
   },
-  "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES"
+  "connected_organization": "INTERNATIONAL UNION OF PAINTERS AND ALLIED TRADES",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

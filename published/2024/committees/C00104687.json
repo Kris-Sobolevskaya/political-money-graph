@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00104687",
  "name": "AO SMITH CORPORATION POLITICAL ACTION COMMITTEE (AOSPAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "A. O. SMITH CORPORATION"
+  "connected_organization": "A. O. SMITH CORPORATION",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00012476",
  "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "L",
    "label": "Labor organization"
   },
-  "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC"
+  "connected_organization": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

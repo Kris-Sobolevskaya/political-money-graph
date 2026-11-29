@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00637504",
  "name": "SOCIAL SECURITY WORKS PAC",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "SOCIAL SECURITY WORKS"
+  "connected_organization": "SOCIAL SECURITY WORKS",
+  "irs_exempt_organization": {
+   "ein": "461373125",
+   "name": "SOCIAL SECURITY WORKS",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(4)",
+    "label": "Civic league or social welfare organization"
+   },
+   "ntee": {
+    "code": "W20",
+    "major_group": "W",
+    "major_group_label": "Public and Societal Benefit"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

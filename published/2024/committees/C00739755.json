@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00739755",
  "name": "WATERFOWL PAC - FEDERAL",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "CALIFORNIA WATERFOWL ASSOCIATION"
+  "connected_organization": "CALIFORNIA WATERFOWL ASSOCIATION",
+  "irs_exempt_organization": {
+   "ein": "941149574",
+   "name": "CALIFORNIA WATERFOWL ASSOCIATION",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(3)",
+    "label": "Religious, educational, charitable, scientific or literary organization"
+   },
+   "ntee": {
+    "code": "C320",
+    "major_group": "C",
+    "major_group_label": "Environment"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

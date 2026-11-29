@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00475194",
  "name": "THE TOY ASSOCIATION INC POLITICAL ACTION COMMITTEE (TOY PAC)",
  "cycle": 2024,
@@ -17,7 +17,19 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "THE TOY ASSOCIATION, INC."
+  "connected_organization": "THE TOY ASSOCIATION, INC.",
+  "irs_exempt_organization": {
+   "ein": "135591570",
+   "name": "THE TOY ASSOCIATION INC",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(6)",
+    "label": "Business league, chamber of commerce or real estate board"
+   },
+   "ntee": null,
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-11-25",

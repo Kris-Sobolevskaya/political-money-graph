@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00332031",
  "name": "INDEPENDENT ELECTRICAL CONTRACTORS PAC (IEC PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": null
+  "connected_organization": null,
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

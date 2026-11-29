@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00252940",
  "name": "LEAGUE OF CONSERVATION VOTERS ACTION FUND",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "LEAGUE OF CONSERVATION VOTERS, INC"
+  "connected_organization": "LEAGUE OF CONSERVATION VOTERS, INC",
+  "irs_exempt_organization": {
+   "ein": "521733698",
+   "name": "LEAGUE OF CONSERVATION VOTERS INC",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(4)",
+    "label": "Civic league or social welfare organization"
+   },
+   "ntee": {
+    "code": "R01",
+    "major_group": "R",
+    "major_group_label": "Civil Rights, Social Action and Advocacy"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

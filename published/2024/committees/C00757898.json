@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00757898",
  "name": "CLARK STREET ASSOCIATES LLC PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "CLARK STREET ASSOCIATES LLC"
+  "connected_organization": "CLARK STREET ASSOCIATES LLC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

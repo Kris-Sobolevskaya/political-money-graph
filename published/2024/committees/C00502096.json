@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00502096",
  "name": "MICHIGAN'S FUTURE PAC",
  "cycle": 2024,
@@ -14,7 +14,8 @@
    "label": "Leadership PAC"
   },
   "organization_type": null,
-  "connected_organization": "KILDEE"
+  "connected_organization": "KILDEE",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

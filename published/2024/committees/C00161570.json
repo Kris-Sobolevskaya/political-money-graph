@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00161570",
  "name": "AMERICAN PUBLIC POWER ASSOCIATION, PUBLIC OWNERSHIP OF ELECTRIC RESOURCES PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "AMERICAN PUBLIC POWER ASSOCIATION"
+  "connected_organization": "AMERICAN PUBLIC POWER ASSOCIATION",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

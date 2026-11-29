@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00629766",
  "name": "SOUTH CAROLINA FARM BUREAU FEDERATION POLITICAL ACTION COMMITTEE",
  "cycle": 2024,
@@ -17,7 +17,19 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "SOUTH CAROLINA FARM BUREAU FEDERATION"
+  "connected_organization": "SOUTH CAROLINA FARM BUREAU FEDERATION",
+  "irs_exempt_organization": {
+   "ein": "570473090",
+   "name": "SOUTH CAROLINA FARM BUREAU FEDERATION",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(5)",
+    "label": "Labor, agricultural or horticultural organization"
+   },
+   "ntee": null,
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00151563",
  "name": "DOLLAR SAVINGS BANK POLITICAL ACTION COMMITTEE (DOLPAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "W",
    "label": "Corporation without capital stock"
   },
-  "connected_organization": "DOLLAR SAVINGS BANK"
+  "connected_organization": "DOLLAR SAVINGS BANK",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

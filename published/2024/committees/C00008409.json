@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00008409",
  "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL #302 VOLUNTARY POLITICAL FUND",
  "cycle": 2024,
@@ -17,7 +17,19 @@
    "code": "L",
    "label": "Labor organization"
   },
-  "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 302"
+  "connected_organization": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 302",
+  "irs_exempt_organization": {
+   "ein": "910257483",
+   "name": "INTERNATIONAL UNION OF OPERATING ENGINEERS LOCAL 302",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(5)",
+    "label": "Labor, agricultural or horticultural organization"
+   },
+   "ntee": null,
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00736421",
  "name": "DELEK US HOLDINGS LLC PAC  (AKA DK PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "DELEK US HOLDINGS LLC"
+  "connected_organization": "DELEK US HOLDINGS LLC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

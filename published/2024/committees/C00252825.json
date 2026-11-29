@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00252825",
  "name": "PLUMBERS UNION LOCAL 690 POLITICAL ACTION COMMITTEE",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "L",
    "label": "Labor organization"
   },
-  "connected_organization": "PLUMBERS UNION LOCAL 690"
+  "connected_organization": "PLUMBERS UNION LOCAL 690",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

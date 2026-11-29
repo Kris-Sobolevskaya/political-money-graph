@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00651265",
  "name": "LOUISIANA HEALTH SERVICE & INDEMNITY COMPANY DBA BLUE CROSS & BLUE SHIELD OF LOUISIANA PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "W",
    "label": "Corporation without capital stock"
   },
-  "connected_organization": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC"
+  "connected_organization": "BLUEPAC - BLUE CROSS BLUE SHIELD ASSOCIATION PAC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

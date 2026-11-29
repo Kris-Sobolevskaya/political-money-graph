@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00410670",
  "name": "HEALTH ALLIANCE PLAN PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "HEALTH ALLIANCE PLAN"
+  "connected_organization": "HEALTH ALLIANCE PLAN",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

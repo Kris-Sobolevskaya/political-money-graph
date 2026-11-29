@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00870238",
  "name": "ONDER FOR CONGRESS",
  "cycle": 2024,
@@ -14,7 +14,8 @@
    "label": "Principal campaign committee of a candidate"
   },
   "organization_type": null,
-  "connected_organization": "ONDER VICTORY FUND"
+  "connected_organization": "ONDER VICTORY FUND",
+  "irs_exempt_organization": null
  },
  "finances": null,
  "funded_by_committees": {

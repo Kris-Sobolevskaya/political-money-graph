@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C90016437",
  "name": "NATIONAL ASSOCIATION OF HOME BUILDERS",
  "cycle": 2024,
@@ -14,7 +14,8 @@
    "label": "Unauthorized"
   },
   "organization_type": null,
-  "connected_organization": null
+  "connected_organization": null,
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-09-30",

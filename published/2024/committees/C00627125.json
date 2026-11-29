@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00627125",
  "name": "THE WINNER'S CIRCLE POLITICAL ACTION COMMITTEE",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "W",
    "label": "Corporation without capital stock"
   },
-  "connected_organization": "THE WINNER'S CIRCLE"
+  "connected_organization": "THE WINNER'S CIRCLE",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2023-11-26",

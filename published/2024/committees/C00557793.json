@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00557793",
  "name": "BLUE ORIGIN LLC POLITICAL ACTION COMMITTEE (BLUE ORIGIN PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "W",
    "label": "Corporation without capital stock"
   },
-  "connected_organization": "BLUE ORIGIN, LLC"
+  "connected_organization": "BLUE ORIGIN, LLC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00567883",
  "name": "AMERICAN ASSOCIATION OF CHILD & ADOLESCENT PSYCHIATRY PAC (AACAP-PAC)",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "AMERICAN ASSOCIATION OF CHILD AND ADOLESCENT PSYCHIATRY"
+  "connected_organization": "AMERICAN ASSOCIATION OF CHILD AND ADOLESCENT PSYCHIATRY",
+  "irs_exempt_organization": {
+   "ein": "463269663",
+   "name": "AMERICAN ASSOCIATION OF CHILD AND ADOLESCENT PSYCHIATRY",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(6)",
+    "label": "Business league, chamber of commerce or real estate board"
+   },
+   "ntee": {
+    "code": "F70",
+    "major_group": "F",
+    "major_group_label": "Mental Health and Crisis Intervention"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

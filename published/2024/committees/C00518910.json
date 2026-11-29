@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00518910",
  "name": "RENEWABLE FUELS ASSOCIATION PAC (RENEWABLE FUELS PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "RENEWABLE FUELS ASSOCIATION PAC (RENEWABLE FUELS PAC)"
+  "connected_organization": "RENEWABLE FUELS ASSOCIATION PAC (RENEWABLE FUELS PAC)",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

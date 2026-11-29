@@ -36,6 +36,7 @@ A committee is published when, in the cycle, it gave directly (24K) to a sitting
 | Field | Meaning |
 |---|---|
 | `registration` | What the committee registered as with the FEC: `committee_type`, `designation` and `organization_type`, each as the FEC code and the FEC's own label, and `connected_organization` (the company, union or association that sponsors a PAC). Any field can be null. |
+| `registration.irs_exempt_organization` | The sponsor's record in the IRS exempt-organization file, or null. Matched when the sponsor's name, normalized by the employer rules (case, punctuation, legal suffixes), has two or more words and belongs to exactly one IRS EIN (employer identification number). `match` is `exact_name`, or `possible_match` when the FEC lists the sponsor as a corporation, since a same-name exempt record may be a different entity. 501(c)(9) records (employee benefit plans that carry the employer's name) are never matched. Fields: `ein`, `name` as the IRS lists it, `subsection` (the 501(c) paragraph and its IRS Publication 557 title), `ntee` (the category code the IRS assigned, with its major group; null when the IRS gives none), `vintage` (the IRS file's last-modified date; a current snapshot, not as of the gifts) and `source_url`. |
 | `finances` | From the FEC PAC and party summary file (`webk`): receipts with a four-part breakdown that adds up like the member page's, disbursements, contributions to candidates and committees, independent expenditures, cash on hand and debts. Null when the FEC file has no row for the committee; this is a gap, not zero. |
 | `funded_by_committees` | Committees that paid this one: `contribution` (24K) or `transfer_from_affiliate` (24G). Largest 10 in `top`. Individual donors are not listed. |
 | `gave_to_members` | Every sitting member this committee gave to directly, by `bioguide` (name, chamber, state and party are in `index.json`), with both date pairs. Amounts match the member file's `committee_contributions` for the same committee. |
@@ -49,4 +50,5 @@ A committee is published when, in the cycle, it gave directly (24K) to a sitting
 
 Bump `SCHEMA_VERSION` in `pipeline/publish/politicians.py` and note it here when a field changes meaning or is removed.
 
+- 3 (2026-11-29): committee `registration` gains `irs_exempt_organization`.
 - 2 (2026-11-28): committee files added; member committee gifts gain `first_available_at` and `last_available_at`.

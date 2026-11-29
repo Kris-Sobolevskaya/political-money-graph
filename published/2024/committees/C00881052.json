@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00881052",
  "name": "O PAC",
  "cycle": 2024,
@@ -14,7 +14,8 @@
    "label": "Leadership PAC"
   },
   "organization_type": null,
-  "connected_organization": "OLSZEWSKI"
+  "connected_organization": "OLSZEWSKI",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

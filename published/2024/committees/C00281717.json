@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00281717",
  "name": "AMERICAN TRAFFIC SAFETY SERVICES ASSOCIATION PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "AMERICAN TRAFFIC SAFETY SERVICES ASSOCIATION"
+  "connected_organization": "AMERICAN TRAFFIC SAFETY SERVICES ASSOCIATION",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

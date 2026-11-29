@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00664318",
  "name": "DEMOCRACY SUMMER LEADERSHIP PAC",
  "cycle": 2024,
@@ -14,7 +14,8 @@
    "label": "Leadership PAC"
   },
   "organization_type": null,
-  "connected_organization": "RASKIN"
+  "connected_organization": "RASKIN",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

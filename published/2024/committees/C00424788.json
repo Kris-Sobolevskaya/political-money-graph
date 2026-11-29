@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00424788",
  "name": "AMBULATORY SURGERY CENTER ASSOCIATION PAC (ASCAPAC)",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "AMBULATORY SURGERY CENTER ASSOCIATION"
+  "connected_organization": "AMBULATORY SURGERY CENTER ASSOCIATION",
+  "irs_exempt_organization": {
+   "ein": "202266365",
+   "name": "AMBULATORY SURGERY CENTER ASSOCIATION INC",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(6)",
+    "label": "Business league, chamber of commerce or real estate board"
+   },
+   "ntee": {
+    "code": "S41",
+    "major_group": "S",
+    "major_group_label": "Community Improvement and Capacity Building"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

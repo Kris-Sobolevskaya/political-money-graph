@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00654079",
  "name": "AEG PAC",
  "cycle": 2024,
@@ -14,7 +14,8 @@
    "label": "Unauthorized"
   },
   "organization_type": null,
-  "connected_organization": "GONZALEZ VICTORY FUND"
+  "connected_organization": "GONZALEZ VICTORY FUND",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

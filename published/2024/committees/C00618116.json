@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00618116",
  "name": "AMERICAN SECURITIES ASSOCIATION POLITICAL ACTION COMMITTEE",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "AMERICAN SECURITIES ASSOCIATION"
+  "connected_organization": "AMERICAN SECURITIES ASSOCIATION",
+  "irs_exempt_organization": {
+   "ein": "471568594",
+   "name": "AMERICAN SECURITIES ASSOCIATION",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(6)",
+    "label": "Business league, chamber of commerce or real estate board"
+   },
+   "ntee": {
+    "code": "Y03",
+    "major_group": "Y",
+    "major_group_label": "Mutual and Membership Benefit"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

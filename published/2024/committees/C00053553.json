@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00053553",
  "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA POLITICAL VICTORY FUND",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "NATIONAL RIFLE ASSOCIATION OF AMERICA"
+  "connected_organization": "NATIONAL RIFLE ASSOCIATION OF AMERICA",
+  "irs_exempt_organization": {
+   "ein": "530116130",
+   "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(4)",
+    "label": "Civic league or social welfare organization"
+   },
+   "ntee": {
+    "code": "R60",
+    "major_group": "R",
+    "major_group_label": "Civil Rights, Social Action and Advocacy"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

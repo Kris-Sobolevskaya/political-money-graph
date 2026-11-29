@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00472225",
  "name": "EMBRAER AIRCRAFT HOLDING, INC. - EVE HOLDING, INC. POLITICAL ACTION COMMITTEE (EMBRAER-EVE PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "EVE HOLDING, INC"
+  "connected_organization": "EVE HOLDING, INC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

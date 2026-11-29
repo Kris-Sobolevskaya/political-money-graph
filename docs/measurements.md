@@ -191,3 +191,14 @@ Rebuilt `employers_2024.parquet` with the alias file (37 reviewed rows), the SEC
 - The committee files and the member files agree exactly: gifts $387,110,404 and outside spending $995,804,181.03 from either side.
 - 443 published committees have no row in the PAC and party summary file (`webk`); 427 of them are candidate committees (House 371, Senate 56), which that file does not cover.
 - 79 of 3,968 committees with a summary row gave sitting members more than 105% of their FEC "contributions to other committees" figure; 46 of them report zero there. Together they gave $4,277,700 (1.1% of the $387 million). Not investigated further.
+
+## IRS type and category for PAC sponsors, 2024 cycle (run 2026-11-29)
+
+IRS exempt-organization file last modified 2026-11-09 (1,984,891 name and EIN rows, 1,408,850 with a category code), matched to the sponsors of the 4,411 published committees.
+
+- 2,904 committees name a sponsor. 406 sponsor names belong to exactly one EIN; 4 of those are 501(c)(9) employee benefit plans carrying a company's name (for example a United Airlines plan) and are not matched. That leaves 402 committees with an IRS record: 393 `exact_name` and 9 `possible_match` (sponsor filed with the FEC as a corporation).
+- Types: 501(c)(6) business leagues and trade groups 305, 501(c)(4) social welfare 48, 501(c)(5) labor and agricultural 41, 501(c)(3) 5, others 3.
+- 123 of the 402 have a category code. Most 501(c)(6) records have none (77 of 305 do). Largest major group: S, Community Improvement and Capacity Building (60), which is the code the IRS gives most business leagues (S41), so it says little about policy interest.
+- Labor sponsors rarely match: unions share names across many locals, each with its own EIN, so the name is ambiguous and stays unmatched.
+- The matched committees gave sitting members $67.4 million of the $387.1 million in direct gifts ($66.5 million `exact_name`, $0.9 million `possible_match`).
+- Not checked: the 9 possible matches were read by eye during design (for example a corporation matching a same-name 501(c)(3) historical society); precision of the exact matches is not measured.

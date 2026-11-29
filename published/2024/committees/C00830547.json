@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00830547",
  "name": "ILLINOIS BLACK BUSINESS POLITICAL ACTION FUND, INC.",
  "cycle": 2024,
@@ -17,7 +17,19 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "ILLINOIS STATE BLACK CHAMBER OF COMMERCE, INC."
+  "connected_organization": "ILLINOIS STATE BLACK CHAMBER OF COMMERCE, INC.",
+  "irs_exempt_organization": {
+   "ein": "364478202",
+   "name": "ILLINOIS STATE BLACK CHAMBER OF COMMERCE INC",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(6)",
+    "label": "Business league, chamber of commerce or real estate board"
+   },
+   "ntee": null,
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2023-03-31",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00459289",
  "name": "EHEALTH INC. POLITICAL ACTION COMMITTEE (EHEALTH PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "EHEALTH INC."
+  "connected_organization": "EHEALTH INC.",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

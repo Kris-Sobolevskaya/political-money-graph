@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00475475",
  "name": "WYNN RESORTS LIMITED INITIATIVE FOR PUBLIC POLICY",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "WYNN RESORTS, LIMITED"
+  "connected_organization": "WYNN RESORTS, LIMITED",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

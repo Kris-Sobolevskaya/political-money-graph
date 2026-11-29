@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00322727",
  "name": "AMERICAN CONCRETE PAVEMENT ASSOCIATION PAC (ACPA)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "AMERICAN CONCRETE PAVEMENT ASSOCIATION PAC (ACPA)"
+  "connected_organization": "AMERICAN CONCRETE PAVEMENT ASSOCIATION PAC (ACPA)",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

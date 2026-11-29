@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00442020",
  "name": "ENVIRONMENT AMERICA INC. VOTER ACTION (ABBV. 'ENVIRONMENT AMERICA VOTER ACTION')",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "ENVIRONMENT AMERICA, INC."
+  "connected_organization": "ENVIRONMENT AMERICA, INC.",
+  "irs_exempt_organization": {
+   "ein": "205355252",
+   "name": "ENVIRONMENT AMERICA INC",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(4)",
+    "label": "Civic league or social welfare organization"
+   },
+   "ntee": {
+    "code": "C30",
+    "major_group": "C",
+    "major_group_label": "Environment"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

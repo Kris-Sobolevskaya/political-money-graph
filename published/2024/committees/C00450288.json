@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00450288",
  "name": "RENAISSANCE HEALTH SERVICE CORPORATION POLITICAL ACTION COMMITTEE",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "W",
    "label": "Corporation without capital stock"
   },
-  "connected_organization": "RENAISSANCE HEALTH SERVICE CORPORATION"
+  "connected_organization": "RENAISSANCE HEALTH SERVICE CORPORATION",
+  "irs_exempt_organization": {
+   "ein": "381675667",
+   "name": "RENAISSANCE HEALTH SERVICE CORPORATION",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(4)",
+    "label": "Civic league or social welfare organization"
+   },
+   "ntee": {
+    "code": "E31",
+    "major_group": "E",
+    "major_group_label": "Health Care"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

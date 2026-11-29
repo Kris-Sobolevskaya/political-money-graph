@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00563015",
  "name": "AMERICAN SUNTANNING ASSOCIATION PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "AMERICAN SUNTANNING ASOCIATION"
+  "connected_organization": "AMERICAN SUNTANNING ASOCIATION",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

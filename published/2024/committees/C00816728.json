@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00816728",
  "name": "MARQUIS MASTER SC, INC. PAC (MARQUIS PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "MARQUIS MASTER SC, INC."
+  "connected_organization": "MARQUIS MASTER SC, INC.",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

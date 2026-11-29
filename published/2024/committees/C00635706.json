@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00635706",
  "name": "DRILLERSPAC, A POLITICAL ACTION COMMITTEE OF THE INTERNATIONAL ASSOCIATION OF DRILLING CONTRACTORS",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "INTERNATIONAL ASSOCIATION OF DRILLING CONTRACTORS"
+  "connected_organization": "INTERNATIONAL ASSOCIATION OF DRILLING CONTRACTORS",
+  "irs_exempt_organization": {
+   "ein": "750110385",
+   "name": "INTERNATIONAL ASSOCIATION OF DRILLING CONTRACTORS",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(6)",
+    "label": "Business league, chamber of commerce or real estate board"
+   },
+   "ntee": {
+    "code": "B03",
+    "major_group": "B",
+    "major_group_label": "Education"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

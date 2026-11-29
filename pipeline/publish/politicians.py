@@ -12,7 +12,7 @@ from pathlib import Path
 
 import duckdb
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 TOP_N = 10
 FEC = "https://www.fec.gov/data"
 

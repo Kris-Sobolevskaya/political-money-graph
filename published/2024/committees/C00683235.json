@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00683235",
  "name": "WESTERN TREE NUT ASSOCIATION FEDERAL PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "T",
    "label": "Trade association"
   },
-  "connected_organization": "WESTERN TREE NUT ASSOCIATION"
+  "connected_organization": "WESTERN TREE NUT ASSOCIATION",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

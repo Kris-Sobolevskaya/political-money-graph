@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00395533",
  "name": "THE NATIONAL RIGHT TO WORK COMMITTEE PAC",
  "cycle": 2024,
@@ -17,7 +17,19 @@
    "code": "W",
    "label": "Corporation without capital stock"
   },
-  "connected_organization": "THE NATIONAL RIGHT TO WORK COMMITTEE"
+  "connected_organization": "THE NATIONAL RIGHT TO WORK COMMITTEE",
+  "irs_exempt_organization": {
+   "ein": "510147724",
+   "name": "THE NATIONAL RIGHT TO WORK COMMITTEE INC",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(4)",
+    "label": "Civic league or social welfare organization"
+   },
+   "ntee": null,
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

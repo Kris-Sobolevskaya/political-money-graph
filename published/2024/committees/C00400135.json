@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00400135",
  "name": "UNITED HEALTH SERVICES PAC, INC.",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "UNITED HEALTH SERVICES, INC."
+  "connected_organization": "UNITED HEALTH SERVICES, INC.",
+  "irs_exempt_organization": {
+   "ein": "222682421",
+   "name": "UNITED HEALTH SERVICES INC",
+   "match": "possible_match",
+   "subsection": {
+    "code": "501(c)(3)",
+    "label": "Religious, educational, charitable, scientific or literary organization"
+   },
+   "ntee": {
+    "code": "E21Z",
+    "major_group": "E",
+    "major_group_label": "Health Care"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

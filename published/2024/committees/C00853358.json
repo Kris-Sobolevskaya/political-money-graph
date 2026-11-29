@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00853358",
  "name": "NEPA NEXT PAC",
  "cycle": 2024,
@@ -14,7 +14,8 @@
    "label": "Leadership PAC"
   },
   "organization_type": null,
-  "connected_organization": "BRESNAHAN"
+  "connected_organization": "BRESNAHAN",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00580415",
  "name": "NEW YORK RENEWAL PAC",
  "cycle": 2024,
@@ -14,7 +14,8 @@
    "label": "Unauthorized"
   },
   "organization_type": null,
-  "connected_organization": "PROTECT THE HOUSE"
+  "connected_organization": "PROTECT THE HOUSE",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-09-19",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00215129",
  "name": "GREYHOUND LINES, INC., FLIX NORTH AMERICA INC. AND FLIXBUS INC.POLITICAL ACTION COMMITTEE",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "GREYHOUND LINES, INC."
+  "connected_organization": "GREYHOUND LINES, INC.",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

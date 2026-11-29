@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00503003",
  "name": "BLUECROSS BLUESHIELD OF TENNESSEE INC POLITICAL ACTION COMMITTEE (BCBSTN PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "W",
    "label": "Corporation without capital stock"
   },
-  "connected_organization": "BLUE CROSS BLUE SHIELD OF ALABAMA PAC"
+  "connected_organization": "BLUE CROSS BLUE SHIELD OF ALABAMA PAC",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

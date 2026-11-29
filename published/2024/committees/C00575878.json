@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00575878",
  "name": "MURRAY PLUMBING & HEATING CORPORATION PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "MURRAY PLUMBING & HEATING CORPORATION"
+  "connected_organization": "MURRAY PLUMBING & HEATING CORPORATION",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

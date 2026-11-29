@@ -4,7 +4,8 @@ Both are public snapshots of today's registry, not as-of the contribution date, 
 carries the vintage (publish or last-modified date) of the file it came from. Names are stored as
 published; normalization and matching happen in pipeline/resolution/employers.py.
 
-Output columns (one Parquet file per registry): name, id, source, vintage.
+Output columns (one Parquet file per registry): name, id, source, vintage. The IRS file also keeps
+`subsection` (the 501(c) paragraph) and `ntee_code` (the IRS category code), used on PAC pages.
 """
 
 import zipfile
@@ -83,13 +84,14 @@ def fetch_irs(raw_dir, client=None):
 
 
 def stage_irs(paths, vintage, out_path):
-    """One row per (organization name, EIN) across the IRS files."""
+    """One row per (organization name, EIN) , with its 501(c) subsection and category code."""
     files = "[" + ", ".join(f"'{Path(p).as_posix()}'" for p in paths) + "]"
     con = duckdb.connect()
     con.execute(
         f"""COPY (
-              SELECT DISTINCT NAME AS name, EIN AS id, 'irs' AS source, '{vintage}' AS vintage
-              FROM read_csv({files}, all_varchar=true, ignore_errors=true)
+              SELECT DISTINCT NAME AS name, EIN AS id, 'irs' AS source, '{vintage}' AS vintage,
+                     SUBSECTION AS subsection, NULLIF(NTEE_CD, '') AS ntee_code
+              FROM read_csv({files}, header=true, all_varchar=true, ignore_errors=true)
               WHERE NAME IS NOT NULL AND NAME <> ''
             ) TO '{Path(out_path).as_posix()}' (FORMAT parquet)"""
     )

@@ -34,10 +34,13 @@ def test_stage_gleif_keeps_us_active_general_and_all_names(tmp_path):
 
 
 def test_stage_irs_reads_every_part(tmp_path):
-    for part, name in ((1, "Alpha Foundation"), (2, "Beta Union")):
-        (tmp_path / f"eo{part}.csv").write_text(f"EIN,NAME\n00000000{part},{name}\n")
+    for part, name, ntee in ((1, "Alpha Foundation", "B20"), (2, "Beta Union", "")):
+        (tmp_path / f"eo{part}.csv").write_text(
+            f"EIN,NAME,SUBSECTION,NTEE_CD\n00000000{part},{name},0{part + 2},{ntee}\n")
     out = registries.stage_irs(
         [tmp_path / "eo1.csv", tmp_path / "eo2.csv"], "2026-11-09", tmp_path / "irs.parquet"
     )
-    got = duckdb.connect().execute(f"select name, id from '{out.as_posix()}' order by id").fetchall()
-    assert got == [("Alpha Foundation", "000000001"), ("Beta Union", "000000002")]
+    sql = f"select name, id, subsection, ntee_code from '{out.as_posix()}' order by id"
+    got = duckdb.connect().execute(sql).fetchall()
+    assert got == [("Alpha Foundation", "000000001", "03", "B20"),
+                   ("Beta Union", "000000002", "04", None)]  # a blank code stays missing

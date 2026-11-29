@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00880724",
  "name": "CONSERVATIVE SERVICE ACTION RESULTS (CSAR) PAC",
  "cycle": 2024,
@@ -14,7 +14,8 @@
    "label": "Leadership PAC"
   },
   "organization_type": null,
-  "connected_organization": "DOWNING"
+  "connected_organization": "DOWNING",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

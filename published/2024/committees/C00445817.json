@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00445817",
  "name": "AMERICAN COLLEGE OF RADIATION ONCOLOGY, INC. POLITICAL ACTION COMMITEE (ACRO PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "M",
    "label": "Membership organization"
   },
-  "connected_organization": "AMERICAN COLLEGE OF RADIATION ONCOLOGY (ACRO)"
+  "connected_organization": "AMERICAN COLLEGE OF RADIATION ONCOLOGY (ACRO)",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

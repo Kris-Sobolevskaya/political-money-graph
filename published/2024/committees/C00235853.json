@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00235853",
  "name": "HUMAN RIGHTS CAMPAIGN PAC",
  "cycle": 2024,
@@ -14,7 +14,23 @@
    "label": "Lobbyist/Registrant PAC"
   },
   "organization_type": null,
-  "connected_organization": "HUMAN RIGHTS CAMPAIGN"
+  "connected_organization": "HUMAN RIGHTS CAMPAIGN",
+  "irs_exempt_organization": {
+   "ein": "521243457",
+   "name": "HUMAN RIGHTS CAMPAIGN INC",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(4)",
+    "label": "Civic league or social welfare organization"
+   },
+   "ntee": {
+    "code": "R26",
+    "major_group": "R",
+    "major_group_label": "Civil Rights, Social Action and Advocacy"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

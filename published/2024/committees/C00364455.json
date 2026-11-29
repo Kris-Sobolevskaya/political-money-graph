@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00364455",
  "name": "FIDELITY NATIONAL FINANCIAL INC PAC 2001",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "FIDELITY NATIONAL FINANCIAL, INC."
+  "connected_organization": "FIDELITY NATIONAL FINANCIAL, INC.",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

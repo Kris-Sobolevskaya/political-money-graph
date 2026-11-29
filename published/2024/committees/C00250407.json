@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00250407",
  "name": "SOUTHERN NUCLEAR OPERATING COMPANY, INC. PAC",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "SOUTHERN NUCLEAR OPERATING COMPANY"
+  "connected_organization": "SOUTHERN NUCLEAR OPERATING COMPANY",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

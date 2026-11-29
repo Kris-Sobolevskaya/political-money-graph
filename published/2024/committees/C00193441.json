@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00193441",
  "name": "ILLINOIS AGRICULTURAL ASSOCIATION ACTIVATOR POLITICAL INVOLVEMENT FUND (FED) 'ACTIVATOR'/'ILLINOIS FARM BUREAU ACTIVATOR'",
  "cycle": 2024,
@@ -14,7 +14,19 @@
    "label": "Lobbyist/Registrant PAC"
   },
   "organization_type": null,
-  "connected_organization": "ILLINOIS AGRICULTURAL ASSOCIATION"
+  "connected_organization": "ILLINOIS AGRICULTURAL ASSOCIATION",
+  "irs_exempt_organization": {
+   "ein": "370809856",
+   "name": "ILLINOIS AGRICULTURAL ASSOCIATION",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(5)",
+    "label": "Labor, agricultural or horticultural organization"
+   },
+   "ntee": null,
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00141572",
  "name": "RIGHT TO LIFE/OREGON PAC",
  "cycle": 2024,
@@ -14,7 +14,19 @@
    "label": "Unauthorized"
   },
   "organization_type": null,
-  "connected_organization": "OREGON RIGHT TO LIFE"
+  "connected_organization": "OREGON RIGHT TO LIFE",
+  "irs_exempt_organization": {
+   "ein": "930593128",
+   "name": "OREGON RIGHT TO LIFE",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(4)",
+    "label": "Civic league or social welfare organization"
+   },
+   "ntee": null,
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

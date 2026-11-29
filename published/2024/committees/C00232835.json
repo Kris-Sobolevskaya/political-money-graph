@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00232835",
  "name": "PLUMBERS & PIPEFITTERS LOCAL #333 FEDERAL PAC FUND",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "L",
    "label": "Labor organization"
   },
-  "connected_organization": "PLUMBERS & PIPEFITTERS LOCAL #333"
+  "connected_organization": "PLUMBERS & PIPEFITTERS LOCAL #333",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

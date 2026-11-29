@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00461418",
  "name": "NATIONAL UNION OF HEALTHCARE WORKERS FEDERAL COMMITTEE ON POLITICAL EDUCATION",
  "cycle": 2024,
@@ -17,7 +17,23 @@
    "code": "L",
    "label": "Labor organization"
   },
-  "connected_organization": "NATIONAL UNION OF HEALTHCARE WORKERS"
+  "connected_organization": "NATIONAL UNION OF HEALTHCARE WORKERS",
+  "irs_exempt_organization": {
+   "ein": "264158546",
+   "name": "NATIONAL UNION OF HEALTHCARE WORKERS",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(5)",
+    "label": "Labor, agricultural or horticultural organization"
+   },
+   "ntee": {
+    "code": "J40",
+    "major_group": "J",
+    "major_group_label": "Employment"
+   },
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00012245",
  "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
  "cycle": 2024,
@@ -17,7 +17,8 @@
    "code": "C",
    "label": "Corporation"
   },
-  "connected_organization": "UBS AMERICAS INC."
+  "connected_organization": "UBS AMERICAS INC.",
+  "irs_exempt_organization": null
  },
  "finances": {
   "coverage_end_date": "2024-12-31",

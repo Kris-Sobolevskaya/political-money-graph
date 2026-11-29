@@ -6,7 +6,7 @@ Design note, 2026-11-28.
 
 - Funders' goals are made as visible as the sources allow, and the site links a funder's policy interests to how the member it funded later voted on related bills, as captioned context ("Shown for context. It does not show cause."). The first version's rule in docs/ui-spec.md section 7 (no money next to votes) holds until the vote data and its review rules exist.
 - No hosted AI model. Data agents are backend maintenance jobs that run with the pipeline. Where a task needs a language model, it uses an open-weight model run locally. Coding agents working on the repo follow AGENTS.md.
-- PAC overviews and the data behind the network view are built (section 3). Lobbying data is not loaded yet (section 1, "Data needed").
+- PAC overviews and the data behind the network view are built (section 3), and PAC pages carry the sponsor's IRS exempt-organization type and category where the sponsor is tax-exempt (2026-11-29). Lobbying data is not loaded yet (section 1, "Data needed").
 
 Items below that are not marked built are designs. It extends PLAN.md sections 19 (donors to companies) and 20 (statements and votes) and the `/explore` page in section 10, rather than replacing them. Items marked "needs approval" add a data source or a long job and wait for the owner's go-ahead (AGENTS.md).
 
@@ -55,7 +55,7 @@ What each funder says it is and wants, from its own filings, shown on its PAC pa
 |---|---|---|
 | What it registered as: committee type, designation (for example leadership PAC, lobbyist PAC), organization type (corporation, labor organization, trade association and so on), connected organization | FEC committee master file | Built |
 | What its sponsor lobbies on: issue codes, bills named, spend per quarter | Senate lobbying disclosures | Needs access (see below) |
-| A nonprofit sponsor's category | IRS exempt-organization file, already downloaded; its category code (NTEE) is in the raw file but not staged yet | Small change, no download |
+| A nonprofit sponsor's 501(c) type and category (NTEE code) | IRS exempt-organization file, already downloaded | Built 2026-11-29 (docs/published-data.md) |
 | A nonprofit sponsor's stated mission | IRS Form 990 filings | New source; needs approval |
 
 The site quotes these in the funder's own or the government's words and adds no description of its own.

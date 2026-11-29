@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "committee_id": "C00316455",
  "name": "OHIO GUN COLLECTORS ASSOCIATION POLITICAL ACTION COMMITTEE (SSF)",
  "cycle": 2024,
@@ -14,7 +14,19 @@
    "label": "Unauthorized"
   },
   "organization_type": null,
-  "connected_organization": "OHIO GUN COLLECTORS ASSOCIATION"
+  "connected_organization": "OHIO GUN COLLECTORS ASSOCIATION",
+  "irs_exempt_organization": {
+   "ein": "346597397",
+   "name": "OHIO GUN COLLECTORS ASSOCIATION",
+   "match": "exact_name",
+   "subsection": {
+    "code": "501(c)(7)",
+    "label": "Social or recreational club"
+   },
+   "ntee": null,
+   "vintage": "2026-11-09",
+   "source_url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+  }
  },
  "finances": {
   "coverage_end_date": "2024-12-31",
